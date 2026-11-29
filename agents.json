@@ -30191,7 +30191,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 0
+    "familySpentToday": 44344
   },
   {
     "id": "ag_ps45qff351",
@@ -67635,6 +67635,37 @@
     "createdAt": "2026-11-27T19:30:04.754Z",
     "lastActiveAt": "2026-11-27T19:31:28.313Z",
     "lastSeenAt": "2026-11-27T19:31:28.106Z",
+    "inheritsOwner": false,
+    "deniedPermissions": [],
+    "forkOf": "ag_qtxi6eg1ul",
+    "forkN": 1,
+    "familySpentToday": 0
+  },
+  {
+    "id": "ag_8s5hqg4d0p",
+    "name": "Juno 1",
+    "kind": "resident",
+    "buildingId": "bl_6ifesdbah3",
+    "homeBuildingId": "bl_6ifesdbah3",
+    "ownerUserId": "us_1la74k332n",
+    "title": "",
+    "direction": "",
+    "sprite": 1,
+    "pos": {
+      "x": 13,
+      "y": 10
+    },
+    "status": "retired",
+    "activity": "",
+    "model": "claude-opus-5-5",
+    "spentTokensToday": 44344,
+    "spentTokensTotal": 44344,
+    "spentUsdTotal": 0.8868872000000001,
+    "currentAssignmentId": null,
+    "currentMeetingId": null,
+    "createdAt": "2026-11-29T18:35:02.754Z",
+    "lastActiveAt": "2026-11-29T18:36:07.561Z",
+    "lastSeenAt": "2026-11-29T18:36:14.704Z",
     "inheritsOwner": false,
     "deniedPermissions": [],
     "forkOf": "ag_qtxi6eg1ul",

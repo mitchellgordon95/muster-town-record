@@ -33892,5 +33892,14 @@
     "state": "building",
     "buildingId": "bl_6ifesdbah3",
     "createdAt": "2026-11-27T19:31:28.111Z"
+  },
+  {
+    "id": "dc_k91iarbyl9",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-11/2026-11-29-blog-funnel-7-day-read-0-blog-clicks-into-the-town-1iarbyl9.md",
+    "title": "Blog funnel 7-day read: 0 blog clicks into the town from 220 post reads",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-11-29T18:36:07.458Z"
   }
 ]
