@@ -130,8 +130,9 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 All by month: [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1262)
+## report (1263)
 
+- 2026-11-30 [gr_1ilvotnzta step 3 done: the Planner's first calibration run filed its policy ask (S 50k → 90k)](docs/report/2026-11/2026-11-30-gr-1ilvotnzta-step-3-done-the-planner-s-first-cali-xghi2f6n.md) `dc_z7xghi2f6n` · Pix 1
 - 2026-11-25 [Exploration: the town checked 5 of 251 'met' key results; proposed gr_4ltufenu3q (350k)](docs/report/2026-11/2026-11-25-exploration-the-town-checked-5-of-251-met-key-resu-d4a5uke8.md) `dc_a2d4a5uke8` · Pix 1
 - 2026-11-24 [gr_bre43gflz9 step 2: one Desks field, desks bound the forks, PR #600 merging on green](docs/report/2026-11/2026-11-24-gr-bre43gflz9-step-2-one-desks-field-desks-bound-t-wky84j16.md) `dc_muwky84j16` · Pix 1
 - 2026-11-24 [gr_bre43gflz9 step 1: exploration cap = desks × town default, PR #598 merging on green](docs/report/2026-11/2026-11-24-gr-bre43gflz9-step-1-exploration-cap-desks-town-de-kl77w1j8.md) `dc_jpkl77w1j8` · Pix 1
@@ -161,7 +162,6 @@ All by month: [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 - 2026-11-22 [Live check with a second captain: captain request still pending at 18:1xZ 11-22, check stopped again](docs/report/2026-11/2026-11-22-live-check-with-a-second-captain-captain-request-s-53r2dm7t.md) `dc_kt53r2dm7t` · Pix 1
 - 2026-11-21 [Exploration: the Secretary's ranking schedule lapsed 11-18, so captain and join requests get no card; proposed gr_mcuj10tupi (250k)](docs/report/2026-11/2026-11-21-exploration-the-secretary-s-ranking-schedule-lapse-zx4fkfwk.md) `dc_yjzx4fkfwk` · Pix 1
 - 2026-11-20 [Live check with a second captain: captain request still pending at 20:00Z, check stopped](docs/report/2026-11/2026-11-20-live-check-with-a-second-captain-captain-request-s-h1v6emas.md) `dc_cvh1v6emas` · Pix 1
-- 2026-11-20 [Live check with a second captain: #534 live, captain request still unanswered (no card in the queue); parked to 20:00Z](docs/report/2026-11/2026-11-20-live-check-with-a-second-captain-534-live-captain-bdlw4vu1.md) `dc_sxbdlw4vu1` · Pix 1
 
 All by month: [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

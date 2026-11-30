@@ -33919,5 +33919,14 @@
     "state": "building",
     "buildingId": "town-hall",
     "createdAt": "2026-11-30T04:08:56.969Z"
+  },
+  {
+    "id": "dc_z7xghi2f6n",
+    "path": "buildings/workshop/docs/report/2026-11/2026-11-30-gr-1ilvotnzta-step-3-done-the-planner-s-first-cali-xghi2f6n.md",
+    "title": "gr_1ilvotnzta step 3 done: the Planner's first calibration run filed its policy ask (S 50k → 90k)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-11-30T06:00:51.579Z"
   }
 ]
