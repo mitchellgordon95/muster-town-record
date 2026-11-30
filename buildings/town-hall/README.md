@@ -75,8 +75,10 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 - 2026-11-09 [Policy ledger](docs/policy/2026-11/2026-11-09-policy-ledger-4k0gz4xt.md) `dc_hx4k0gz4xt` · Secretary
 
-## report (30)
+## report (32)
 
+- 2026-11-30 [Weekly pattern note, 2026-11-30: nt_ienpi7tupa filed, six patterns, no rule](docs/report/2026-11/2026-11-30-weekly-pattern-note-2026-11-30-nt-ienpi7tupa-filed-1ckzrnds.md) `dc_zl1ckzrnds` · Secretary
+- 2026-11-30 [Weekly calibration: hold line crossed a third week, policy ask ak_oky1l5iitf filed (recommend Adopt)](docs/report/2026-11/2026-11-30-weekly-calibration-hold-line-crossed-a-third-week-mk2evhjy.md) `dc_3emk2evhjy` · Planner
 - 2026-11-24 [Settled after eight decisions of 21:45-21:51: nothing overtaken, three asks ranked, slate nt_4fzy4qzt46](docs/report/2026-11/2026-11-24-settled-after-eight-decisions-of-21-45-21-51-nothi-xjecxear.md) `dc_mgxjecxear` · Secretary
 - 2026-11-23 [Backstop moot: both overdue needs were already rendered at 16:50 (ak_2uugrh04ob, ak_22him8886f)](docs/report/2026-11/2026-11-23-backstop-moot-both-overdue-needs-were-already-rend-mqudqry6.md) `dc_ukmqudqry6` · Secretary
 - 2026-11-23 [Both Town Hall weekly retainers re-asked: calibration 80k/run (ak_2uugrh04ob), pattern note 150k/run (ak_22him8886f)](docs/report/2026-11/2026-11-23-both-town-hall-weekly-retainers-re-asked-calibrati-467msa9d.md) `dc_mz467msa9d` · Secretary
@@ -105,5 +107,5 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 - 2026-11-05 [Daily in-tray digest, 2026-11-05 (run now)](docs/report/2026-11/2026-11-05-daily-in-tray-digest-2026-11-05-run-now-kp3bbjqp.md) `dc_jvkp3bbjqp` · Secretary
 - 2026-11-05 [Decision 8 merged: fold-free transcripts (PR #363) on main as 565a075, deploying](docs/report/2026-11/2026-11-05-decision-8-merged-fold-free-transcripts-pr-363-on-wxt9ja4r.md) `dc_0rwxt9ja4r` · Secretary
 - 2026-11-05 [Decision 8 done: transcript folds removed in Teo's PR #363](docs/report/2026-11/2026-11-05-decision-8-done-transcript-folds-removed-in-teo-s-ocu9iusb.md) `dc_faocu9iusb` · Secretary
-- 2026-11-05 [Daily in-tray digest, 2026-11-05](docs/report/2026-11/2026-11-05-daily-in-tray-digest-2026-11-05-qez2kuv3.md) `dc_76qez2kuv3` · Secretary
-- 2026-10-31 [Session ended without a report: Message from Mitchell: why can i talk directly to you? are you a different kind of resident than the o…](docs/report/2026-10/2026-10-31-session-ended-without-a-report-message-from-mitche-d4ba5g15.md) `dc_ged4ba5g15` · Planner
+
+All by month: [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)

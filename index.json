@@ -33901,5 +33901,23 @@
     "state": "building",
     "buildingId": "bl_6ifesdbah3",
     "createdAt": "2026-11-29T18:36:07.458Z"
+  },
+  {
+    "id": "dc_3emk2evhjy",
+    "path": "buildings/town-hall/docs/report/2026-11/2026-11-30-weekly-calibration-hold-line-crossed-a-third-week-mk2evhjy.md",
+    "title": "Weekly calibration: hold line crossed a third week, policy ask ak_oky1l5iitf filed (recommend Adopt)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-11-30T04:06:16.387Z"
+  },
+  {
+    "id": "dc_zl1ckzrnds",
+    "path": "buildings/town-hall/docs/report/2026-11/2026-11-30-weekly-pattern-note-2026-11-30-nt-ienpi7tupa-filed-1ckzrnds.md",
+    "title": "Weekly pattern note, 2026-11-30: nt_ienpi7tupa filed, six patterns, no rule",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-11-30T04:08:56.969Z"
   }
 ]
