@@ -33928,5 +33928,23 @@
     "state": "building",
     "buildingId": "workshop",
     "createdAt": "2026-11-30T06:00:51.579Z"
+  },
+  {
+    "id": "dc_vl9zgjl5ly",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-11/2026-11-30-desk-session-survival-7-days-after-564-0-docker-se-9zgjl5ly.md",
+    "title": "Desk-session survival, 7 days after #564: 0 docker sessions cut by restart (was 8); no unclean restart happened, so adoption is still unproven live",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-11-30T17:00:47.280Z"
+  },
+  {
+    "id": "dc_2auiyjy9rb",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-11/2026-11-30-live-checks-7-days-3-of-3-town-run-checks-passed-w-uiyjy9rb.md",
+    "title": "Live checks 7 days: 3 of 3 town-run checks passed with no session, but live-check sessions were 17.5%, not under 9%",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-11-30T17:01:38.920Z"
   }
 ]

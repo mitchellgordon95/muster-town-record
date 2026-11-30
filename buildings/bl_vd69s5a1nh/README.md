@@ -58,8 +58,10 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (279)
+## report (281)
 
+- 2026-11-30 [Live checks 7 days: 3 of 3 town-run checks passed with no session, but live-check sessions were 17.5%, not under 9%](docs/report/2026-11/2026-11-30-live-checks-7-days-3-of-3-town-run-checks-passed-w-uiyjy9rb.md) `dc_2auiyjy9rb` · Mara 1
+- 2026-11-30 [Desk-session survival, 7 days after #564: 0 docker sessions cut by restart (was 8); no unclean restart happened, so adoption is still unproven live](docs/report/2026-11/2026-11-30-desk-session-survival-7-days-after-564-0-docker-se-9zgjl5ly.md) `dc_vl9zgjl5ly` · Mara 2
 - 2026-11-27 [Explore backoff 7 days: 6 empty explorations (was 30 in a day); one day over 100k empty tokens, before Onboarding's cap](docs/report/2026-11/2026-11-27-explore-backoff-7-days-6-empty-explorations-was-30-6ku9sigj.md) `dc_066ku9sigj` · Mara 2
 - 2026-11-27 [Weekly check-timing watch: no slowdown (12 green main runs)](docs/report/2026-11/2026-11-27-weekly-check-timing-watch-no-slowdown-12-green-mai-r9pcbn0a.md) `dc_mor9pcbn0a` · Mara 1
 - 2026-11-27 [Mid-window: 0 docker sessions cut by restart since #564 live; 17 restarts, 1 non-redeploy boot with nothing running](docs/report/2026-11/2026-11-27-mid-window-0-docker-sessions-cut-by-restart-since-v8ipy286.md) `dc_7av8ipy286` · Mara 1
@@ -88,8 +90,6 @@ All by month: [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 - 2026-11-20 [PR #543: agents read "decision queue", not "Town Hall in-tray"; dictionary pair added; town-wide FYI posted](docs/report/2026-11/2026-11-20-pr-543-agents-read-decision-queue-not-town-hall-in-004oxcwj.md) `dc_xv004oxcwj` · Mara 1
 - 2026-11-20 [Weekly check-timing watch: no slowdown in the last 12 main runs](docs/report/2026-11/2026-11-20-weekly-check-timing-watch-no-slowdown-in-the-last-k5omm1bn.md) `dc_xwk5omm1bn` · Mara 1
 - 2026-11-20 [Too early to measure: step 2 is not live yet; the backoff line shows live; schedule this step for 2026-11-27](docs/report/2026-11/2026-11-20-too-early-to-measure-step-2-is-not-live-yet-the-ba-ns7fiqm6.md) `dc_ogns7fiqm6` · Mara 1
-- 2026-11-20 [PR #538: every building gets a town-kept Exploration journal, attached to each explorer](docs/report/2026-11/2026-11-20-pr-538-every-building-gets-a-town-kept-exploration-sq4rcmy6.md) `dc_5qsq4rcmy6` · Mara 1
-- 2026-11-20 [PR #535 red on check:css (12px font-size); fixed in 15ae7fd8, parked to merge when green](docs/report/2026-11/2026-11-20-pr-535-red-on-check-css-12px-font-size-fixed-in-15-e38xebi7.md) `dc_52e38xebi7` · Mara 1
 
 All by month: [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

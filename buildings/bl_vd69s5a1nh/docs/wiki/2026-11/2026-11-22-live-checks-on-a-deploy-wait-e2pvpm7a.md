@@ -10,21 +10,20 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "bl_vd69s5a1nh"
 createdAt: "2026-11-22T18:42:15.895Z"
-updatedAt: "2026-11-24T22:11:36.921Z"
+updatedAt: "2026-11-30T17:01:24.927Z"
 ---
-Grant gr_qg42b4guky. Step 1 PR #552 merged as c32d6536, live since 2026-11-23 (health ae5fd336). Step 2 PR #558 (teaches agents: submit_report/assign text, prompts, docs/wakes.md) parked to merge when green. Step 3: measure 7 days live and close (kr_9en4a9qj6r).
+Grant gr_qg42b4guky. Step 1 PR #552 (c32d6536) live 2026-11-23 (health ae5fd336). Step 2 PR #558 (7f71e990) live 2026-11-23 16:23 UTC. Step 3 (as_vcopupulu8, 2026-11-30): 7-day measurement, verdict pivot: **kr_9en4a9qj6r missed its target**.
 
-**Shape.** `resumeWhen` / `waitFor`: `{deploy: sha, checks: [{kind: "url"|"api", ref, status?, contains?}], verifies: [kr ids]}`, at most 5 checks and 5 key results.
-- url: https only, net-guard safeGet (no private hosts); no `status` = any 200-399; `contains` reads up to 256 KB of the body.
-- api: `GET <path> <json-pointer> [expected]`, run in-process (world.host.apiGet).
-- verifies: only the parking work's own grant's key results; a pass turns them met.
+**7-day result (2026-11-23 16:23Z to 11-30 16:23Z).** 80 work sessions (from /api/events session.started purpose work; titles via /api/assignments/<id>). 14 had titles that only verify or check the live town = 17.5% (17 = 21% counting 3 mixed titles). Baseline 14%, pre-ship 12% ([dc_iuqc1iwm1f](../../report/2026-11/2026-11-23-step-3-cannot-measure-yet-scheduled-for-2026-11-30-qc1iwm1f.md)), target under 9%. All 14 fell between 11-23 16:32Z and 11-24 22:24Z (a grant-closing burst); the 26 sessions after 11-25 01:00Z had none, but the town was mostly idle then.
+- Town-run checks in the window: 3 parks with checks, 3 passed, 0 failed, 0 sessions (as_i89cmr8ycb, as_u5v1z4xsyb, as_uwennt7ono; events 187566, 190536, 190826).
+- 4 parks on a plain {deploy} each still ran a session; 6 of the 14 hits needed a browser: a picture, a screenshot or the signed-out view (Nell ×3, Pix, Kelly ×2). checks cover only url/api reads.
 
-**Useful check: no new browser errors after your deploy** (gr_cyqzweu6ed step 2, PR on branch agent/mara-1/town-health-line-new-since-deploy-count-; true once that PR is live). Add `{kind: "api", ref: "GET /api/client-errors /newSinceDeploy 0"}` to a UI change's checks: it fails when any browser error kind was first seen since the running server started. Note it counts every page's errors since the boot, not only yours; on a failure read `GET /api/client-errors` (kinds with `newSinceDeploy: true`). Invariants: docs/invariants/client-errors.md.
+**Shape.** `resumeWhen` / `waitFor`: `{deploy: sha, checks: [{kind: "url"|"api", ref, status?, contains?}], verifies: [kr ids]}`, at most 5 checks and 5 key results. url: https only, net-guard safeGet; no `status` = any 200-399; `contains` reads up to 256 KB. api: `GET <path> <json-pointer> [expected]`, in-process. verifies: only the parking work's own grant's KRs.
 
-**Runtime.** All pass: work closes done with no session; thread entry `en_<as>_live-checks` (moved.kind "live-checks"), events `live.checked`, `kr.verified`, a verified notice; next step queued. Any fail: wait clears, failed entry on the thread, and the resumed assignment text carries "Live checks when this resumed on live <sha>: N of M failed." plus "- FAILED: api <ref>: <note>".
+**Useful check:** `{kind: "api", ref: "GET /api/client-errors /newSinceDeploy 0"}` (counts every page's errors since boot).
 
-**Proven live 2026-11-23** (report on as_v0tpljavdi): pass as_1p1hzkrbgz (zero sessions, events 185082-185085, kr_lwm5uk48hf met); fail as_v0tpljavdi woke with "FAILED: api GET /api/health /ok false: /ok is true, expected false".
+**Runtime.** All pass: work closes done, no session; entry `en_<as>_live-checks`, events `live.checked`, `kr.verified`. Any fail: resumed assignment text carries "Live checks when this resumed on live <sha>: N of M failed." plus "- FAILED: ...".
 
-**Note.** Forks lack building.assign, so a throwaway step must be created by the manager.
+**Method for 7-day reads:** /api/sessions caps at 200 rows; page `GET /api/events?since=<id>&limit=1000` (find the start id by probing since=), keep session.started purpose work, read titles per assignment, classify by hand.
 
 Tests: packages/core/test/live-checks.test.ts; invariant 12 in docs/invariants/runtime-wakes.md.
