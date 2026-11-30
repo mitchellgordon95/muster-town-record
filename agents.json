@@ -30191,7 +30191,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 44344
+    "familySpentToday": 0
   },
   {
     "id": "ag_ps45qff351",
@@ -67658,7 +67658,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 44344,
+    "spentTokensToday": 0,
     "spentTokensTotal": 44344,
     "spentUsdTotal": 0.8868872000000001,
     "currentAssignmentId": null,
