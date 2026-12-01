@@ -130,8 +130,9 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 All by month: [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1263)
+## report (1264)
 
+- 2026-12-01 [Onboarding sweep week 3: lag 167.7 h → 0 h, streak 3 of 4; PR #602 merging on green](docs/report/2026-12/2026-12-01-onboarding-sweep-week-3-lag-167-7-h-0-h-streak-3-o-8dg1bg1h.md) `dc_dh8dg1bg1h` · Pix 1
 - 2026-11-30 [gr_1ilvotnzta step 3 done: the Planner's first calibration run filed its policy ask (S 50k → 90k)](docs/report/2026-11/2026-11-30-gr-1ilvotnzta-step-3-done-the-planner-s-first-cali-xghi2f6n.md) `dc_z7xghi2f6n` · Pix 1
 - 2026-11-25 [Exploration: the town checked 5 of 251 'met' key results; proposed gr_4ltufenu3q (350k)](docs/report/2026-11/2026-11-25-exploration-the-town-checked-5-of-251-met-key-resu-d4a5uke8.md) `dc_a2d4a5uke8` · Pix 1
 - 2026-11-24 [gr_bre43gflz9 step 2: one Desks field, desks bound the forks, PR #600 merging on green](docs/report/2026-11/2026-11-24-gr-bre43gflz9-step-2-one-desks-field-desks-bound-t-wky84j16.md) `dc_muwky84j16` · Pix 1
@@ -161,9 +162,8 @@ All by month: [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 - 2026-11-22 [Exploration: manager sessions are 43% of the town's spend and show as "no lane"; proposed gr_064fmkq31s (350k)](docs/report/2026-11/2026-11-22-exploration-manager-sessions-are-43-of-the-town-s-jt8uh250.md) `dc_lkjt8uh250` · Pix 3
 - 2026-11-22 [Live check with a second captain: captain request still pending at 18:1xZ 11-22, check stopped again](docs/report/2026-11/2026-11-22-live-check-with-a-second-captain-captain-request-s-53r2dm7t.md) `dc_kt53r2dm7t` · Pix 1
 - 2026-11-21 [Exploration: the Secretary's ranking schedule lapsed 11-18, so captain and join requests get no card; proposed gr_mcuj10tupi (250k)](docs/report/2026-11/2026-11-21-exploration-the-secretary-s-ranking-schedule-lapse-zx4fkfwk.md) `dc_yjzx4fkfwk` · Pix 1
-- 2026-11-20 [Live check with a second captain: captain request still pending at 20:00Z, check stopped](docs/report/2026-11/2026-11-20-live-check-with-a-second-captain-captain-request-s-h1v6emas.md) `dc_cvh1v6emas` · Pix 1
 
-All by month: [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
+All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
 ## skill (2)
 

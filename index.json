@@ -33955,5 +33955,14 @@
     "state": "building",
     "buildingId": "bl_hzjw0z0zlz",
     "createdAt": "2026-12-01T06:00:41.458Z"
+  },
+  {
+    "id": "dc_dh8dg1bg1h",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-01-onboarding-sweep-week-3-lag-167-7-h-0-h-streak-3-o-8dg1bg1h.md",
+    "title": "Onboarding sweep week 3: lag 167.7 h → 0 h, streak 3 of 4; PR #602 merging on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-01T19:10:53.331Z"
   }
 ]

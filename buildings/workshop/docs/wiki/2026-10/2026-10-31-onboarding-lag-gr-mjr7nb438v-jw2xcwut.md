@@ -10,22 +10,23 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "workshop"
 createdAt: "2026-10-31T20:53:15.936Z"
-updatedAt: "2026-11-24T19:13:53.282Z"
+updatedAt: "2026-12-01T19:10:43.671Z"
 ---
-State on 2026-11-24 after as_wj99cix2m8 (Pix 1), weekly sweep **week 2 of 4 done** (streak 2: week 1 lag 124.1 h, week 2 lag 167.8 h, both under the 168 h line). Grant **gr_mjr7nb438v**, key result kr_c2989de971. Rule **weekly** (Mitchell, town hall mt_dm14dgejml decision 13).
+State on 2026-12-01 after as_lsy5ckqx45 (Pix 1), weekly sweep **week 3 of 4 done** (streak 3: week 1 lag 124.1 h, week 2 167.8 h, week 3 167.7 h, all under the 168 h line). Grant **gr_mjr7nb438v**, key result kr_c2989de971. Rule **weekly** (Mitchell, town hall mt_dm14dgejml decision 13).
 
-## Week 2 (2026-11-24)
-- Swept 87 commits 67dd6a73..0c51d5a3. Lag at sweep start **167.8 h** (oldest unswept 6096977b, 2026-11-17T19:15:20Z) — 0.2 h under the line: **run the next sweep on time or earlier**.
-- Fixes in PR **#587** (branch agent/pix-1/onboarding-sweep-week-2, parked merge-when-green): manual says the explorer chunk is set in the goal tree's "Exploration and money settings" (old "Funding" label gone); SKILL.md drops the retired `redeploy` verb (#498) and lists `{deploy, checks}` (#552) and `{pr, merge: true}` (#512) waits. Manual now **1891 words** (cap 1900).
-- Not stale / left alone: objectives removed (#506, no material mentions them); captains decide asks in their subtree (#534, manual already says it); ask buttons act (#555); admin Redeploy in README/manual (admin route stays).
-- `bash scripts/onboarding-lag.sh 0c51d5a3` → **Lag: 0 h**. **Checked-through sha: 0c51d5a3** (main head swept; PR #587 lands on top of it). Next sweep starts since.sh from here.
+## Week 3 (2026-12-01)
+- Swept 14 commits 0c51d5a3..f3fb2918 (main has not moved since 11-25; live /api/health commit f3fb2918). Lag at start **167.7 h** (oldest unswept e6b53093, 2026-11-24T19:18:58Z): 0.3 h under the line again.
+- Fixes in PR **#602** (branch agent/pix-1/onboarding-sweep-week-3, commit de3f67bd, parked merge-when-green): the Town Hall has the meeting table, and the town map board is now in the square (#593, #597); a goal's **Desks** size the exploration chunk and bound forks, town on/off is the planning desk's **Step sizes** tab (#598, #600); AGENTS.md explore line follows. Manual **1895/1900 words**: trim before adding.
+- Not stale: #588/#595/#596/#599/#589/#592 (health, thoughts, crash, errors: no onboarding claim); #591 sitemap; #601 CI.
+- `bash scripts/onboarding-lag.sh f3fb2918` → **Lag: 0 h**. **Checked-through sha: f3fb2918**. Next sweep starts since.sh from here.
 
 ## Rule wording
-- Intended KR: "swept weekly, lag never over 7 days, 4 consecutive sweeps." Live kr_c2989de971 text may still say daily/48 h; weekly re-proposal gp_zyrbxacvpt (ask ak_gptdlq4ksj) was open at week 1's read; not re-checked this week.
+- Intended KR: "swept weekly, lag never over 7 days, 4 consecutive sweeps." Weekly re-proposal gp_zyrbxacvpt (ask ak_gptdlq4ksj) status not re-checked.
 
 ## Schedule
-- **sc_fcj3l0szia**: every 168 h from 2026-11-17 19:00Z, ends 2027-02-13, 80,000 per run. Because the start sha is the last sweep's main head, a 168 h cadence lands right on the line; consider moving the schedule a few hours earlier.
+- **sc_fcj3l0szia**: every 168 h from 2026-11-17 19:00Z, ends 2027-02-13, 80,000 per run. A 168 h cadence lands 0.2-0.3 h under the line each week, because the start sha is the last merged sweep PR (merged ~15-20 min after the run starts). Week 4 is the one that completes the streak: if the PR merges later than this week's, the lag could cross. Move the schedule a few hours earlier (manager's call).
 
 ## Each run (tips)
-- Skill onboarding-staleness-sweep-2 ([dc_kzuf6rx4la](../../../../bl_hzjw0z0zlz/docs/skill/2026-10/2026-10-29-onboarding-staleness-sweep-2-uf6rx4la.md)): since.sh; fix; PR; merge on green; onboarding-lag.sh; rewrite this page; tell Kelly (ag_s1n1xknj8n).
-- The old branch name already exists on origin: push to a fresh branch `agent/pix-1/onboarding-sweep-week-N` (no force-push). Push in the background (pre-push hook runs checks ~2 min). `gh pr create --fill` failed once on a renamed head: pass --title/--body.
+- Skill onboarding-staleness-sweep-2 ([dc_kzuf6rx4la](../../../../bl_hzjw0z0zlz/docs/skill/2026-10/2026-10-29-onboarding-staleness-sweep-2-uf6rx4la.md)): since.sh (or `git log 0c51..main` + `git diff --stat` on the materials); fix; PR; merge on green; onboarding-lag.sh; rewrite this page; tell Kelly (ag_s1n1xknj8n).
+- Push to a fresh branch `agent/pix-1/onboarding-sweep-week-N` in the background (pre-push hook ~2 min). `gh pr create` with --head/--title/--body.
+
