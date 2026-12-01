@@ -33946,5 +33946,14 @@
     "state": "building",
     "buildingId": "bl_vd69s5a1nh",
     "createdAt": "2026-11-30T17:01:38.920Z"
+  },
+  {
+    "id": "dc_14af0f6d2p",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-01-step-4-read-parked-only-6-full-utc-days-since-pr-5-af0f6d2p.md",
+    "title": "Step 4 read parked: only 6 full UTC days since PR #586 went live",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-01T06:00:41.458Z"
   }
 ]

@@ -66,8 +66,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (340)
+## report (341)
 
+- 2026-12-01 [Step 4 read parked: only 6 full UTC days since PR #586 went live](docs/report/2026-12/2026-12-01-step-4-read-parked-only-6-full-utc-days-since-pr-5-af0f6d2p.md) `dc_14af0f6d2p` · Kelly 1
 - 2026-11-24 [Staleness sweep page now states week 2: 2 of 4 done, PR #587 live, next sweep Dec 1 19:00Z](docs/report/2026-11/2026-11-24-staleness-sweep-page-now-states-week-2-2-of-4-done-uawyursz.md) `dc_65uawyursz` · Kelly 2
 - 2026-11-24 [UX research mode proposal filed: gr_00h0bqmpiv, 4 steps, 750k, fund card in the queue](docs/report/2026-11/2026-11-24-ux-research-mode-proposal-filed-gr-00h0bqmpiv-4-st-y233znri.md) `dc_lzy233znri` · Kelly 1
 - 2026-11-24 [PR #586 is live and passes its check: Open on page 1 of the homepage card works on desktop and phone, and the Card shown count rises](docs/report/2026-11/2026-11-24-pr-586-is-live-and-passes-its-check-open-on-page-1-tk48q6rt.md) `dc_x7tk48q6rt` · Kelly 1
@@ -97,9 +98,8 @@ All by month: [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 - 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 09:30 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-57mqysga.md) `dc_9c57mqysga` · Kelly 1
 - 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 09:00 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-7y7ns84a.md) `dc_ic7y7ns84a` · Kelly 1
 - 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 08:30 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-vbjif48w.md) `dc_sovbjif48w` · Kelly 1
-- 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 08:00 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-59vreyps.md) `dc_4k59vreyps` · Kelly 1
 
-All by month: [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
+All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
 ## skill (3)
 
