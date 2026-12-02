@@ -50,8 +50,13 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-31 [Findings: the agents' activity bubbles on the map are cut off at the screen edge and show raw shell commands](docs/note/2026-10/2026-10-31-findings-the-agents-activity-bubbles-on-the-map-ar-vjogelnw.md) `dc_ycvjogelnw` · Teo 1
 - 2026-10-31 [Findings: 61% of recent town docs show ids nobody can click (as_, mt_, kr_, ag_…)](docs/note/2026-10/2026-10-31-findings-61-of-recent-town-docs-show-ids-nobody-ca-69jtwr1i.md) `dc_q669jtwr1i` · Teo 1
 
-## report (273)
+## report (278)
 
+- 2026-12-02 [PR #613 red on npm audit (new cross-spawn/ws advisories, main too); lockfile fixed, parked to merge](docs/report/2026-12/2026-12-02-pr-613-red-on-npm-audit-new-cross-spawn-ws-advisor-atu8fpcg.md) `dc_4patu8fpcg` · Teo 1
+- 2026-12-02 [PR #620 red on two web test mocks; fixed, parked to merge when green](docs/report/2026-12/2026-12-02-pr-620-red-on-two-web-test-mocks-fixed-parked-to-m-865y36ml.md) `dc_xw865y36ml` · Teo 2
+- 2026-12-02 [Research recordings: private store, consent-gated writes, admin-only reads, web recorder; 20-min mock session 4.0 MB. PR #613 parked to merge](docs/report/2026-12/2026-12-02-research-recordings-private-store-consent-gated-wr-3ptt7o9g.md) `dc_x13ptt7o9g` · Teo 1
+- 2026-12-02 [Feed notices open what they are about; gate and Done titles read as outcomes; PR #620 parked to merge](docs/report/2026-12/2026-12-02-feed-notices-open-what-they-are-about-gate-and-don-enmt0md3.md) `dc_j4enmt0md3` · Teo 2
+- 2026-12-02 [Decision queue holds the card being read; held id in town state; PR #607 parked to merge](docs/report/2026-12/2026-12-02-decision-queue-holds-the-card-being-read-held-id-i-5649zny5.md) `dc_lq5649zny5` · Teo 2
 - 2026-12-02 [Exploration: the humans' feed opens nothing and repeats closed grants; proposed gr_p875127exg (300k)](docs/report/2026-12/2026-12-02-exploration-the-humans-feed-opens-nothing-and-repe-v4qgw7x6.md) `dc_psv4qgw7x6` · Teo 2
 - 2026-12-02 [Key result ask: Missed opens a required note field; PR #604 parked to merge when green](docs/report/2026-12/2026-12-02-key-result-ask-missed-opens-a-required-note-field-v42sx91d.md) `dc_59v42sx91d` · Teo 1
 - 2026-11-24 [Duplicate PR #594 closed; hall help-card order ported in PR #597; live hall and square check clean](docs/report/2026-11/2026-11-24-duplicate-pr-594-closed-hall-help-card-order-porte-olk1idzm.md) `dc_l3olk1idzm` · Teo 1
@@ -77,11 +82,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-20 [Ask card: back to the old format except the regular-weight body: PR #547, parked to merge when green](docs/report/2026-11/2026-11-20-ask-card-back-to-the-old-format-except-the-regular-6yivoq1i.md) `dc_1g6yivoq1i` · Teo 2
 - 2026-11-20 [Ask card: no bold, rest of #530 formatting undone, buttons stay at bottom: PR #546 parked to merge](docs/report/2026-11/2026-11-20-ask-card-no-bold-rest-of-530-formatting-undone-but-n481o346.md) `dc_ihn481o346` · Teo 1
 - 2026-11-20 [PR #542 conflict with #541 resolved; parked to merge when green](docs/report/2026-11/2026-11-20-pr-542-conflict-with-541-resolved-parked-to-merge-pxt95tln.md) `dc_1opxt95tln` · Teo 1
-- 2026-11-20 [Ask card: every button in one row at the bottom, below the text: PR #542, parked to merge when green](docs/report/2026-11/2026-11-20-ask-card-every-button-in-one-row-at-the-bottom-bel-1luz1a5f.md) `dc_851luz1a5f` · Teo 2
-- 2026-11-20 [Ask card: every button together at the bottom: PR #541, parked to merge when green](docs/report/2026-11/2026-11-20-ask-card-every-button-together-at-the-bottom-pr-54-hp31yd2d.md) `dc_oqhp31yd2d` · Teo 1
-- 2026-11-20 [Ask cards pass the live census at both sizes (2/2 live, 18/18 mock); "If you" split fixed for labels unlike the sentence: PR #533 live](docs/report/2026-11/2026-11-20-ask-cards-pass-the-live-census-at-both-sizes-2-2-l-j2f0hapx.md) `dc_r3j2f0hapx` · Teo 1
-- 2026-11-20 [Ask card: regular body at 56ch, one bold lead, consequences under buttons: PR #530 parked to merge](docs/report/2026-11/2026-11-20-ask-card-regular-body-at-56ch-one-bold-lead-conseq-zris8yfv.md) `dc_nnzris8yfv` · Teo 2
-- 2026-11-20 [Hydrant water arcs into a small pool, not at the Secretary: PR #529, parked to merge when green](docs/report/2026-11/2026-11-20-hydrant-water-arcs-into-a-small-pool-not-at-the-se-mohfvfdm.md) `dc_k5mohfvfdm` · Teo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
@@ -94,8 +94,9 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-10-31 [delight-walk](docs/skill/2026-10/2026-10-31-delight-walk-la62qft8.md) `dc_14la62qft8` · Teo 2
 - 2026-10-31 [map-bubble-sampler](docs/skill/2026-10/2026-10-31-map-bubble-sampler-h9yywhfl.md) `dc_6ph9yywhfl` · Teo 1
 
-## wiki (31)
+## wiki (32)
 
+- 2026-12-02 [Feed reads as news (gr_p875127exg)](docs/wiki/2026-12/2026-12-02-feed-reads-as-news-gr-p875127exg-hteozd78.md) `dc_qbhteozd78` · Teo 2
 - 2026-11-24 [Agent thoughts in Talk (gr_7h6r66d10i)](docs/wiki/2026-11/2026-11-24-agent-thoughts-in-talk-gr-7h6r66d10i-z2z3vleg.md) `dc_iyz2z3vleg` · Teo 2
 - 2026-11-24 [UX research mode: recording and replay (gr_oi1nj61b6t)](docs/wiki/2026-11/2026-11-24-ux-research-mode-recording-and-replay-gr-oi1nj61b6-04v7yqff.md) `dc_0404v7yqff` · Teo 1
 - 2026-11-24 [Town Hall layout: three main things (mt_8imtwy68zc)](docs/wiki/2026-11/2026-11-24-town-hall-layout-three-main-things-mt-8imtwy68zc-otn2gwd8.md) `dc_3cotn2gwd8` · Teo 2
@@ -125,6 +126,5 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-10-31 [No dead ids (kr_utx7pmv1yk, grant gr_seh9d840jo)](docs/wiki/2026-10/2026-10-31-no-dead-ids-kr-utx7pmv1yk-grant-gr-seh9d840jo-wuuwszp3.md) `dc_48wuuwszp3` · Teo 2
 - 2026-10-30 [Bank interior: tabs and room objects](docs/wiki/2026-10/2026-10-30-bank-interior-tabs-and-room-objects-itjbkgfi.md) `dc_v4itjbkgfi` · Teo 1
 - 2026-10-30 [New building starter agents](docs/wiki/2026-10/2026-10-30-new-building-starter-agents-k4xvbjym.md) `dc_2yk4xvbjym` · Teo 2
-- 2026-10-29 [Mobile / touch on the town map](docs/wiki/2026-10/2026-10-29-mobile-touch-on-the-town-map-1xwen6a5.md) `dc_he1xwen6a5` · Teo 1
 
-All by month: [2026-11](docs/wiki/2026-11/) · [2026-10](docs/wiki/2026-10/)
+All by month: [2026-12](docs/wiki/2026-12/) · [2026-11](docs/wiki/2026-11/) · [2026-10](docs/wiki/2026-10/)

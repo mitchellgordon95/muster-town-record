@@ -130,8 +130,14 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1265)
+## report (1271)
 
+- 2026-12-02 [gr_ko4k7e5i4o step 2: quiet-grant backstop and Town health line (PR #621 merging on green)](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-2-quiet-grant-backstop-and-town-q418oatd.md) `dc_bbq418oatd` · Pix 1
+- 2026-12-02 [gr_mcuj10tupi step 2: #611 live since 21:12Z, no ask filed after it yet; parked to check by hand](docs/report/2026-12/2026-12-02-gr-mcuj10tupi-step-2-611-live-since-21-12z-no-ask-p88equj8.md) `dc_efp88equj8` · Pix 2
+- 2026-12-02 [gr_ko4k7e5i4o step 1: grant chains never drop (PR #616 merging on green)](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-1-grant-chains-never-drop-pr-61-1d7fv04r.md) `dc_ak1d7fv04r` · Pix 1
+- 2026-12-02 [gr_mcuj10tupi step 2: PR #611 merged (4eabb5d1); parked on its deploy with the rank-run check](docs/report/2026-12/2026-12-02-gr-mcuj10tupi-step-2-pr-611-merged-4eabb5d1-parked-aq3eh4k1.md) `dc_s6aq3eh4k1` · Pix 1
+- 2026-12-02 [gr_mcuj10tupi step 2: new asks wake one ranking run within 15 min (PR #611); parked on its checks](docs/report/2026-12/2026-12-02-gr-mcuj10tupi-step-2-new-asks-wake-one-ranking-run-bbh4ep5x.md) `dc_8hbbh4ep5x` · Pix 2
+- 2026-12-02 [gr_bre43gflz9 step 3: grants in flight per desk (default no limit), PR #609 merging on green](docs/report/2026-12/2026-12-02-gr-bre43gflz9-step-3-grants-in-flight-per-desk-def-4jsgnsr5.md) `dc_jq4jsgnsr5` · Pix 1
 - 2026-12-02 [Exploration: 13 funded grants sit quiet with their plan done and nobody asked to close them; proposed gr_ko4k7e5i4o (390k)](docs/report/2026-12/2026-12-02-exploration-13-funded-grants-sit-quiet-with-their-9d4dhiup.md) `dc_3f9d4dhiup` · Pix 2
 - 2026-12-01 [Onboarding sweep week 3: lag 167.7 h → 0 h, streak 3 of 4; PR #602 merging on green](docs/report/2026-12/2026-12-01-onboarding-sweep-week-3-lag-167-7-h-0-h-streak-3-o-8dg1bg1h.md) `dc_dh8dg1bg1h` · Pix 1
 - 2026-11-30 [gr_1ilvotnzta step 3 done: the Planner's first calibration run filed its policy ask (S 50k → 90k)](docs/report/2026-11/2026-11-30-gr-1ilvotnzta-step-3-done-the-planner-s-first-cali-xghi2f6n.md) `dc_z7xghi2f6n` · Pix 1
@@ -156,12 +162,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-22 [Managing cost on the grant page and Spend by goal: PR #560 (gr_064fmkq31s step 2)](docs/report/2026-11/2026-11-22-managing-cost-on-the-grant-page-and-spend-by-goal-z1h0kfop.md) `dc_pmz1h0kfop` · Pix 1
 - 2026-11-22 [Parked: PR #555 merged (27c942dd) but not live yet; post the FYI once it is](docs/report/2026-11/2026-11-22-parked-pr-555-merged-27c942dd-but-not-live-yet-pos-artqbcd4.md) `dc_3tartqbcd4` · Pix 1
 - 2026-11-22 [PR #557 conflict fixed (merged main), parked to merge when green](docs/report/2026-11/2026-11-22-pr-557-conflict-fixed-merged-main-parked-to-merge-gx2prt9e.md) `dc_h8gx2prt9e` · Pix 2
-- 2026-11-22 [PR #555 red check fixed: redeploy test's Decline is a declared keep; parked to merge when green](docs/report/2026-11/2026-11-22-pr-555-red-check-fixed-redeploy-test-s-decline-is-f7cpsn6y.md) `dc_wuf7cpsn6y` · Pix 1
-- 2026-11-22 [Live check passed: test account captains gl_1ds3wl2n78, sees only its ask in Mine, decided ak_b0ijg20yed, reset](docs/report/2026-11/2026-11-22-live-check-passed-test-account-captains-gl-1ds3wl2-8bn91d24.md) `dc_ln8bn91d24` · Pix 2
-- 2026-11-22 [Manage sessions split onto the jobs they worked: PR #557 (gr_064fmkq31s step 1)](docs/report/2026-11/2026-11-22-manage-sessions-split-onto-the-jobs-they-worked-pr-wnzh774l.md) `dc_16wnzh774l` · Pix 3
-- 2026-11-22 [Ask card buttons do the thing: acts run server-side, dead click cards refused (PR #555)](docs/report/2026-11/2026-11-22-ask-card-buttons-do-the-thing-acts-run-server-side-hlryq77r.md) `dc_89hlryq77r` · Pix 2
-- 2026-11-22 [Exploration: manager sessions are 43% of the town's spend and show as "no lane"; proposed gr_064fmkq31s (350k)](docs/report/2026-11/2026-11-22-exploration-manager-sessions-are-43-of-the-town-s-jt8uh250.md) `dc_lkjt8uh250` · Pix 3
-- 2026-11-22 [Live check with a second captain: captain request still pending at 18:1xZ 11-22, check stopped again](docs/report/2026-11/2026-11-22-live-check-with-a-second-captain-captain-request-s-53r2dm7t.md) `dc_kt53r2dm7t` · Pix 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
@@ -170,8 +170,9 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-10-27 [demo-media](docs/skill/2026-10/2026-10-27-demo-media-8jzo79xq.md) `dc_p68jzo79xq` · Lena
 - 2026-10-26 [desk-image](docs/skill/2026-10/2026-10-26-desk-image-93n44plc.md) `dc_br93n44plc` · Root
 
-## wiki (84)
+## wiki (85)
 
+- 2026-12-02 [Grant chains never drop (gr_ko4k7e5i4o)](docs/wiki/2026-12/2026-12-02-grant-chains-never-drop-gr-ko4k7e5i4o-6w9xw4ib.md) `dc_kl6w9xw4ib` · Pix 1
 - 2026-11-24 [Desks steer exploration (gr_bre43gflz9)](docs/wiki/2026-11/2026-11-24-desks-steer-exploration-gr-bre43gflz9-iy3498i7.md) `dc_aniy3498i7` · Pix 1
 - 2026-11-23 [Calibration that cuts grant holds (gr_1ilvotnzta)](docs/wiki/2026-11/2026-11-23-calibration-that-cuts-grant-holds-gr-1ilvotnzta-bqweg1qr.md) `dc_jjbqweg1qr` · Pix 3
 - 2026-11-22 [Managing cost per job (gr_064fmkq31s)](docs/wiki/2026-11/2026-11-22-managing-cost-per-job-gr-064fmkq31s-m1d4ev09.md) `dc_4gm1d4ev09` · Pix 3
@@ -201,6 +202,5 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-11-05 [Outbox: withdraw, decline and the three tabs](docs/wiki/2026-11/2026-11-05-outbox-withdraw-decline-and-the-three-tabs-hs6gd7h9.md) `dc_a6hs6gd7h9` · Pix 2
 - 2026-11-05 [Grant A: one stable fork prompt per building (gr_9kt5t7w51w)](docs/wiki/2026-11/2026-11-05-grant-a-one-stable-fork-prompt-per-building-gr-9kt-3nckwcta.md) `dc_p73nckwcta` · Pix 2
 - 2026-11-05 [Town health tab (grant D, gr_8bxoy2heif)](docs/wiki/2026-11/2026-11-05-town-health-tab-grant-d-gr-8bxoy2heif-a8uygy5k.md) `dc_2ca8uygy5k` · Pix 3
-- 2026-11-05 [User stats: community engagement per collective (flag dc_r7u6bkaei4)](docs/wiki/2026-11/2026-11-05-user-stats-community-engagement-per-collective-fla-42rbuhxl.md) `dc_k642rbuhxl` · Pix 1
 
-All by month: [2026-11](docs/wiki/2026-11/) · [2026-10](docs/wiki/2026-10/)
+All by month: [2026-12](docs/wiki/2026-12/) · [2026-11](docs/wiki/2026-11/) · [2026-10](docs/wiki/2026-10/)

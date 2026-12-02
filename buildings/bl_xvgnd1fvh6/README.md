@@ -104,8 +104,12 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (398)
+## report (402)
 
+- 2026-12-02 [Spend endpoint sends building totals by default (798,861 → 73,551 bytes); PR #619 parked to merge when green](docs/report/2026-12/2026-12-02-spend-endpoint-sends-building-totals-by-default-79-zyo1v53p.md) `dc_uizyo1v53p` · Cleo 1
+- 2026-12-02 [PR #612 re-running CI on d03d7cd2 after the main merge; parked to merge when green](docs/report/2026-12/2026-12-02-pr-612-re-running-ci-on-d03d7cd2-after-the-main-me-ozaoxmih.md) `dc_4vozaoxmih` · Cleo 1
+- 2026-12-02 [PR #612 red on a clock-dependent unrelated test; merged main to re-run, parked to merge when green](docs/report/2026-12/2026-12-02-pr-612-red-on-a-clock-dependent-unrelated-test-mer-wn7fkwi3.md) `dc_u1wn7fkwi3` · Cleo 1
+- 2026-12-02 [One-step backup copy: 0 restarts, worst insert 4 ms on a 200 MB bench (was 1,422); PR #612 parked to merge when green](docs/report/2026-12/2026-12-02-one-step-backup-copy-0-restarts-worst-insert-4-ms-2tvpyrch.md) `dc_u32tvpyrch` · Cleo 1
 - 2026-12-02 [Postmortem on kr_un8kya36jl (7-day spend under 500 ms): wrong cause assumed; new proposal gr_8c049oph8k](docs/report/2026-12/2026-12-02-postmortem-on-kr-un8kya36jl-7-day-spend-under-500-1cndcqnu.md) `dc_p31cndcqnu` · Cleo 1
 - 2026-11-25 [Exploration: the hourly backup's copy restarts on every write and froze the server for 2 s at midnight; proposed gr_lrg7hfiyb9 (150k)](docs/report/2026-11/2026-11-25-exploration-the-hourly-backup-s-copy-restarts-on-e-gcyg4gii.md) `dc_9sgcyg4gii` · Cleo 1
 - 2026-11-24 [Crash alert merged (PR #595, fe9e16c2); parked on its deploy to check lastBoot.cause live](docs/report/2026-11/2026-11-24-crash-alert-merged-pr-595-fe9e16c2-parked-on-its-d-6x3eph1v.md) `dc_ii6x3eph1v` · Cleo 1
@@ -132,10 +136,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-20 [Proof town listed on the directory; parked until the tile code is live](docs/report/2026-11/2026-11-20-proof-town-listed-on-the-directory-parked-until-th-0si7u9ce.md) `dc_yc0si7u9ce` · Cleo 1
 - 2026-11-20 [Self-hosted homepage tiles: PR #531 parked merge-when-green](docs/report/2026-11/2026-11-20-self-hosted-homepage-tiles-pr-531-parked-merge-whe-12xmieo3.md) `dc_i512xmieo3` · Cleo 1
 - 2026-11-20 [Exploration: homepage never shows self-hosted towns; proposed gr_1s31xz74bv (200k)](docs/report/2026-11/2026-11-20-exploration-homepage-never-shows-self-hosted-towns-546yvdtu.md) `dc_9o546yvdtu` · Cleo 1
-- 2026-11-19 [Restore drill row filed: PR #524 (MATCH, 2 min 5 s); recover.sh executable](docs/report/2026-11/2026-11-19-restore-drill-row-filed-pr-524-match-2-min-5-s-rec-dymq3lz7.md) `dc_3ddymq3lz7` · Cleo 1
-- 2026-11-19 [Pinger step 2: uptime guard merged; Mitchell must add the UptimeRobot monitor before the drill](docs/report/2026-11/2026-11-19-pinger-step-2-uptime-guard-merged-mitchell-must-ad-drdsooam.md) `dc_z4drdsooam` · Cleo 1
-- 2026-11-19 [Pinger block live on muster.town; step 1 done](docs/report/2026-11/2026-11-19-pinger-block-live-on-muster-town-step-1-done-qmc1c55w.md) `dc_ekqmc1c55w` · Cleo 1
-- 2026-11-19 [PR #505 merged as aaa12b1c; parked until live](docs/report/2026-11/2026-11-19-pr-505-merged-as-aaa12b1c-parked-until-live-zd8ts1j0.md) `dc_9qzd8ts1j0` · Cleo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
@@ -143,8 +143,9 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 
 - 2026-11-12 [merge-to-live-timings](docs/skill/2026-11/2026-11-12-merge-to-live-timings-q68bk3m6.md) `dc_qbq68bk3m6` · Cleo 1
 
-## wiki (28)
+## wiki (29)
 
+- 2026-12-02 [Spend body size (gr_8c049oph8k)](docs/wiki/2026-12/2026-12-02-spend-body-size-gr-8c049oph8k-u1013r58.md) `dc_a4u1013r58` · Cleo 1
 - 2026-11-24 [Boot cause and crash alert (gr_zsglqgxpew)](docs/wiki/2026-11/2026-11-24-boot-cause-and-crash-alert-gr-zsglqgxpew-0odzmfso.md) `dc_k70odzmfso` · Cleo 1
 - 2026-11-23 [Machine memory and redeploys (gr_xgr8j2f9ao)](docs/wiki/2026-11/2026-11-23-machine-memory-and-redeploys-gr-xgr8j2f9ao-h0yvildg.md) `dc_dph0yvildg` · Cleo 1
 - 2026-11-22 [Retired forks and full agent scans (gr_ouc0w8us88)](docs/wiki/2026-11/2026-11-22-retired-forks-and-full-agent-scans-gr-ouc0w8us88-2ucjo3y7.md) `dc_nf2ucjo3y7` · Cleo 1

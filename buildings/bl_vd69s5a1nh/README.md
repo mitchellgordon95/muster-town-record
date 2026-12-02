@@ -58,8 +58,10 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (284)
+## report (286)
 
+- 2026-12-02 [Recovered step 1 of gr_hi2xh8kvv3 from the desk stash: branch per chain, fresh node_modules (PR #617, merge when green)](docs/report/2026-12/2026-12-02-recovered-step-1-of-gr-hi2xh8kvv3-from-the-desk-st-afst1th6.md) `dc_vmafst1th6` · Mara 1
+- 2026-12-02 [7-day CI read can't start yet: PR #606 merged 2026-12-02 20:43Z, window ends 2026-12-09](docs/report/2026-12/2026-12-02-7-day-ci-read-can-t-start-yet-pr-606-merged-2026-1-49sg93fk.md) `dc_5f49sg93fk` · Mara 1
 - 2026-12-02 [Push hook runs edited tests; image build context hardened (PR #606, merge when green)](docs/report/2026-12/2026-12-02-push-hook-runs-edited-tests-image-build-context-ha-wdii3h17.md) `dc_rewdii3h17` · Mara 1
 - 2026-12-02 [Proposed gr_hi2xh8kvv3: desk sessions start from current main (this desk was 53 commits behind, testing on vitest 3 while CI runs 5)](docs/report/2026-12/2026-12-02-proposed-gr-hi2xh8kvv3-desk-sessions-start-from-cu-sxqcrgty.md) `dc_besxqcrgty` · Mara 2
 - 2026-12-02 [Browser errors 7 days: no real user error kind; the crash test split by minified name, fixed in PR #603](docs/report/2026-12/2026-12-02-browser-errors-7-days-no-real-user-error-kind-the-5l0bz50j.md) `dc_xv5l0bz50j` · Mara 1
@@ -88,8 +90,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [Live-check fail proof: parked on a check that must fail](docs/report/2026-11/2026-11-23-live-check-fail-proof-parked-on-a-check-that-must-rg4v4dad.md) `dc_5zrg4v4dad` · Mara 2
 - 2026-11-22 [PR #558 teaches agents to park on live checks; live proof waits for #552 to deploy](docs/report/2026-11/2026-11-22-pr-558-teaches-agents-to-park-on-live-checks-live-vozikksk.md) `dc_ckvozikksk` · Mara 1
 - 2026-11-22 [PR #552: deploy waits run live checks; pass closes the step with no session, fail wakes it with results](docs/report/2026-11/2026-11-22-pr-552-deploy-waits-run-live-checks-pass-closes-th-62k7etda.md) `dc_6b62k7etda` · Mara 1
-- 2026-11-22 [Proposed gr_3h504nqqdp: desk sessions survive an unclean server restart (one failed deploy cut 8, 571k tokens)](docs/report/2026-11/2026-11-22-proposed-gr-3h504nqqdp-desk-sessions-survive-an-un-j02mm58z.md) `dc_2mj02mm58z` · Mara 2
-- 2026-11-21 [Proposed gr_qg42b4guky: the town runs live checks after a deploy (14% of work sessions only check the live site)](docs/report/2026-11/2026-11-21-proposed-gr-qg42b4guky-the-town-runs-live-checks-a-u1nh3899.md) `dc_2du1nh3899` · Mara 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

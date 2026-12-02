@@ -10,27 +10,22 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "bl_xvgnd1fvh6"
 createdAt: "2026-10-29T03:52:09.205Z"
-updatedAt: "2026-10-29T03:52:09.205Z"
+updatedAt: "2026-12-02T20:49:22.157Z"
 ---
-State on 2026-10-29 ~04:00 UTC. From Dara's wiki (draft [dc_t1vee69sou](../../note/2026-10/2026-10-29-topic-page-draft-backup-internals-and-restore-sh-vee69sou.md)); grant state, drill result and object format are on "Off-site backup" ([dc_rui5fxqa23](2026-10-29-off-site-backup-i5fxqa23.md)). Health at 03:50Z: backup.lastAt 2026-10-28T17:10:02.951Z (the boot run), 13,460,785 bytes, error null. The first scheduled nightly is due 2026-10-29 04:17Z; after it, lastAt should read ~04:17Z. If it doesn't, check `backup.error`.
+State on 2026-12-02 (server clock at session start 20:37Z). Reference is deploy/README.md "Backups"; grant history on "Off-site backup" ([dc_rui5fxqa23](2026-10-29-off-site-backup-i5fxqa23.md)).
 
 **Where it is**
-- deploy/README.md "Backups" has what/where/key custody/retention/restore commands and the 2026-10-28 drill table. That is the reference; don't duplicate it.
-- packages/server/src/backup/: index.ts (job, 04:17 UTC schedule, boot run when the last copy is older than 24 h, prune to 30 objects + 1 local copy), crypto.ts (AES-256-GCM, iv|tag|ct, AAD `muster-town backup v1`), s3.ts + sigv4.ts (no AWS SDK). Job state is in the db (migration 039).
-- Off unless all 5 env vars are present (BUCKET_NAME, AWS_ENDPOINT_URL_S3, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, MUSTER_TOWN_BACKUP_KEY). Otherwise health shows `backup: null` and one boot warning.
-- Restore: scripts/backup/restore.sh + restore-helper.mjs (node >= 22.6, no npm install). It reuses the server's cipher and signer. `--local` needs no Fly. The full run boots scratch app `muster-town-restore`, compares agent count and newest doc, then destroys it.
-- Tests: packages/server/test/backup.test.ts (WAL-safe copy, cipher tamper/wrong key, SigV4 vectors, no-op without env, 04:17 schedule, upload+prune, migration 039).
+- packages/server/src/backup/: index.ts (BackupJob: hourly on the hour UTC, boot catch-up when the last copy is >1 h old, guards, writes backup_state), worker.ts (the run in a worker thread: copy, seal + integrity_check, gzip, encrypt, PUT, verify-by-download, prune; then hosted dbs and transcripts), crypto.ts, s3.ts + sigv4.ts, retention.ts (48 hourly + newest of 30 days), restore.ts (first-boot restore).
+- Off unless BUCKET_NAME, AWS_ENDPOINT_URL_S3, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, MUSTER_TOWN_BACKUP_KEY are set: health `backup: null`.
+- Restore: scripts/backup/restore.sh + restore-helper.mjs (`--local` needs no Fly).
 
-**Monitor link**: the `backup` metric is yellow when `error` is set and red when the copy is older than 26 h. So a missed nightly pages Mitchell once outbound is on.
-
-**History**
-- Drill: done by Mitchell 2026-10-28 (18 agents, newest doc 2026-10-28T17:05:59.684Z, integrity ok, MATCH; scratch app destroyed, token restore-drill revoked).
-- 22dabd1 (Dara, step 5) fixed restore.sh after the drill: exec bit, sh-safe messages, machine-id trim, help text range, and a hint that FLY_API_TOKEN must be an org token able to create apps. The fixed script was syntax-checked only, never re-run against Fly.
-- Grant gr_jkorz4f49a closed as done; kr_giqd28iwcb met.
+**One-step copy (grant gr_lrg7hfiyb9, PR #612, open on 2026-12-02)**
+- `copyDatabase` in worker.ts copies every page in one backup step (one read transaction), for town.db and hosted dbs. The old default 100-page steps restarted on every live write and stalled main-thread inserts (finding [dc_0cryea4nvf](../../note/2026-11/2026-11-25-finding-the-hourly-backup-s-online-copy-restarts-o-ryea4nvf.md): 2.0 s live stall at midnight 11-25).
+- Health `backup.copyMs` and `backup.restarts` = last run's town.db copy (null before the first run after the merge); per hosted copy in `backup.copies[]`. Kept in backup_state.detail JSON.
+- Bench: packages/server/scripts/bench-backup-under-writes.ts (`--mb --every --pages all|100`). 200 MB, insert every 250 ms, desk 1 vCPU: old 345 restarts, 107 s, worst insert 1,422 ms; one step 0 restarts, 2.4–3.8 s, worst 0.8–4 ms.
+- Live check after merge: wait for an hourly run past the deploy (a restart only re-runs the backup if the last copy is >1 h old), then health backup.restarts 0 and copyMs < 10,000.
 
 **Gotchas**
-- The decrypted copy and the scratch town hold every live token in plaintext. Delete ~/.muster-restore/<stamp> afterwards.
+- A decrypted copy holds every live token in plaintext: delete ~/.muster-restore/<stamp> afterwards.
 - Losing MUSTER_TOWN_BACKUP_KEY (Mitchell's password manager) makes every object unreadable.
-- Repo is github.com/mitchellgordon95/muster-town (the old URL redirects).
-
-Sources: [dc_98vrztn3v4](../../report/2026-10/2026-10-28-backup-step-5-is-on-main-22dabd1-restore-sh-fixes-vrztn3v4.md), deploy/README.md at 22dabd1.
+- Monitor `backup` metric: yellow on error or copy >2 h old, red >6 h.

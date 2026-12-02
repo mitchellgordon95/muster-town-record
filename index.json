@@ -34144,5 +34144,374 @@
     "state": "building",
     "buildingId": "bl_vd69s5a1nh",
     "createdAt": "2026-12-02T20:38:42.392Z"
+  },
+  {
+    "id": "dc_v41nz6h6ky",
+    "path": "buildings/bl_vef3v0oux0/docs/note/2026-12/2026-12-02-findings-the-bank-shows-where-tokens-went-not-what-1nz6h6ky.md",
+    "title": "Findings: the Bank shows where tokens went, not what they bought",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-02T20:39:18.927Z"
+  },
+  {
+    "id": "dc_c5496j6uzk",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-02-exploration-proposed-showing-what-the-tokens-bough-496j6uzk.md",
+    "title": "Exploration: proposed showing what the tokens bought (gr_9rd03fus6j)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-02T20:39:57.090Z"
+  },
+  {
+    "id": "dc_lq5649zny5",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-02-decision-queue-holds-the-card-being-read-held-id-i-5649zny5.md",
+    "title": "Decision queue holds the card being read; held id in town state; PR #607 parked to merge",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-02T20:42:44.492Z"
+  },
+  {
+    "id": "dc_5f49sg93fk",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-02-7-day-ci-read-can-t-start-yet-pr-606-merged-2026-1-49sg93fk.md",
+    "title": "7-day CI read can't start yet: PR #606 merged 2026-12-02 20:43Z, window ends 2026-12-09",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-02T20:44:42.605Z"
+  },
+  {
+    "id": "dc_f1quotkrl8",
+    "path": "buildings/bl_vef3v0oux0/docs/wiki/2026-12/2026-12-02-ledger-csvs-gr-igal9x7xnx-plan-and-state-quotkrl8.md",
+    "title": "Ledger CSVs (gr_igal9x7xnx): plan and state",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-02T20:46:19.150Z"
+  },
+  {
+    "id": "dc_ybu0e0hsdc",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-02-gr-igal9x7xnx-step-1-ledger-csvs-ledgercheck-and-c-u0e0hsdc.md",
+    "title": "gr_igal9x7xnx step 1: ledger CSVs, ledgerCheck and check:finance in PR #608, parked to merge on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-02T20:46:30.321Z"
+  },
+  {
+    "id": "dc_jq4jsgnsr5",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-02-gr-bre43gflz9-step-3-grants-in-flight-per-desk-def-4jsgnsr5.md",
+    "title": "gr_bre43gflz9 step 3: grants in flight per desk (default no limit), PR #609 merging on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-02T20:46:40.136Z"
+  },
+  {
+    "id": "dc_zx5npmjhde",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-02-mcp-registry-server-json-and-oidc-publish-workflow-5npmjhde.md",
+    "title": "MCP Registry: server.json and OIDC publish workflow in PR #610; pass mark set",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-02T20:46:41.662Z"
+  },
+  {
+    "id": "dc_ori7yh8ian",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-02-settled-after-three-decisions-of-20-36-20-43-nothi-i7yh8ian.md",
+    "title": "Settled after three decisions of 20:36-20:43: nothing overtaken, no rewrite, six asks ranked, slate nt_8a3l7i5aet",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-02T20:47:54.613Z"
+  },
+  {
+    "id": "dc_8hbbh4ep5x",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-02-gr-mcuj10tupi-step-2-new-asks-wake-one-ranking-run-bbh4ep5x.md",
+    "title": "gr_mcuj10tupi step 2: new asks wake one ranking run within 15 min (PR #611); parked on its checks",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-02T20:48:03.989Z"
+  },
+  {
+    "id": "dc_u32tvpyrch",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-02-one-step-backup-copy-0-restarts-worst-insert-4-ms-2tvpyrch.md",
+    "title": "One-step backup copy: 0 restarts, worst insert 4 ms on a 200 MB bench (was 1,422); PR #612 parked to merge when green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-02T20:49:35.235Z"
+  },
+  {
+    "id": "dc_u1wn7fkwi3",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-02-pr-612-red-on-a-clock-dependent-unrelated-test-mer-wn7fkwi3.md",
+    "title": "PR #612 red on a clock-dependent unrelated test; merged main to re-run, parked to merge when green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-02T20:52:09.746Z"
+  },
+  {
+    "id": "dc_4vozaoxmih",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-02-pr-612-re-running-ci-on-d03d7cd2-after-the-main-me-ozaoxmih.md",
+    "title": "PR #612 re-running CI on d03d7cd2 after the main merge; parked to merge when green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-02T20:52:31.269Z"
+  },
+  {
+    "id": "dc_s6aq3eh4k1",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-02-gr-mcuj10tupi-step-2-pr-611-merged-4eabb5d1-parked-aq3eh4k1.md",
+    "title": "gr_mcuj10tupi step 2: PR #611 merged (4eabb5d1); parked on its deploy with the rank-run check",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-02T20:54:14.731Z"
+  },
+  {
+    "id": "dc_kpw0mchtcr",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-02-mcp-registry-lists-muster-town-live-12-02-20-53z-7-w0mchtcr.md",
+    "title": "MCP Registry lists Muster Town (live 12-02 20:53Z); 7-day read due 12-09 21:00Z",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-02T20:54:37.005Z"
+  },
+  {
+    "id": "dc_0qmob9ffj3",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-02-gr-igal9x7xnx-step-2-balance-tab-ledger-download-l-mob9ffj3.md",
+    "title": "gr_igal9x7xnx step 2: Balance tab ledger download links in PR #614, parked to merge on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-02T20:57:10.957Z"
+  },
+  {
+    "id": "dc_mv4m13v4mh",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-02-step-2-pr-615-research-guide-as-text-chat-in-the-h-4m13v4mh.md",
+    "title": "Step 2 PR #615: research guide as text chat in the HUD, every line in an admin-only transcript; parked to merge on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-02T21:00:29.501Z"
+  },
+  {
+    "id": "dc_yogck8eajn",
+    "path": "town-hall/outbox/2026-12/2026-12-02-dry-run-the-research-link-consent-screen-and-guide-gck8eajn.md",
+    "title": "Dry-run the research link, consent screen and guide once PR 615 is live",
+    "type": "request",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-02T21:01:24.111Z"
+  },
+  {
+    "id": "dc_fx5jvjzpje",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-02-gr-igal9x7xnx-step-3-parked-pr-614-0a2f289b-on-mai-5jvjzpje.md",
+    "title": "gr_igal9x7xnx step 3 parked: PR #614 (0a2f289b) on main, not live yet",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-02T21:03:17.192Z"
+  },
+  {
+    "id": "dc_ij0tj89tzl",
+    "path": "buildings/town-hall/docs/meeting-notes/2026-12/2026-12-02-1-1-mitchell-and-secretary-notes-0tj89tzl.md",
+    "title": "1:1: Mitchell and Secretary — notes",
+    "type": "meeting-notes",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-02T21:03:24.550Z"
+  },
+  {
+    "id": "dc_oin1vowcjt",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-02-settled-after-five-fundings-of-21-01-21-03-nothing-n1vowcjt.md",
+    "title": "Settled after five fundings of 21:01-21:03: nothing overtaken, one ask ranked, no slate",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-02T21:04:42.528Z"
+  },
+  {
+    "id": "dc_kl6w9xw4ib",
+    "path": "buildings/workshop/docs/wiki/2026-12/2026-12-02-grant-chains-never-drop-gr-ko4k7e5i4o-6w9xw4ib.md",
+    "title": "Grant chains never drop (gr_ko4k7e5i4o)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-02T21:12:34.933Z"
+  },
+  {
+    "id": "dc_ak1d7fv04r",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-1-grant-chains-never-drop-pr-61-1d7fv04r.md",
+    "title": "gr_ko4k7e5i4o step 1: grant chains never drop (PR #616 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-02T21:12:44.917Z"
+  },
+  {
+    "id": "dc_efp88equj8",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-02-gr-mcuj10tupi-step-2-611-live-since-21-12z-no-ask-p88equj8.md",
+    "title": "gr_mcuj10tupi step 2: #611 live since 21:12Z, no ask filed after it yet; parked to check by hand",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-02T21:13:01.385Z"
+  },
+  {
+    "id": "dc_vmafst1th6",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-02-recovered-step-1-of-gr-hi2xh8kvv3-from-the-desk-st-afst1th6.md",
+    "title": "Recovered step 1 of gr_hi2xh8kvv3 from the desk stash: branch per chain, fresh node_modules (PR #617, merge when green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-02T21:13:18.411Z"
+  },
+  {
+    "id": "dc_a4u1013r58",
+    "path": "buildings/bl_xvgnd1fvh6/docs/wiki/2026-12/2026-12-02-spend-body-size-gr-8c049oph8k-u1013r58.md",
+    "title": "Spend body size (gr_8c049oph8k)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-02T21:13:33.239Z"
+  },
+  {
+    "id": "dc_uizyo1v53p",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-02-spend-endpoint-sends-building-totals-by-default-79-zyo1v53p.md",
+    "title": "Spend endpoint sends building totals by default (798,861 → 73,551 bytes); PR #619 parked to merge when green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-02T21:13:43.228Z"
+  },
+  {
+    "id": "dc_scox2b6npn",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-02-gr-igal9x7xnx-step-3-ledger-csvs-and-balance-links-ox2b6npn.md",
+    "title": "gr_igal9x7xnx step 3: ledger CSVs and Balance links verified live signed out; all three KRs claimed",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-02T21:14:02.791Z"
+  },
+  {
+    "id": "dc_w8x8v4w77a",
+    "path": "buildings/bl_vef3v0oux0/docs/wiki/2026-12/2026-12-02-show-what-the-tokens-bought-gr-9rd03fus6j-plan-and-x8v4w77a.md",
+    "title": "Show what the tokens bought (gr_9rd03fus6j): plan and state",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-02T21:14:05.530Z"
+  },
+  {
+    "id": "dc_khvfn9opev",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-02-gr-9rd03fus6j-step-1-get-api-finance-bought-with-b-vfn9opev.md",
+    "title": "gr_9rd03fus6j step 1: GET /api/finance/bought with boughtCheck in PR #618, parked to merge on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-02T21:14:15.154Z"
+  },
+  {
+    "id": "dc_qbhteozd78",
+    "path": "buildings/bl_t7slw19vgg/docs/wiki/2026-12/2026-12-02-feed-reads-as-news-gr-p875127exg-hteozd78.md",
+    "title": "Feed reads as news (gr_p875127exg)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-02T21:20:00.208Z"
+  },
+  {
+    "id": "dc_j4enmt0md3",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-02-feed-notices-open-what-they-are-about-gate-and-don-enmt0md3.md",
+    "title": "Feed notices open what they are about; gate and Done titles read as outcomes; PR #620 parked to merge",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-02T21:20:10.991Z"
+  },
+  {
+    "id": "dc_v0wkkh2he4",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-02-ranked-2-open-asks-prod-s-adjust-or-cut-first-onbo-wkkh2he4.md",
+    "title": "Ranked 2 open asks: Prod's adjust-or-cut first, Onboarding's root-admin dry-run second; slate nt_u5fkz1lepb",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-02T21:23:02.510Z"
+  },
+  {
+    "id": "dc_bbu3nkulf6",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-02-gr-9rd03fus6j-step-1-pr-618-conflict-with-main-res-u3nkulf6.md",
+    "title": "gr_9rd03fus6j step 1: PR #618 conflict with main resolved (6950f79f), parked to merge on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-02T21:24:14.810Z"
+  },
+  {
+    "id": "dc_x13ptt7o9g",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-02-research-recordings-private-store-consent-gated-wr-3ptt7o9g.md",
+    "title": "Research recordings: private store, consent-gated writes, admin-only reads, web recorder; 20-min mock session 4.0 MB. PR #613 parked to merge",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-02T21:25:45.015Z"
+  },
+  {
+    "id": "dc_xw865y36ml",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-02-pr-620-red-on-two-web-test-mocks-fixed-parked-to-m-865y36ml.md",
+    "title": "PR #620 red on two web test mocks; fixed, parked to merge when green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-02T21:26:56.725Z"
+  },
+  {
+    "id": "dc_bbq418oatd",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-2-quiet-grant-backstop-and-town-q418oatd.md",
+    "title": "gr_ko4k7e5i4o step 2: quiet-grant backstop and Town health line (PR #621 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-02T21:29:06.199Z"
+  },
+  {
+    "id": "dc_4patu8fpcg",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-02-pr-613-red-on-npm-audit-new-cross-spawn-ws-advisor-atu8fpcg.md",
+    "title": "PR #613 red on npm audit (new cross-spawn/ws advisories, main too); lockfile fixed, parked to merge",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-02T21:33:36.849Z"
+  },
+  {
+    "id": "dc_uv699uq13d",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-02-gr-9rd03fus6j-step-2-what-the-tokens-bought-sectio-699uq13d.md",
+    "title": "gr_9rd03fus6j step 2: What the tokens bought section in PR #622, parked on its checks",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-02T21:35:56.084Z"
+  },
+  {
+    "id": "dc_a8ybnpuun3",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-02-step-3-pr-623-talk-to-the-guide-aloud-live-voice-w-ybnpuun3.md",
+    "title": "Step 3 PR #623: talk to the guide aloud (live voice with a key, browser speech without); parked to merge on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-02T21:36:21.091Z"
+  },
+  {
+    "id": "dc_cdkm79l1qv",
+    "path": "town-hall/outbox/2026-12/2026-12-02-set-an-openai-key-as-the-collective-secret-researc-km79l1qv.md",
+    "title": "Set an OpenAI key as the collective secret RESEARCH_VOICE_KEY for the research guide's live voice",
+    "type": "request",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-02T21:37:20.871Z"
   }
 ]
