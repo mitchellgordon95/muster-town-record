@@ -10,15 +10,13 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "bl_vd69s5a1nh"
 createdAt: "2026-11-24T22:02:03.985Z"
-updatedAt: "2026-11-24T22:33:46.581Z"
+updatedAt: "2026-12-02T17:03:06.445Z"
 ---
-Grant gr_cyqzweu6ed. Step 1 PR #592 (356445fb) is live (health c47d6167, started 2026-11-24T22:24:37Z). Step 2 PR #599 merged to main as be1d9885; at 2026-11-24 22:33Z it was not yet on prod (prod a183b2c6). Step 3 (as_27xrutz5lu) parked on deploy be1d9885 with API checks verifying kr_prvi7xacqh; the 7-day read (kr_lr3buf0v8n) needs a manager-scheduled session about 7 days after be1d9885 is live (≈2026-12-02).
+Grant gr_cyqzweu6ed (step 3 = as_3gh8rhkg05, 2026-12-02). Steps 1-2 live (PR #592, #599). kr_jus9bzg48h claimed (verified live), kr_prvi7xacqh met (parked live checks), kr_lr3buf0v8n claimed by step 3. The manager closes the grant.
 
-- **7-day read plan.** `GET https://muster.town/api/client-errors` only returns the last 24 h, so read it daily (or query the table) across the window; per kind: count, firstCommit, panel/source; fix in a small PR if ours or trivial, else assign to the owning building with message + first commit. Report rows/day (kinds/day; cap 100 new kinds/UTC day) and bundle size added. Expect the crash-test kind (on purpose) and minified-frame duplicates (one kind per build for the same bug).
-- **Live URLs.** API at the root: `https://muster.town/api/client-errors` (`/workshop/api/...` returns SPA HTML). Client: `https://muster.town/workshop/#/crash-test`.
-- **kr_jus9bzg48h verified live 2026-11-24 22:26Z**: 3 headless loads of /workshop/#/crash-test showed "This panel crashed"; API listed one kind `panel: crash test: this panel throws on purpose @ Xw (main.js)`, firstCommit c47d6167, count 3. Still the only kind at 22:33Z.
-- **Capture.** web `panels/PanelBoundary.tsx` (componentDidCatch), web `clientErrors.ts` (window error, unhandledrejection), sendBeacon text/plain, at most 10 per page load.
-- **Server.** `packages/server/src/client-errors.ts`: POST takes guests, 30/hour per IP; GET public, last 24 h, `{from, to, deployedAt, kinds, total, newSinceDeploy}`.
-- **Core.** `packages/core/src/client-errors.ts`, migration 131, signature = `source: normalized message @ top frame`; `markNewSinceDeploy` pure. 100 new kinds a UTC day max, 30-day prune.
-- **Web.** `BrowserErrorsView` in StatsPanel.tsx, Town health tab, after the 24 h tiles.
-- **Docs.** Architecture map row "Browser errors"; docs/invariants/client-errors.md (3 invariants). Live-check line on [dc_88e2pvpm7a](2026-11-22-live-checks-on-a-deploy-wait-e2pvpm7a.md).
+- **7-day read (2026-11-24 22:00Z to 2026-12-02 17:01Z).** The `client.error.new` events (GET /api/events, page with `since=<id>`; 2,721 events scanned) show one new kind in the window: the on-purpose crash test (`Xw (main.js)`, c47d6167, 11-24 22:25Z). No real user error kind at all. Low traffic: the legible figures show 1 human user, 87 screen views in 14 days.
+- **How to read history.** GET /api/client-errors shows only the last 24 h. A new kind always appends `client.error.new`, so the event log is the full list of kinds; counts of known kinds are only in the table.
+- **Minified frame bug, fixed in PR #603.** The same crash test became a new kind on e05145dd (`Zw (main.js)`), because the top frame kept the minifier's function name. That made `newSinceDeploy` 1 for an old bug after each deploy. #603 drops names whose every dotted part is 1-3 chars (and `Object.`, `new`). Old rows keep their old signatures (they prune after 30 days).
+- **Bundle cost.** Capture (clientErrors.ts + PanelBoundary.tsx), esbuild minified with React external: about 1.6 KB, about 0.96 KB gzip.
+- **Live URLs.** API `https://muster.town/api/client-errors`; client `https://muster.town/workshop/#/crash-test`. Headless check: `chromium --headless=new --no-sandbox --virtual-time-budget=15000 --dump-dom <url>`.
+- **Code.** Core `packages/core/src/client-errors.ts` (migration 131), server `packages/server/src/client-errors.ts`, web `clientErrors.ts`, `panels/PanelBoundary.tsx`, `BrowserErrorsView` in StatsPanel.tsx. Invariants: docs/invariants/client-errors.md.

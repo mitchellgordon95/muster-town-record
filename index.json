@@ -33982,5 +33982,14 @@
     "state": "building",
     "buildingId": "bl_hzjw0z0zlz",
     "createdAt": "2026-12-02T00:11:01.426Z"
+  },
+  {
+    "id": "dc_xv5l0bz50j",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-02-browser-errors-7-days-no-real-user-error-kind-the-5l0bz50j.md",
+    "title": "Browser errors 7 days: no real user error kind; the crash test split by minified name, fixed in PR #603",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-02T17:03:23.223Z"
   }
 ]
