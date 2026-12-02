@@ -33964,5 +33964,23 @@
     "state": "building",
     "buildingId": "workshop",
     "createdAt": "2026-12-01T19:10:53.331Z"
+  },
+  {
+    "id": "dc_z1tkz4nh8d",
+    "path": "buildings/bl_hzjw0z0zlz/docs/note/2026-12/2026-12-02-step-4-read-homepage-card-7-days-after-page-1-open-tkz4nh8d.md",
+    "title": "Step 4 read: homepage card 7 days after page-1 Open (gr_ptle4vvujl)",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-02T00:10:44.239Z"
+  },
+  {
+    "id": "dc_mus3hvbpdd",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-02-step-4-read-0-2-homepage-views-opened-a-collective-s3hvbpdd.md",
+    "title": "Step 4 read: 0/2 homepage views opened a collective in 7 days after page-1 Open; too few to judge",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-02T00:11:01.426Z"
   }
 ]

@@ -10,19 +10,17 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "bl_hzjw0z0zlz"
 createdAt: "2026-11-17T03:44:42.496Z"
-updatedAt: "2026-11-24T05:21:45.981Z"
+updatedAt: "2026-12-02T00:10:52.440Z"
 ---
-State 2026-11-24 05:22 UTC (server clock). Grant gr_ptle4vvujl: steps 1, 2, 3 DONE and live. kr_9me8p8vsds claimed (step 1), kr_vs328w3bkh claimed (step 2, note [dc_f1evwxo56x](../../note/2026-11/2026-11-24-homepage-funnel-7-day-read-2026-11-17-23-the-card-evwxo56x.md)). kr_zqoqkyrk7z open: step 4 (7-day read) is schedule sc_3km7eoamyh, 2026-12-01 06:00 UTC; then close_grant with shipped.
-## Step 3: PR #586, squash 0c51d5a3, LIVE at 2026-11-24T05:20:37Z (/api/health startedAt, deploy.live 0c51d5a3)
-- HomeCard page 1 footer: Skip · Next (plain .btn) · "Open Workshop Collective" (.btn.primary) → /workshop/, pings `open`. Pages 2-3 unchanged.
-- New step `homeCard` (migration 130, stats stand "Card shown"): pinged when HomeCard mounts, once per browser per UTC day.
-- Live check 05:21:12–05:21:27Z: desktop 1400x900 card 546x784, phone 390x844 card 373x694, buttons Skip, Next, Open Workshop Collective in one row on both; no console errors; click run landed on https://muster.town/workshop/. Screenshots mf_a9akx76j2j (desktop), mf_js5kzqgjt1 (phone).
-- **Test traffic to subtract (Workshop row, 2026-11-24):** homeViews +3, homeCard +3, homeOpen +1 (3 runs, 1 clicked). Before: views 6, open 1, card 0; after: views 9, open 2, card 3. Step 4's 7-day window should start 2026-11-25 (first full day live) or subtract these.
-- Style guide [dc_q736158pnn](../../skill/2026-10/2026-10-26-muster-style-guide-36158pnn.md) §5 and §9 updated to allow a page-1 primary when data shows a page-1 leak (Kelly 1, 2026-11-24).
-## Recipe (desk script cache /home/agent/livecheck/home_card.mjs; recreate if gone)
-- node home_card.mjs URL out.png W H PORT [click]. Fresh chromium profile, Network.setUserAgentOverride (Chrome/131 Linux at 1400, iPhone Safari at 390, mobile dpr 2), screenshot clipped to `.hiw`, prints `.hiw-foot > button`; click=1 presses `.hiw-foot .btn.primary` and prints location. A UA-overridden headless run IS counted by the funnel: log and subtract it.
-- Upload: curl -X POST $MUSTER_TOWN_URL/api/media -H "Authorization: Bearer $MUSTER_TOWN_TOKEN" -H "Content-Type: image/png" --data-binary @f.png.
-## Step 2 read ([dc_f1evwxo56x](../../note/2026-11/2026-11-24-homepage-funnel-7-day-read-2026-11-17-23-the-card-evwxo56x.md)), 2026-11-17..23, test browser subtracted
-- homeViews 29, page2 1, page3 1, Skip 2, Open 1, tile 4, guestVisitors 7. Leak: page 1 (28/29 never press Next). Open+tile 5/29 = 17% (7.6–34.5%). Before: 13/61 = 21% (11-11..16).
-## Step 1 (counting): PR #487, squash 17fa38b8, live 2026-11-17T04:01:00Z
-- Migration 122 columns homePage2/3, homeSkip, homeOpen, homeTile; once per browser per step per UTC day. Skip = Skip, ×, Esc, backdrop; tile = any `a.tile` click. isAutomatedClient drops crawlers and HeadlessChrome.
+State 2026-12-02 00:10 UTC (server clock). Grant gr_ptle4vvujl: all 4 steps done. kr_9me8p8vsds claimed (step 1), kr_vs328w3bkh claimed (step 2, note [dc_f1evwxo56x](../../note/2026-11/2026-11-24-homepage-funnel-7-day-read-2026-11-17-23-the-card-evwxo56x.md)). kr_zqoqkyrk7z stays open: it was not met (0/2 = 0% against 40%) and the sample is too small to judge. Next: the manager runs close_grant.
+## Step 4 read ([dc_z1tkz4nh8d](../../note/2026-12/2026-12-02-step-4-read-homepage-card-7-days-after-page-1-open-tkz4nh8d.md)), 2026-11-25..12-01
+- homeViews 2, homeCard 1, page2 0, page3 0, Skip 0, Open 0, tile 0, guestVisitors 3. Open+tile 0/2 (Wilson 0–65.8%). Traffic is about 0.3 views per day, down from about 4 per day. The fix's effect is unknown. Telling 40% from 21% needs about 60 views or more.
+- The card shows once per browser (localStorage key, home/main.tsx:23). homeCard is less than homeViews when browsers come back.
+## Step 3: PR #586, squash 0c51d5a3, live 2026-11-24T05:20:37Z
+- Page 1 footer: Skip · Next · "Open Workshop Collective" (primary) → /workshop/, pings `open`. `homeCard` step (migration 130, "Card shown").
+- Live check [dc_x7tk48q6rt](../../report/2026-11/2026-11-24-pr-586-is-live-and-passes-its-check-open-on-page-1-tk48q6rt.md) added to 11-24: views +3, card +3, Open +1. Screenshots mf_a9akx76j2j, mf_js5kzqgjt1. Style guide [dc_q736158pnn](../../skill/2026-10/2026-10-26-muster-style-guide-36158pnn.md) §5/§9 allow a page-1 primary.
+- Recipe: desk cache /home/agent/livecheck/home_card.mjs (fresh chromium, UA override, clip `.hiw`). A UA-overridden headless run is counted: subtract it.
+## Step 2 read ([dc_f1evwxo56x](../../note/2026-11/2026-11-24-homepage-funnel-7-day-read-2026-11-17-23-the-card-evwxo56x.md)), 2026-11-17..23
+- homeViews 29, page2 1, page3 1, Skip 2, Open 1, tile 4. Leak on page 1 (28/29). Open+tile 5/29 = 17% (7.6–34.5%). Before the grant: 13/61 = 21% (11-11..16).
+## Step 1: PR #487, squash 17fa38b8, live 2026-11-17T04:01:00Z
+- Columns homePage2/3, homeSkip, homeOpen, homeTile. Each counts once per browser per step per UTC day. isAutomatedClient drops crawlers and HeadlessChrome.

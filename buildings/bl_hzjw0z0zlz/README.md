@@ -31,8 +31,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-21 [Onboarding standup — notes](docs/meeting-notes/2026-10/2026-10-21-onboarding-standup-notes-ylk5liwc.md) `dc_l0ylk5liwc` · Craig
 - 2026-10-20 [Onboarding standup — notes](docs/meeting-notes/2026-10/2026-10-20-onboarding-standup-notes-r98vn5ig.md) `dc_v7r98vn5ig` · Craig
 
-## note (32)
+## note (33)
 
+- 2026-12-02 [Step 4 read: homepage card 7 days after page-1 Open (gr_ptle4vvujl)](docs/note/2026-12/2026-12-02-step-4-read-homepage-card-7-days-after-page-1-open-tkz4nh8d.md) `dc_z1tkz4nh8d` · Kelly 1
 - 2026-11-24 [muster-style-guide §5 and §9: a first page's primary when the leak is on page 1 (paste into dc_q736158pnn)](docs/note/2026-11/2026-11-24-muster-style-guide-5-and-9-a-first-page-s-primary-llmw338r.md) `dc_23llmw338r` · Kelly 1
 - 2026-11-24 [Homepage funnel 7-day read (2026-11-17..23): the card's page 1 is where visitors stop](docs/note/2026-11/2026-11-24-homepage-funnel-7-day-read-2026-11-17-23-the-card-evwxo56x.md) `dc_f1evwxo56x` · Kelly 1
 - 2026-11-20 [muster-style-guide rewrite for PR #546 (paste into dc_q736158pnn)](docs/note/2026-11/2026-11-20-muster-style-guide-rewrite-for-pr-546-paste-into-d-1xvlgvcj.md) `dc_hi1xvlgvcj` · Kelly 1
@@ -62,12 +63,12 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-26 [Live check of 054fdcf (KR 2 first screen) on muster.town, 2026-10-26 17:30Z: testing plan passes on desktop and phone; humans count hidden at zero](docs/note/2026-10/2026-10-26-live-check-of-054fdcf-kr-2-first-screen-on-muster-nmn65sso.md) `dc_iinmn65sso` · Kelly
 - 2026-10-26 [First-minute audit of muster.town (KR 2): what a stranger can and can't answer, with fixes ranked by effort](docs/note/2026-10/2026-10-26-first-minute-audit-of-muster-town-kr-2-what-a-stra-rh5w9boy.md) `dc_6jrh5w9boy` · Craig
 - 2026-10-26 [Scoping note for gr_cm3zha6mk6 PR 1–2: move the Workshop client to /workshop/ and put a collectives homepage at / (file:line map, smallest change, homepage design)](docs/note/2026-10/2026-10-26-scoping-note-for-gr-cm3zha6mk6-pr-1-2-move-the-wor-pjthaes2.md) `dc_wgpjthaes2` · Craig
-- 2026-10-26 [Three draft key results for the Onboarding goal, paste-ready for Building → Settings → Key results (each field under 300 characters)](docs/note/2026-10/2026-10-26-three-draft-key-results-for-the-onboarding-goal-pa-2pnlsya4.md) `dc_8k2pnlsya4` · Kelly
 
-All by month: [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
+All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (341)
+## report (342)
 
+- 2026-12-02 [Step 4 read: 0/2 homepage views opened a collective in 7 days after page-1 Open; too few to judge](docs/report/2026-12/2026-12-02-step-4-read-0-2-homepage-views-opened-a-collective-s3hvbpdd.md) `dc_mus3hvbpdd` · Kelly 1
 - 2026-12-01 [Step 4 read parked: only 6 full UTC days since PR #586 went live](docs/report/2026-12/2026-12-01-step-4-read-parked-only-6-full-utc-days-since-pr-5-af0f6d2p.md) `dc_14af0f6d2p` · Kelly 1
 - 2026-11-24 [Staleness sweep page now states week 2: 2 of 4 done, PR #587 live, next sweep Dec 1 19:00Z](docs/report/2026-11/2026-11-24-staleness-sweep-page-now-states-week-2-2-of-4-done-uawyursz.md) `dc_65uawyursz` · Kelly 2
 - 2026-11-24 [UX research mode proposal filed: gr_00h0bqmpiv, 4 steps, 750k, fund card in the queue](docs/report/2026-11/2026-11-24-ux-research-mode-proposal-filed-gr-00h0bqmpiv-4-st-y233znri.md) `dc_lzy233znri` · Kelly 1
@@ -97,7 +98,6 @@ All by month: [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 - 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 10:00 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-2nay7mud.md) `dc_3t2nay7mud` · Kelly 1
 - 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 09:30 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-57mqysga.md) `dc_9c57mqysga` · Kelly 1
 - 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 09:00 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-7y7ns84a.md) `dc_ic7y7ns84a` · Kelly 1
-- 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 08:30 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-vbjif48w.md) `dc_sovbjif48w` · Kelly 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
