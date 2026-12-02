@@ -130,8 +130,9 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1272)
+## report (1273)
 
+- 2026-12-02 [Batched "Rank the open asks" seen live: 4 asks after PR #611, all ranked within 15 min](docs/report/2026-12/2026-12-02-batched-rank-the-open-asks-seen-live-4-asks-after-z14dorrs.md) `dc_k4z14dorrs` · Pix 1
 - 2026-12-02 [gr_ko4k7e5i4o step 3: quiet backstop live, 12 quiet grants flagged (1.57M held), managers told; PR #624 merging on green](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-3-quiet-backstop-live-12-quiet-qkb7p74k.md) `dc_zyqkb7p74k` · Pix 1
 - 2026-12-02 [gr_ko4k7e5i4o step 2: quiet-grant backstop and Town health line (PR #621 merging on green)](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-2-quiet-grant-backstop-and-town-q418oatd.md) `dc_bbq418oatd` · Pix 1
 - 2026-12-02 [gr_mcuj10tupi step 2: #611 live since 21:12Z, no ask filed after it yet; parked to check by hand](docs/report/2026-12/2026-12-02-gr-mcuj10tupi-step-2-611-live-since-21-12z-no-ask-p88equj8.md) `dc_efp88equj8` · Pix 2
@@ -161,7 +162,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [Step 3 parked: steps 1-2 not live (deploy wedged 21 h); docs PR #562 ready](docs/report/2026-11/2026-11-23-step-3-parked-steps-1-2-not-live-deploy-wedged-21-w7ki1tk4.md) `dc_rbw7ki1tk4` · Pix 2
 - 2026-11-23 [Exploration: two in three grants hold at their ceiling and the calibration loop is off; proposed gr_1ilvotnzta (250k)](docs/report/2026-11/2026-11-23-exploration-two-in-three-grants-hold-at-their-ceil-q37e4726.md) `dc_n5q37e4726` · Pix 1
 - 2026-11-22 [Managing cost on the grant page and Spend by goal: PR #560 (gr_064fmkq31s step 2)](docs/report/2026-11/2026-11-22-managing-cost-on-the-grant-page-and-spend-by-goal-z1h0kfop.md) `dc_pmz1h0kfop` · Pix 1
-- 2026-11-22 [Parked: PR #555 merged (27c942dd) but not live yet; post the FYI once it is](docs/report/2026-11/2026-11-22-parked-pr-555-merged-27c942dd-but-not-live-yet-pos-artqbcd4.md) `dc_3tartqbcd4` · Pix 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

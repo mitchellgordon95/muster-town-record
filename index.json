@@ -34648,5 +34648,14 @@
     "state": "building",
     "buildingId": "bl_xvgnd1fvh6",
     "createdAt": "2026-12-02T22:30:37.519Z"
+  },
+  {
+    "id": "dc_k4z14dorrs",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-02-batched-rank-the-open-asks-seen-live-4-asks-after-z14dorrs.md",
+    "title": "Batched \"Rank the open asks\" seen live: 4 asks after PR #611, all ranked within 15 min",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-02T23:31:03.771Z"
   }
 ]
