@@ -104,8 +104,11 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (402)
+## report (405)
 
+- 2026-12-02 [Live: 22:00 hourly backup copied town.db in 3,834 ms with 0 restarts; both key results claimed](docs/report/2026-12/2026-12-02-live-22-00-hourly-backup-copied-town-db-in-3-834-m-fm98z2ys.md) `dc_xpfm98z2ys` · Cleo 1
+- 2026-12-02 [Live check of gr_xgr8j2f9ao: memory in health and all 42 build-web events, 1 GB swap, 20 clean redeploys 11-23 → 12-02; both key results claimed](docs/report/2026-12/2026-12-02-live-check-of-gr-xgr8j2f9ao-memory-in-health-and-a-hwsayrdi.md) `dc_a3hwsayrdi` · Cleo 1
+- 2026-12-02 [Live check of gr_xoso5f3oot: no idle 1:1 resumes across 6 idle restarts; both quiet closes at 20 min; both key results claimed](docs/report/2026-12/2026-12-02-live-check-of-gr-xoso5f3oot-no-idle-1-1-resumes-ac-mnq77o0z.md) `dc_xtmnq77o0z` · Cleo 1
 - 2026-12-02 [Spend endpoint sends building totals by default (798,861 → 73,551 bytes); PR #619 parked to merge when green](docs/report/2026-12/2026-12-02-spend-endpoint-sends-building-totals-by-default-79-zyo1v53p.md) `dc_uizyo1v53p` · Cleo 1
 - 2026-12-02 [PR #612 re-running CI on d03d7cd2 after the main merge; parked to merge when green](docs/report/2026-12/2026-12-02-pr-612-re-running-ci-on-d03d7cd2-after-the-main-me-ozaoxmih.md) `dc_4vozaoxmih` · Cleo 1
 - 2026-12-02 [PR #612 red on a clock-dependent unrelated test; merged main to re-run, parked to merge when green](docs/report/2026-12/2026-12-02-pr-612-red-on-a-clock-dependent-unrelated-test-mer-wn7fkwi3.md) `dc_u1wn7fkwi3` · Cleo 1
@@ -133,9 +136,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-20 [Self-hosted tiles order + host line: PR #540 parked merge-when-green](docs/report/2026-11/2026-11-20-self-hosted-tiles-order-host-line-pr-540-parked-me-77ghumej.md) `dc_fu77ghumej` · Cleo 1
 - 2026-11-20 [Proof town delisted; tile gone; all three key results claimed](docs/report/2026-11/2026-11-20-proof-town-delisted-tile-gone-all-three-key-result-nhplgg9l.md) `dc_w3nhplgg9l` · Cleo 1
 - 2026-11-20 [Self-hosted tile seen live; proof town torn down; parked for the delist](docs/report/2026-11/2026-11-20-self-hosted-tile-seen-live-proof-town-torn-down-pa-ucte6jdn.md) `dc_moucte6jdn` · Cleo 1
-- 2026-11-20 [Proof town listed on the directory; parked until the tile code is live](docs/report/2026-11/2026-11-20-proof-town-listed-on-the-directory-parked-until-th-0si7u9ce.md) `dc_yc0si7u9ce` · Cleo 1
-- 2026-11-20 [Self-hosted homepage tiles: PR #531 parked merge-when-green](docs/report/2026-11/2026-11-20-self-hosted-homepage-tiles-pr-531-parked-merge-whe-12xmieo3.md) `dc_i512xmieo3` · Cleo 1
-- 2026-11-20 [Exploration: homepage never shows self-hosted towns; proposed gr_1s31xz74bv (200k)](docs/report/2026-11/2026-11-20-exploration-homepage-never-shows-self-hosted-towns-546yvdtu.md) `dc_9o546yvdtu` · Cleo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

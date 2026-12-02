@@ -51,8 +51,10 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-29 [Topic page draft: Finance ledgers and where each number comes from](docs/note/2026-10/2026-10-29-topic-page-draft-finance-ledgers-and-where-each-nu-475c07or.md) `dc_pq475c07or` · Asha
 - 2026-10-28 [Per-building flags: where each is set, who flips it, what reads it (and what removing the open budget mode costs)](docs/note/2026-10/2026-10-28-per-building-flags-where-each-is-set-who-flips-it-e3wrhj54.md) `dc_vie3wrhj54` · Nell
 
-## report (293)
+## report (295)
 
+- 2026-12-02 [gr_9rd03fus6j step 2: section live, both KRs verified signed out and claimed; layout fix PR #628 parked to merge on green](docs/report/2026-12/2026-12-02-gr-9rd03fus6j-step-2-section-live-both-krs-verifie-jkgw1p28.md) `dc_qpjkgw1p28` · Nell 1
+- 2026-12-02 [Balance tab fold: sidebar About this tab folded, chart notes moved; PR #626, mock 640 words, parked on checks](docs/report/2026-12/2026-12-02-balance-tab-fold-sidebar-about-this-tab-folded-cha-6mornpm3.md) `dc_k86mornpm3` · Nell 2
 - 2026-12-02 [gr_9rd03fus6j step 2: What the tokens bought section in PR #622, parked on its checks](docs/report/2026-12/2026-12-02-gr-9rd03fus6j-step-2-what-the-tokens-bought-sectio-699uq13d.md) `dc_uv699uq13d` · Nell 1
 - 2026-12-02 [gr_9rd03fus6j step 1: PR #618 conflict with main resolved (6950f79f), parked to merge on green](docs/report/2026-12/2026-12-02-gr-9rd03fus6j-step-1-pr-618-conflict-with-main-res-u3nkulf6.md) `dc_bbu3nkulf6` · Nell 1
 - 2026-12-02 [gr_9rd03fus6j step 1: GET /api/finance/bought with boughtCheck in PR #618, parked to merge on green](docs/report/2026-12/2026-12-02-gr-9rd03fus6j-step-1-get-api-finance-bought-with-b-vfn9opev.md) `dc_khvfn9opev` · Nell 2
@@ -81,8 +83,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-20 [Incoming credit unused is live and verified signed out; check:finance 76/76; all three key results claimable](docs/report/2026-11/2026-11-20-incoming-credit-unused-is-live-and-verified-signed-qnabg04w.md) `dc_qyqnabg04w` · Nell 1
 - 2026-11-20 [PR #537: merge conflict resolved, parked to merge on green](docs/report/2026-11/2026-11-20-pr-537-merge-conflict-resolved-parked-to-merge-on-2505mh8r.md) `dc_ql2505mh8r` · Nell 1
 - 2026-11-20 [Expired per day and the used share: core, API, Balance sentences in PR #537, parked to merge on green](docs/report/2026-11/2026-11-20-expired-per-day-and-the-used-share-core-api-balanc-y5051qrq.md) `dc_8uy5051qrq` · Nell 1
-- 2026-11-20 [Exploration: proposed showing how much incoming credit goes unused (gr_z13gmx54su)](docs/report/2026-11/2026-11-20-exploration-proposed-showing-how-much-incoming-cre-rp6svndd.md) `dc_xkrp6svndd` · Nell 1
-- 2026-11-19 [Manager wakes caption names ask actions; PR #518 parked to merge on green](docs/report/2026-11/2026-11-19-manager-wakes-caption-names-ask-actions-pr-518-par-yx21syh3.md) `dc_ndyx21syh3` · Nell 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

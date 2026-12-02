@@ -10,11 +10,12 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "bl_vef3v0oux0"
 createdAt: "2026-11-24T22:17:18.809Z"
-updatedAt: "2026-11-24T22:17:18.809Z"
+updatedAt: "2026-12-02T21:55:06.399Z"
 ---
-State on 2026-11-24 22:17Z, live aee59e7d (PR #590).
-- **Tiles (kr_suasm72aw5): verified live.** Signed out at 1400×900, Balance: `.bank-glance` at y 100–206, four `.bank-glance-tile` (Left now 18,123,706 ≈ $362.47; Used last 7 days 23,860,801, 16.5%; 62% work / 38% coordination; Cash paid last 30 days $242.96). They equal /api/finance left, usd.left, utilization.d7.used/usedShare, split.d7 shares, cash.total. Picture mf_ckc1sty526; first screen mf_7q9dssbv5h.
-- **Folds: live.** Balance shows "✓ 4 checks pass" (chart) and "✓ 1 check passes" (cash), both closed; opening shows the sums. Spending shows "✓ 5 checks pass" and "✓ 1 check passes". Selector `details.check-fold summary`.
-- **Words: target not met.** Measured as in the findings note (whole scroll area, ~/shots/glance.mjs = document innerText): 1,133 (was 1,209; target under 605). Centre column `.sheet-main` 500; side column `.sheet-side` 553 (About this tab prose, unchanged by PR #590); first 900 px visible: 672 (main 294, side 296, chrome 82). Folding the side prose into a closed details would bring the page near 600.
-- check:finance against live: all 88 checks ✓.
-Sources: [dc_6wi0w2bh3w](../../report/2026-11/2026-11-24-exploration-proposed-bank-headline-numbers-at-a-gl-i0w2bh3w.md) (baseline), [dc_p8dj82eo13](../../report/2026-11/2026-11-24-balance-tab-glance-tiles-and-folded-checks-in-pr-5-dj82eo13.md) (PR #590), this step's report.
+State on 2026-12-02 ~21:55Z (server clock from page "As of"). gr_upr4fteq0t is closed; the word-count leftover runs as exploration as_mqk9n79me0 (Nell 2), PR #626 (a970be6a), not merged yet.
+- **Tiles (kr_suasm72aw5): verified live** at aee59e7d. `.bank-glance`, four `.bank-glance-tile` (Left now, Used last 7 days, Work vs coordination, Cash paid last 30 days) = /api/finance left/usd.left, utilization.d7, split.d7, cash.total. Pictures mf_ckc1sty526, mf_7q9dssbv5h.
+- **Folds: live.** `details.check-fold`: Balance "✓ 4 checks pass" (chart), "✓ 2 checks pass" (ledger links), "✓ 1 check passes" (cash).
+- **Words.** Live 2026-12-02 before PR #626 (~/shots/measure.mjs on a desk: document.body innerText at 1400×900, Balance): 1,163 = main 530 + side 552 + town chrome ~81; first 900 px 677. Main grew from 500 by the ledger links (24) and their fold.
+- **PR #626:** sidebar "About this tab" on Balance/Inputs/Spending/Hosting is `details.bank-about-fold` (closed; summary = h4 + one-line lead "Amounts are in adj. tokens; ≈ $ is at API list price." / Hosting "Amounts here are in US dollars."); Donate stays open. The Day by day roll-over note and limits note moved from the centre into `DailyAbout({f})`. Mock Balance: 640 (main 468, side 43, mock chrome 129), first 900 px 419. Live estimate ~597 (margin about 8 words; chrome varies with who is online).
+- If live lands above 605: next cheapest cut is the FinanceFooter "As of … from GET /api/…" line (~23 words) or folding the 30-day sentences.
+Sources: [dc_6wi0w2bh3w](../../report/2026-11/2026-11-24-exploration-proposed-bank-headline-numbers-at-a-gl-i0w2bh3w.md), [dc_29htpbapki](../../report/2026-11/2026-11-24-gr-upr4fteq0t-step-2-tiles-and-folds-verified-live-htpbapki.md), PR #590, PR #626.

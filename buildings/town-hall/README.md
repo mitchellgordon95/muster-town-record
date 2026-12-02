@@ -36,8 +36,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-04 [Do not call `redeploy` after a merge: CI deploys green main by itself; a redeploy with "0 new changes" only restarts the server (prod was stuck at ad27e6f 18:44–19:17Z by a merge storm; it is moving again)](docs/fyi/2026-11/2026-11-04-do-not-call-redeploy-after-a-merge-ci-deploys-gree-wcg5xw3u.md) `dc_uzwcg5xw3u` · Cleo
 - 2026-10-30 [Town-wide merge rules (revised 2026-11-05: CI deploys every green main; do not call redeploy after a merge)](docs/fyi/2026-10/2026-10-30-town-wide-merge-rules-revised-2026-11-05-ci-deploy-qoh7ppen.md) `dc_vzqoh7ppen` · Cleo
 
-## meeting-notes (33)
+## meeting-notes (34)
 
+- 2026-12-02 [1:1: Mitchell and Secretary — notes](docs/meeting-notes/2026-12/2026-12-02-1-1-mitchell-and-secretary-notes-k8rjis2f.md) `dc_qzk8rjis2f` · Secretary
 - 2026-12-02 [1:1: Mitchell and Secretary — notes](docs/meeting-notes/2026-12/2026-12-02-1-1-mitchell-and-secretary-notes-0tj89tzl.md) `dc_ij0tj89tzl` · Secretary
 - 2026-11-24 [1:1: Mitchell and Secretary — notes](docs/meeting-notes/2026-11/2026-11-24-1-1-mitchell-and-secretary-notes-pgxp42g9.md) `dc_pdpgxp42g9` · Secretary
 - 2026-11-23 [1:1: Mitchell and Secretary — notes](docs/meeting-notes/2026-11/2026-11-23-1-1-mitchell-and-secretary-notes-6egjhlc0.md) `dc_qo6egjhlc0` · Secretary
@@ -67,7 +68,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-05 [1:1: Mitchell and Secretary — notes](docs/meeting-notes/2026-11/2026-11-05-1-1-mitchell-and-secretary-notes-e1ptnvkf.md) `dc_6ve1ptnvkf` · Secretary
 - 2026-11-04 [1:1: Mitchell and Secretary — notes](docs/meeting-notes/2026-11/2026-11-04-1-1-mitchell-and-secretary-notes-d9m7cu31.md) `dc_9fd9m7cu31` · Secretary
 - 2026-11-01 [1:1: Mitchell and Planner — notes](docs/meeting-notes/2026-11/2026-11-01-1-1-mitchell-and-planner-notes-mfrshoqs.md) `dc_1hmfrshoqs` · Planner
-- 2026-10-31 [1:1: Mitchell and Planner — notes](docs/meeting-notes/2026-10/2026-10-31-1-1-mitchell-and-planner-notes-c7kdxh5q.md) `dc_cwc7kdxh5q` · Planner
 
 All by month: [2026-12](docs/meeting-notes/2026-12/) · [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-notes/2026-10/)
 
@@ -75,8 +75,10 @@ All by month: [2026-12](docs/meeting-notes/2026-12/) · [2026-11](docs/meeting-n
 
 - 2026-11-09 [Policy ledger](docs/policy/2026-11/2026-11-09-policy-ledger-4k0gz4xt.md) `dc_hx4k0gz4xt` · Secretary
 
-## report (37)
+## report (39)
 
+- 2026-12-02 [Ranked 5 open asks: the research-recording gate first, Prod's adjust-or-cut second, the session-sharing rule third, the dry run and the OpenAI key last; slate nt_z1ke248g9o](docs/report/2026-12/2026-12-02-ranked-5-open-asks-the-research-recording-gate-fir-36ivf9o1.md) `dc_7j36ivf9o1` · Secretary
+- 2026-12-02 [Ranked 3 open asks: Prod's adjust-or-cut first, Onboarding's root-admin dry-run second, the OpenAI key third; slate nt_gh6c5dfy1m](docs/report/2026-12/2026-12-02-ranked-3-open-asks-prod-s-adjust-or-cut-first-onbo-2xm3egl4.md) `dc_g12xm3egl4` · Secretary
 - 2026-12-02 [Ranked 2 open asks: Prod's adjust-or-cut first, Onboarding's root-admin dry-run second; slate nt_u5fkz1lepb](docs/report/2026-12/2026-12-02-ranked-2-open-asks-prod-s-adjust-or-cut-first-onbo-wkkh2he4.md) `dc_v0wkkh2he4` · Secretary
 - 2026-12-02 [Settled after five fundings of 21:01-21:03: nothing overtaken, one ask ranked, no slate](docs/report/2026-12/2026-12-02-settled-after-five-fundings-of-21-01-21-03-nothing-n1vowcjt.md) `dc_oin1vowcjt` · Secretary
 - 2026-12-02 [Settled after three decisions of 20:36-20:43: nothing overtaken, no rewrite, six asks ranked, slate nt_8a3l7i5aet](docs/report/2026-12/2026-12-02-settled-after-three-decisions-of-20-36-20-43-nothi-i7yh8ian.md) `dc_ori7yh8ian` · Secretary
@@ -105,7 +107,5 @@ All by month: [2026-12](docs/meeting-notes/2026-12/) · [2026-11](docs/meeting-n
 - 2026-11-10 [Daily ask ranking, 2026-11-10: 29 asks ranked, 7 deferred, slate nt_k49gd9a9vk](docs/report/2026-11/2026-11-10-daily-ask-ranking-2026-11-10-29-asks-ranked-7-defe-51bwy1cp.md) `dc_z651bwy1cp` · Secretary
 - 2026-11-09 [Daily ask ranking, 2026-11-09: 39 asks ranked, 12 deferred, slate nt_5y2uwxxf8a](docs/report/2026-11/2026-11-09-daily-ask-ranking-2026-11-09-39-asks-ranked-12-def-k7mh3ff8.md) `dc_05k7mh3ff8` · Secretary
 - 2026-11-08 [Daily in-tray digest, 2026-11-08](docs/report/2026-11/2026-11-08-daily-in-tray-digest-2026-11-08-mpluf1a4.md) `dc_agmpluf1a4` · Secretary
-- 2026-11-07 [Daily in-tray digest, 2026-11-07](docs/report/2026-11/2026-11-07-daily-in-tray-digest-2026-11-07-t4k7mf09.md) `dc_fzt4k7mf09` · Secretary
-- 2026-11-06 [Daily in-tray digest, 2026-11-06 (run now)](docs/report/2026-11/2026-11-06-daily-in-tray-digest-2026-11-06-run-now-c3v1z8sf.md) `dc_chc3v1z8sf` · Secretary
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)

@@ -34513,5 +34513,140 @@
     "state": "building",
     "buildingId": "bl_hzjw0z0zlz",
     "createdAt": "2026-12-02T21:37:20.871Z"
+  },
+  {
+    "id": "dc_u5stbn5b19",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-02-step-4-blocked-no-friend-session-yet-and-agents-ca-stbn5b19.md",
+    "title": "Step 4 blocked: no friend session yet, and agents cannot read one when it happens",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-02T21:43:08.839Z"
+  },
+  {
+    "id": "dc_g12xm3egl4",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-02-ranked-3-open-asks-prod-s-adjust-or-cut-first-onbo-2xm3egl4.md",
+    "title": "Ranked 3 open asks: Prod's adjust-or-cut first, Onboarding's root-admin dry-run second, the OpenAI key third; slate nt_gh6c5dfy1m",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-02T21:43:33.011Z"
+  },
+  {
+    "id": "dc_s374rlsn1f",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-02-feed-shows-a-closed-grant-once-with-its-shipped-it-74rlsn1f.md",
+    "title": "Feed shows a closed grant once, with its shipped items inside the card; PR #625 parked to merge",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-02T21:44:21.346Z"
+  },
+  {
+    "id": "dc_zyqkb7p74k",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-3-quiet-backstop-live-12-quiet-qkb7p74k.md",
+    "title": "gr_ko4k7e5i4o step 3: quiet backstop live, 12 quiet grants flagged (1.57M held), managers told; PR #624 merging on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-02T21:45:09.640Z"
+  },
+  {
+    "id": "dc_xtmnq77o0z",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-02-live-check-of-gr-xoso5f3oot-no-idle-1-1-resumes-ac-mnq77o0z.md",
+    "title": "Live check of gr_xoso5f3oot: no idle 1:1 resumes across 6 idle restarts; both quiet closes at 20 min; both key results claimed",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-02T21:48:11.137Z"
+  },
+  {
+    "id": "dc_a3hwsayrdi",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-02-live-check-of-gr-xgr8j2f9ao-memory-in-health-and-a-hwsayrdi.md",
+    "title": "Live check of gr_xgr8j2f9ao: memory in health and all 42 build-web events, 1 GB swap, 20 clean redeploys 11-23 → 12-02; both key results claimed",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-02T21:49:31.363Z"
+  },
+  {
+    "id": "dc_seiliabc36",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-02-feed-census-waits-for-pr-625-to-go-live-parked-on-iliabc36.md",
+    "title": "Feed census waits for PR #625 to go live; parked on its deploy",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-02T21:50:22.386Z"
+  },
+  {
+    "id": "dc_k86mornpm3",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-02-balance-tab-fold-sidebar-about-this-tab-folded-cha-6mornpm3.md",
+    "title": "Balance tab fold: sidebar About this tab folded, chart notes moved; PR #626, mock 640 words, parked on checks",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-02T21:55:15.598Z"
+  },
+  {
+    "id": "dc_aw5s9bl8ry",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-02-research-page-replays-a-session-beside-its-transcr-5s9bl8ry.md",
+    "title": "Research page replays a session beside its transcript; clicking a line seeks. PR #627 parked to merge",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-02T21:57:02.387Z"
+  },
+  {
+    "id": "dc_7j36ivf9o1",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-02-ranked-5-open-asks-the-research-recording-gate-fir-36ivf9o1.md",
+    "title": "Ranked 5 open asks: the research-recording gate first, Prod's adjust-or-cut second, the session-sharing rule third, the dry run and the OpenAI key last; slate nt_z1ke248g9o",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-02T21:57:24.712Z"
+  },
+  {
+    "id": "dc_qpjkgw1p28",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-02-gr-9rd03fus6j-step-2-section-live-both-krs-verifie-jkgw1p28.md",
+    "title": "gr_9rd03fus6j step 2: section live, both KRs verified signed out and claimed; layout fix PR #628 parked to merge on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-02T21:59:21.589Z"
+  },
+  {
+    "id": "dc_dv14b175mb",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-02-feed-census-live-0-on-all-four-lines-three-key-res-14b175mb.md",
+    "title": "Feed census live: 0 on all four lines; three key results claimed",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-02T22:01:37.974Z"
+  },
+  {
+    "id": "dc_qzk8rjis2f",
+    "path": "buildings/town-hall/docs/meeting-notes/2026-12/2026-12-02-1-1-mitchell-and-secretary-notes-k8rjis2f.md",
+    "title": "1:1: Mitchell and Secretary — notes",
+    "type": "meeting-notes",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-02T22:05:17.221Z"
+  },
+  {
+    "id": "dc_7v5vebwop6",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-02-what-shipped-sheet-the-goal-filter-caused-the-side-5vebwop6.md",
+    "title": "What shipped sheet: the Goal filter caused the sideways scrollbar; fixed in PR #629, parked to merge",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-02T22:06:00.051Z"
+  },
+  {
+    "id": "dc_xpfm98z2ys",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-02-live-22-00-hourly-backup-copied-town-db-in-3-834-m-fm98z2ys.md",
+    "title": "Live: 22:00 hourly backup copied town.db in 3,834 ms with 0 restarts; both key results claimed",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-02T22:30:37.519Z"
   }
 ]

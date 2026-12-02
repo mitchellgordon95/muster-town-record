@@ -50,8 +50,13 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-31 [Findings: the agents' activity bubbles on the map are cut off at the screen edge and show raw shell commands](docs/note/2026-10/2026-10-31-findings-the-agents-activity-bubbles-on-the-map-ar-vjogelnw.md) `dc_ycvjogelnw` · Teo 1
 - 2026-10-31 [Findings: 61% of recent town docs show ids nobody can click (as_, mt_, kr_, ag_…)](docs/note/2026-10/2026-10-31-findings-61-of-recent-town-docs-show-ids-nobody-ca-69jtwr1i.md) `dc_q669jtwr1i` · Teo 1
 
-## report (278)
+## report (283)
 
+- 2026-12-02 [What shipped sheet: the Goal filter caused the sideways scrollbar; fixed in PR #629, parked to merge](docs/report/2026-12/2026-12-02-what-shipped-sheet-the-goal-filter-caused-the-side-5vebwop6.md) `dc_7v5vebwop6` · Teo 1
+- 2026-12-02 [Feed census live: 0 on all four lines; three key results claimed](docs/report/2026-12/2026-12-02-feed-census-live-0-on-all-four-lines-three-key-res-14b175mb.md) `dc_dv14b175mb` · Teo 2
+- 2026-12-02 [Research page replays a session beside its transcript; clicking a line seeks. PR #627 parked to merge](docs/report/2026-12/2026-12-02-research-page-replays-a-session-beside-its-transcr-5s9bl8ry.md) `dc_aw5s9bl8ry` · Teo 1
+- 2026-12-02 [Feed census waits for PR #625 to go live; parked on its deploy](docs/report/2026-12/2026-12-02-feed-census-waits-for-pr-625-to-go-live-parked-on-iliabc36.md) `dc_seiliabc36` · Teo 2
+- 2026-12-02 [Feed shows a closed grant once, with its shipped items inside the card; PR #625 parked to merge](docs/report/2026-12/2026-12-02-feed-shows-a-closed-grant-once-with-its-shipped-it-74rlsn1f.md) `dc_s374rlsn1f` · Teo 2
 - 2026-12-02 [PR #613 red on npm audit (new cross-spawn/ws advisories, main too); lockfile fixed, parked to merge](docs/report/2026-12/2026-12-02-pr-613-red-on-npm-audit-new-cross-spawn-ws-advisor-atu8fpcg.md) `dc_4patu8fpcg` · Teo 1
 - 2026-12-02 [PR #620 red on two web test mocks; fixed, parked to merge when green](docs/report/2026-12/2026-12-02-pr-620-red-on-two-web-test-mocks-fixed-parked-to-m-865y36ml.md) `dc_xw865y36ml` · Teo 2
 - 2026-12-02 [Research recordings: private store, consent-gated writes, admin-only reads, web recorder; 20-min mock session 4.0 MB. PR #613 parked to merge](docs/report/2026-12/2026-12-02-research-recordings-private-store-consent-gated-wr-3ptt7o9g.md) `dc_x13ptt7o9g` · Teo 1
@@ -77,11 +82,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-22 [Closed-grant census row merged (PR #551); parked until #549 is live for the five-grant check](docs/report/2026-11/2026-11-22-closed-grant-census-row-merged-pr-551-parked-until-0jjk3yfh.md) `dc_f20jjk3yfh` · Teo 1
 - 2026-11-22 [Closed grant page: What it shipped block and one spend number: PR #549, parked to merge when green](docs/report/2026-11/2026-11-22-closed-grant-page-what-it-shipped-block-and-one-sp-ezvgi3g2.md) `dc_a7ezvgi3g2` · Teo 1
 - 2026-11-22 [Exploration: 56% of live tool-call lines name nothing; proposed gr_93s00hyq1l (200k)](docs/report/2026-11/2026-11-22-exploration-56-of-live-tool-call-lines-name-nothin-esr3xxk8.md) `dc_96esr3xxk8` · Teo 2
-- 2026-11-21 [Exploration: closed grant pages hide what shipped and show stale spend; proposed gr_hwxc1lwi2e (200k)](docs/report/2026-11/2026-11-21-exploration-closed-grant-pages-hide-what-shipped-a-b98z1nrk.md) `dc_hpb98z1nrk` · Teo 1
-- 2026-11-20 [PR #547 closed as a duplicate of #546 (merged); ask card has no bold, buttons at bottom](docs/report/2026-11/2026-11-20-pr-547-closed-as-a-duplicate-of-546-merged-ask-car-5fn19jzc.md) `dc_o85fn19jzc` · Teo 1
-- 2026-11-20 [Ask card: back to the old format except the regular-weight body: PR #547, parked to merge when green](docs/report/2026-11/2026-11-20-ask-card-back-to-the-old-format-except-the-regular-6yivoq1i.md) `dc_1g6yivoq1i` · Teo 2
-- 2026-11-20 [Ask card: no bold, rest of #530 formatting undone, buttons stay at bottom: PR #546 parked to merge](docs/report/2026-11/2026-11-20-ask-card-no-bold-rest-of-530-formatting-undone-but-n481o346.md) `dc_ihn481o346` · Teo 1
-- 2026-11-20 [PR #542 conflict with #541 resolved; parked to merge when green](docs/report/2026-11/2026-11-20-pr-542-conflict-with-541-resolved-parked-to-merge-pxt95tln.md) `dc_1opxt95tln` · Teo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
