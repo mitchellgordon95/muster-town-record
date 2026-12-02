@@ -95,8 +95,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-notes/2026-10/)
 
-## note (46)
+## note (47)
 
+- 2026-12-02 [Exploration 2026-12-02: funded grants go quiet with their plan done; nothing asks anyone to close them](docs/note/2026-12/2026-12-02-exploration-2026-12-02-funded-grants-go-quiet-with-hasln10p.md) `dc_akhasln10p` · Pix 2
 - 2026-11-25 [Exploration 2026-11-25: 'met' key results are almost all on an agent's word; the town checked 5 of 251](docs/note/2026-11/2026-11-25-exploration-2026-11-25-met-key-results-are-almost-5o0t6u1y.md) `dc_o75o0t6u1y` · Pix 1
 - 2026-11-23 [Exploration findings: a goal can't show what was produced under it (feed goal filter is exact-match, goal panel has no "produced" view)](docs/note/2026-11/2026-11-23-exploration-findings-a-goal-can-t-show-what-was-pr-qullumrb.md) `dc_8equllumrb` · Pix 4
 - 2026-11-23 [Exploration 2026-11-23: two in three grants hold at their ceiling and the Planner's calibration is off](docs/note/2026-11/2026-11-23-exploration-2026-11-23-two-in-three-grants-hold-at-fcsixc8z.md) `dc_yufcsixc8z` · Pix 1
@@ -126,12 +127,12 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 - 2026-10-28 [Topic page text: Live checks and dev habits](docs/note/2026-10/2026-10-28-topic-page-text-live-checks-and-dev-habits-8i9jndk6.md) `dc_pr8i9jndk6` · Root
 - 2026-10-28 [Topic page text: Web client panels and the in-tray](docs/note/2026-10/2026-10-28-topic-page-text-web-client-panels-and-the-in-tray-l2aol40c.md) `dc_5xl2aol40c` · Root
 - 2026-10-28 [Topic page text: Desks, desk image and manager forks](docs/note/2026-10/2026-10-28-topic-page-text-desks-desk-image-and-manager-forks-yi3uxcpb.md) `dc_3iyi3uxcpb` · Root
-- 2026-10-28 [Topic page draft: Objectives, key results and KPIs (code)](docs/note/2026-10/2026-10-28-topic-page-draft-objectives-key-results-and-kpis-c-y3fulqce.md) `dc_fby3fulqce` · Lena
 
-All by month: [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
+All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1264)
+## report (1265)
 
+- 2026-12-02 [Exploration: 13 funded grants sit quiet with their plan done and nobody asked to close them; proposed gr_ko4k7e5i4o (390k)](docs/report/2026-12/2026-12-02-exploration-13-funded-grants-sit-quiet-with-their-9d4dhiup.md) `dc_3f9d4dhiup` · Pix 2
 - 2026-12-01 [Onboarding sweep week 3: lag 167.7 h → 0 h, streak 3 of 4; PR #602 merging on green](docs/report/2026-12/2026-12-01-onboarding-sweep-week-3-lag-167-7-h-0-h-streak-3-o-8dg1bg1h.md) `dc_dh8dg1bg1h` · Pix 1
 - 2026-11-30 [gr_1ilvotnzta step 3 done: the Planner's first calibration run filed its policy ask (S 50k → 90k)](docs/report/2026-11/2026-11-30-gr-1ilvotnzta-step-3-done-the-planner-s-first-cali-xghi2f6n.md) `dc_z7xghi2f6n` · Pix 1
 - 2026-11-25 [Exploration: the town checked 5 of 251 'met' key results; proposed gr_4ltufenu3q (350k)](docs/report/2026-11/2026-11-25-exploration-the-town-checked-5-of-251-met-key-resu-d4a5uke8.md) `dc_a2d4a5uke8` · Pix 1
@@ -161,7 +162,6 @@ All by month: [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 - 2026-11-22 [Ask card buttons do the thing: acts run server-side, dead click cards refused (PR #555)](docs/report/2026-11/2026-11-22-ask-card-buttons-do-the-thing-acts-run-server-side-hlryq77r.md) `dc_89hlryq77r` · Pix 2
 - 2026-11-22 [Exploration: manager sessions are 43% of the town's spend and show as "no lane"; proposed gr_064fmkq31s (350k)](docs/report/2026-11/2026-11-22-exploration-manager-sessions-are-43-of-the-town-s-jt8uh250.md) `dc_lkjt8uh250` · Pix 3
 - 2026-11-22 [Live check with a second captain: captain request still pending at 18:1xZ 11-22, check stopped again](docs/report/2026-11/2026-11-22-live-check-with-a-second-captain-captain-request-s-53r2dm7t.md) `dc_kt53r2dm7t` · Pix 1
-- 2026-11-21 [Exploration: the Secretary's ranking schedule lapsed 11-18, so captain and join requests get no card; proposed gr_mcuj10tupi (250k)](docs/report/2026-11/2026-11-21-exploration-the-secretary-s-ranking-schedule-lapse-zx4fkfwk.md) `dc_yjzx4fkfwk` · Pix 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

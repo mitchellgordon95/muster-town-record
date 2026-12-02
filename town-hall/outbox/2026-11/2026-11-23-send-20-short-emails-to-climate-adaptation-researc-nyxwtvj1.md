@@ -9,9 +9,11 @@ buildingId: "bl_6ifesdbah3"
 provenance: {"sourceIds":[],"urls":[]}
 tags: ["contact"]
 assignmentId: "as_vjeisdfbot"
-requestStatus: "open"
+requestStatus: "declined"
+requestNote: "first off, wright can draft emails for me so use that skill. second let's make sure we have the offer ready. basically we're saying we'll pay for a max or ultra plan if the person agrees to use it through the site. i'd need a way to set up and manage those"
+requestDecidedById: "us_1la74k332n"
 createdAt: "2026-11-23T17:00:15.522Z"
-updatedAt: "2026-11-23T17:00:15.522Z"
+updatedAt: "2026-12-02T20:20:06.491Z"
 ---
 This is the first cheap test of a cause. It checks whether a climate adaptation data collective should exist.
 

@@ -23,8 +23,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-28 [1:1: Mitchell and Mara — notes](docs/meeting-notes/2026-10/2026-10-28-1-1-mitchell-and-mara-notes-ui0p5b1y.md) `dc_fpui0p5b1y` · Mara
 - 2026-10-27 [1:1: Mitchell and Mara — notes](docs/meeting-notes/2026-10/2026-10-27-1-1-mitchell-and-mara-notes-c7in8y77.md) `dc_i2c7in8y77` · Mara
 
-## note (33)
+## note (34)
 
+- 2026-12-02 [Desk checkouts start stale: recurring titles reuse old branches, node_modules never follows the lockfile](docs/note/2026-12/2026-12-02-desk-checkouts-start-stale-recurring-titles-reuse-qb650ob3.md) `dc_ujqb650ob3` · Mara 2
 - 2026-11-26 [Findings: the last first-run CI failures are edited tests the hook skips and an image-build race](docs/note/2026-11/2026-11-26-findings-the-last-first-run-ci-failures-are-edited-su8371pq.md) `dc_54su8371pq` · Mara 1
 - 2026-11-24 [Findings: browser errors on the live town are invisible (exploration 2026-11-24)](docs/note/2026-11/2026-11-24-findings-browser-errors-on-the-live-town-are-invis-j62muav0.md) `dc_2wj62muav0` · Mara 1
 - 2026-11-23 [Findings: 9 npm advisories open, 2 critical in vitest 3; a lockfile with vitest 5 + audit fix has 0](docs/note/2026-11/2026-11-23-findings-9-npm-advisories-open-2-critical-in-vites-tevhu9z7.md) `dc_lutevhu9z7` · Mara 2
@@ -54,12 +55,13 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-29 [Topic page draft: CI on main (kr_cm5qb2wqh7)](docs/note/2026-10/2026-10-29-topic-page-draft-ci-on-main-kr-cm5qb2wqh7-o3ixg81n.md) `dc_39o3ixg81n` · Finn
 - 2026-10-29 [Fast check step 1: desk timings, cold vs warm, and the CPU diagnosis (kr_939kp3vjxc)](docs/note/2026-10/2026-10-29-fast-check-step-1-desk-timings-cold-vs-warm-and-th-xve66v1t.md) `dc_adxve66v1t` · Finn
 - 2026-10-28 [Dead-code sweep 1: candidates and flags (kr_ef11f6ex28)](docs/note/2026-10/2026-10-28-dead-code-sweep-1-candidates-and-flags-kr-ef11f6ex-4k44yfhn.md) `dc_ug4k44yfhn` · Finn
-- 2026-10-28 [Stale-state drain flake (run 40454959781): reproduction and root cause (kr_cm5qb2wqh7)](docs/note/2026-10/2026-10-28-stale-state-drain-flake-run-40454959781-reproducti-qaoo4qb9.md) `dc_cbqaoo4qb9` · Finn
 
-All by month: [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
+All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (282)
+## report (284)
 
+- 2026-12-02 [Push hook runs edited tests; image build context hardened (PR #606, merge when green)](docs/report/2026-12/2026-12-02-push-hook-runs-edited-tests-image-build-context-ha-wdii3h17.md) `dc_rewdii3h17` · Mara 1
+- 2026-12-02 [Proposed gr_hi2xh8kvv3: desk sessions start from current main (this desk was 53 commits behind, testing on vitest 3 while CI runs 5)](docs/report/2026-12/2026-12-02-proposed-gr-hi2xh8kvv3-desk-sessions-start-from-cu-sxqcrgty.md) `dc_besxqcrgty` · Mara 2
 - 2026-12-02 [Browser errors 7 days: no real user error kind; the crash test split by minified name, fixed in PR #603](docs/report/2026-12/2026-12-02-browser-errors-7-days-no-real-user-error-kind-the-5l0bz50j.md) `dc_xv5l0bz50j` · Mara 1
 - 2026-11-30 [Live checks 7 days: 3 of 3 town-run checks passed with no session, but live-check sessions were 17.5%, not under 9%](docs/report/2026-11/2026-11-30-live-checks-7-days-3-of-3-town-run-checks-passed-w-uiyjy9rb.md) `dc_2auiyjy9rb` · Mara 1
 - 2026-11-30 [Desk-session survival, 7 days after #564: 0 docker sessions cut by restart (was 8); no unclean restart happened, so adoption is still unproven live](docs/report/2026-11/2026-11-30-desk-session-survival-7-days-after-564-0-docker-se-9zgjl5ly.md) `dc_vl9zgjl5ly` · Mara 2
@@ -88,8 +90,6 @@ All by month: [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 - 2026-11-22 [PR #552: deploy waits run live checks; pass closes the step with no session, fail wakes it with results](docs/report/2026-11/2026-11-22-pr-552-deploy-waits-run-live-checks-pass-closes-th-62k7etda.md) `dc_6b62k7etda` · Mara 1
 - 2026-11-22 [Proposed gr_3h504nqqdp: desk sessions survive an unclean server restart (one failed deploy cut 8, 571k tokens)](docs/report/2026-11/2026-11-22-proposed-gr-3h504nqqdp-desk-sessions-survive-an-un-j02mm58z.md) `dc_2mj02mm58z` · Mara 2
 - 2026-11-21 [Proposed gr_qg42b4guky: the town runs live checks after a deploy (14% of work sessions only check the live site)](docs/report/2026-11/2026-11-21-proposed-gr-qg42b4guky-the-town-runs-live-checks-a-u1nh3899.md) `dc_2du1nh3899` · Mara 1
-- 2026-11-20 [PR #543: agents read "decision queue", not "Town Hall in-tray"; dictionary pair added; town-wide FYI posted](docs/report/2026-11/2026-11-20-pr-543-agents-read-decision-queue-not-town-hall-in-004oxcwj.md) `dc_xv004oxcwj` · Mara 1
-- 2026-11-20 [Weekly check-timing watch: no slowdown in the last 12 main runs](docs/report/2026-11/2026-11-20-weekly-check-timing-watch-no-slowdown-in-the-last-k5omm1bn.md) `dc_xwk5omm1bn` · Mara 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

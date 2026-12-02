@@ -75,8 +75,10 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 - 2026-11-09 [Policy ledger](docs/policy/2026-11/2026-11-09-policy-ledger-4k0gz4xt.md) `dc_hx4k0gz4xt` · Secretary
 
-## report (32)
+## report (34)
 
+- 2026-12-02 [Settled after seven decisions of 20:28-20:31: nothing overtaken, one card rewritten, three asks ranked, slate nt_kftc5bklim](docs/report/2026-12/2026-12-02-settled-after-seven-decisions-of-20-28-20-31-nothi-4w9q7ml4.md) `dc_n44w9q7ml4` · Secretary
+- 2026-12-02 [Settled after six decisions of 20:09-20:28: nothing overtaken, ranking overtaken by live decisions, run over cap](docs/report/2026-12/2026-12-02-settled-after-six-decisions-of-20-09-20-28-nothing-c1or4h0o.md) `dc_7dc1or4h0o` · Secretary
 - 2026-11-30 [Weekly pattern note, 2026-11-30: nt_ienpi7tupa filed, six patterns, no rule](docs/report/2026-11/2026-11-30-weekly-pattern-note-2026-11-30-nt-ienpi7tupa-filed-1ckzrnds.md) `dc_zl1ckzrnds` · Secretary
 - 2026-11-30 [Weekly calibration: hold line crossed a third week, policy ask ak_oky1l5iitf filed (recommend Adopt)](docs/report/2026-11/2026-11-30-weekly-calibration-hold-line-crossed-a-third-week-mk2evhjy.md) `dc_3emk2evhjy` · Planner
 - 2026-11-24 [Settled after eight decisions of 21:45-21:51: nothing overtaken, three asks ranked, slate nt_4fzy4qzt46](docs/report/2026-11/2026-11-24-settled-after-eight-decisions-of-21-45-21-51-nothi-xjecxear.md) `dc_mgxjecxear` · Secretary
@@ -105,7 +107,5 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 - 2026-11-06 [Daily in-tray digest, 2026-11-06](docs/report/2026-11/2026-11-06-daily-in-tray-digest-2026-11-06-9ci6iq8t.md) `dc_hw9ci6iq8t` · Secretary
 - 2026-11-05 [Decision 8 closed: fold-free transcripts (PR #363) live as 565a075a and verified on live](docs/report/2026-11/2026-11-05-decision-8-closed-fold-free-transcripts-pr-363-liv-9x4b067u.md) `dc_vb9x4b067u` · Secretary
 - 2026-11-05 [Daily in-tray digest, 2026-11-05 (run now)](docs/report/2026-11/2026-11-05-daily-in-tray-digest-2026-11-05-run-now-kp3bbjqp.md) `dc_jvkp3bbjqp` · Secretary
-- 2026-11-05 [Decision 8 merged: fold-free transcripts (PR #363) on main as 565a075, deploying](docs/report/2026-11/2026-11-05-decision-8-merged-fold-free-transcripts-pr-363-on-wxt9ja4r.md) `dc_0rwxt9ja4r` · Secretary
-- 2026-11-05 [Decision 8 done: transcript folds removed in Teo's PR #363](docs/report/2026-11/2026-11-05-decision-8-done-transcript-folds-removed-in-teo-s-ocu9iusb.md) `dc_faocu9iusb` · Secretary
 
-All by month: [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
+All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)

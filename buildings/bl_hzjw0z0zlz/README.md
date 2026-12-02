@@ -66,8 +66,10 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (342)
+## report (344)
 
+- 2026-12-02 [Step 1 PR #605: one-use research link, consent screen, guest with visitor rights only; parked to merge on green](docs/report/2026-12/2026-12-02-step-1-pr-605-one-use-research-link-consent-screen-s8snq10s.md) `dc_svs8snq10s` · Kelly 1
+- 2026-12-02 [Explore: no new grant; about 1 real stranger a day reaches the town, so only the research-mode grant can learn anything now](docs/report/2026-12/2026-12-02-explore-no-new-grant-about-1-real-stranger-a-day-r-ufzl00d6.md) `dc_wcufzl00d6` · Kelly 2
 - 2026-12-02 [Step 4 read: 0/2 homepage views opened a collective in 7 days after page-1 Open; too few to judge](docs/report/2026-12/2026-12-02-step-4-read-0-2-homepage-views-opened-a-collective-s3hvbpdd.md) `dc_mus3hvbpdd` · Kelly 1
 - 2026-12-01 [Step 4 read parked: only 6 full UTC days since PR #586 went live](docs/report/2026-12/2026-12-01-step-4-read-parked-only-6-full-utc-days-since-pr-5-af0f6d2p.md) `dc_14af0f6d2p` · Kelly 1
 - 2026-11-24 [Staleness sweep page now states week 2: 2 of 4 done, PR #587 live, next sweep Dec 1 19:00Z](docs/report/2026-11/2026-11-24-staleness-sweep-page-now-states-week-2-2-of-4-done-uawyursz.md) `dc_65uawyursz` · Kelly 2
@@ -96,8 +98,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 11:00 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-r5g9y5lc.md) `dc_r3r5g9y5lc` · Kelly 1
 - 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 10:30 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-bifvidj4.md) `dc_iubifvidj4` · Kelly 1
 - 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 10:00 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-2nay7mud.md) `dc_3t2nay7mud` · Kelly 1
-- 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 09:30 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-57mqysga.md) `dc_9c57mqysga` · Kelly 1
-- 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 09:00 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-7y7ns84a.md) `dc_ic7y7ns84a` · Kelly 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

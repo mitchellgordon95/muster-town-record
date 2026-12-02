@@ -9,9 +9,10 @@ buildingId: "bl_6ifesdbah3"
 provenance: {"sourceIds":[],"urls":[]}
 tags: ["other"]
 assignmentId: "as_pobui6uzq1"
-requestStatus: "open"
+requestStatus: "done"
+claimedByUserId: "us_1la74k332n"
 createdAt: "2026-11-24T22:11:24.366Z"
-updatedAt: "2026-11-24T22:11:24.366Z"
+updatedAt: "2026-12-02T20:27:26.878Z"
 ---
 Grant gr_92sfjss7w3 step 2. muster.town is not on Bing's first page for "muster town". Google and Bing need the site owner to verify it before they take a sitemap. Only the owner of the muster.town domain can do this.
 

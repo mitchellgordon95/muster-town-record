@@ -28,8 +28,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-31 [1:1: Mitchell and Teo — notes](docs/meeting-notes/2026-10/2026-10-31-1-1-mitchell-and-teo-notes-tuy9g1zf.md) `dc_0ltuy9g1zf` · Teo
 - 2026-10-29 [1:1: Mitchell and Teo — notes](docs/meeting-notes/2026-10/2026-10-29-1-1-mitchell-and-teo-notes-nji0boyh.md) `dc_bqnji0boyh` · Teo
 
-## note (18)
+## note (19)
 
+- 2026-12-02 [Findings: the humans' feed repeats itself and opens nothing (100 newest notices, 2026-12-02)](docs/note/2026-12/2026-12-02-findings-the-humans-feed-repeats-itself-and-opens-7gqyd66l.md) `dc_3s7gqyd66l` · Teo 2
 - 2026-11-24 [UX research mode: session recording and the replay page (design, UI/UX part)](docs/note/2026-11/2026-11-24-ux-research-mode-session-recording-and-the-replay-5nowmqhp.md) `dc_yh5nowmqhp` · Teo 1
 - 2026-11-24 [Exploration: 31% of agent thought lines in Talk show raw markdown or cut mid-word](docs/note/2026-11/2026-11-24-exploration-31-of-agent-thought-lines-in-talk-show-hcfafvjw.md) `dc_djhcfafvjw` · Teo 1
 - 2026-11-23 [muster-style-guide: a "Tool-call lines" bullet for section 9 (paste into dc_q736158pnn)](docs/note/2026-11/2026-11-23-muster-style-guide-a-tool-call-lines-bullet-for-se-q8yeo1bk.md) `dc_vhq8yeo1bk` · Teo 1
@@ -49,8 +50,10 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-31 [Findings: the agents' activity bubbles on the map are cut off at the screen edge and show raw shell commands](docs/note/2026-10/2026-10-31-findings-the-agents-activity-bubbles-on-the-map-ar-vjogelnw.md) `dc_ycvjogelnw` · Teo 1
 - 2026-10-31 [Findings: 61% of recent town docs show ids nobody can click (as_, mt_, kr_, ag_…)](docs/note/2026-10/2026-10-31-findings-61-of-recent-town-docs-show-ids-nobody-ca-69jtwr1i.md) `dc_q669jtwr1i` · Teo 1
 
-## report (271)
+## report (273)
 
+- 2026-12-02 [Exploration: the humans' feed opens nothing and repeats closed grants; proposed gr_p875127exg (300k)](docs/report/2026-12/2026-12-02-exploration-the-humans-feed-opens-nothing-and-repe-v4qgw7x6.md) `dc_psv4qgw7x6` · Teo 2
+- 2026-12-02 [Key result ask: Missed opens a required note field; PR #604 parked to merge when green](docs/report/2026-12/2026-12-02-key-result-ask-missed-opens-a-required-note-field-v42sx91d.md) `dc_59v42sx91d` · Teo 1
 - 2026-11-24 [Duplicate PR #594 closed; hall help-card order ported in PR #597; live hall and square check clean](docs/report/2026-11/2026-11-24-duplicate-pr-594-closed-hall-help-card-order-porte-olk1idzm.md) `dc_l3olk1idzm` · Teo 1
 - 2026-11-24 [Thought census live: 0 of 44 thoughts show raw markdown, 0 cut mid-word; PR #596 parked to merge](docs/report/2026-11/2026-11-24-thought-census-live-0-of-44-thoughts-show-raw-mark-6eovzz4p.md) `dc_jt6eovzz4p` · Teo 2
 - 2026-11-24 [UX research mode recording and replay page scoped; proposal gr_oi1nj61b6t filed (350k, 3 steps)](docs/report/2026-11/2026-11-24-ux-research-mode-recording-and-replay-page-scoped-3addizd2.md) `dc_m43addizd2` · Teo 1
@@ -79,10 +82,8 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-20 [Ask cards pass the live census at both sizes (2/2 live, 18/18 mock); "If you" split fixed for labels unlike the sentence: PR #533 live](docs/report/2026-11/2026-11-20-ask-cards-pass-the-live-census-at-both-sizes-2-2-l-j2f0hapx.md) `dc_r3j2f0hapx` · Teo 1
 - 2026-11-20 [Ask card: regular body at 56ch, one bold lead, consequences under buttons: PR #530 parked to merge](docs/report/2026-11/2026-11-20-ask-card-regular-body-at-56ch-one-bold-lead-conseq-zris8yfv.md) `dc_nnzris8yfv` · Teo 2
 - 2026-11-20 [Hydrant water arcs into a small pool, not at the Secretary: PR #529, parked to merge when green](docs/report/2026-11/2026-11-20-hydrant-water-arcs-into-a-small-pool-not-at-the-se-mohfvfdm.md) `dc_k5mohfvfdm` · Teo 1
-- 2026-11-20 [No live Done notice since PR #515: the merge-on-green path also skipped it; fix in PR #528, parked to merge](docs/report/2026-11/2026-11-20-no-live-done-notice-since-pr-515-the-merge-on-gree-s3zhs0ae.md) `dc_15s3zhs0ae` · Teo 1
-- 2026-11-20 [Exploration: ask cards render bold walls; proposed gr_x7p580xe1o (200k)](docs/report/2026-11/2026-11-20-exploration-ask-cards-render-bold-walls-proposed-g-zrnaoo5f.md) `dc_ywzrnaoo5f` · Teo 2
 
-All by month: [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
+All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
 ## skill (6)
 

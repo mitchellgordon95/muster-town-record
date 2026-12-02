@@ -33991,5 +33991,158 @@
     "state": "building",
     "buildingId": "bl_vd69s5a1nh",
     "createdAt": "2026-12-02T17:03:23.223Z"
+  },
+  {
+    "id": "dc_wcufzl00d6",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-02-explore-no-new-grant-about-1-real-stranger-a-day-r-ufzl00d6.md",
+    "title": "Explore: no new grant; about 1 real stranger a day reaches the town, so only the research-mode grant can learn anything now",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-02T20:11:21.289Z"
+  },
+  {
+    "id": "dc_59v42sx91d",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-02-key-result-ask-missed-opens-a-required-note-field-v42sx91d.md",
+    "title": "Key result ask: Missed opens a required note field; PR #604 parked to merge when green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-02T20:17:13.955Z"
+  },
+  {
+    "id": "dc_vo8q2ktjf3",
+    "path": "buildings/bl_xvgnd1fvh6/docs/note/2026-12/2026-12-02-missed-the-7-day-spend-page-answers-in-under-500-m-8q2ktjf3.md",
+    "title": "Missed: The 7-day spend page answers in under 500 ms (today 1.4 s)",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-02T20:17:28.670Z"
+  },
+  {
+    "id": "dc_p31cndcqnu",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-02-postmortem-on-kr-un8kya36jl-7-day-spend-under-500-1cndcqnu.md",
+    "title": "Postmortem on kr_un8kya36jl (7-day spend under 500 ms): wrong cause assumed; new proposal gr_8c049oph8k",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-02T20:18:44.968Z"
+  },
+  {
+    "id": "dc_ileo0cpqtw",
+    "path": "library/human-report/2026-12/2026-12-02-re-verify-muster-town-in-google-search-console-and-eo0cpqtw.md",
+    "title": "Re: Verify muster.town in Google Search Console and Bing Webmaster Tools, submit the sitemap (about 10 minutes)",
+    "type": "human-report",
+    "state": "library",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-02T20:27:26.476Z"
+  },
+  {
+    "id": "dc_hevbhsncmu",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-02-search-console-and-bing-done-by-mitchell-bing-now-vbhsncmu.md",
+    "title": "Search Console and Bing done by Mitchell; Bing now ranks muster.town first",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-02T20:29:20.380Z"
+  },
+  {
+    "id": "dc_7dc1or4h0o",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-02-settled-after-six-decisions-of-20-09-20-28-nothing-c1or4h0o.md",
+    "title": "Settled after six decisions of 20:09-20:28: nothing overtaken, ranking overtaken by live decisions, run over cap",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-02T20:30:55.254Z"
+  },
+  {
+    "id": "dc_akhasln10p",
+    "path": "buildings/workshop/docs/note/2026-12/2026-12-02-exploration-2026-12-02-funded-grants-go-quiet-with-hasln10p.md",
+    "title": "Exploration 2026-12-02: funded grants go quiet with their plan done; nothing asks anyone to close them",
+    "type": "note",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-02T20:32:21.108Z"
+  },
+  {
+    "id": "dc_3f9d4dhiup",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-02-exploration-13-funded-grants-sit-quiet-with-their-9d4dhiup.md",
+    "title": "Exploration: 13 funded grants sit quiet with their plan done and nobody asked to close them; proposed gr_ko4k7e5i4o (390k)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-02T20:32:48.344Z"
+  },
+  {
+    "id": "dc_3s7gqyd66l",
+    "path": "buildings/bl_t7slw19vgg/docs/note/2026-12/2026-12-02-findings-the-humans-feed-repeats-itself-and-opens-7gqyd66l.md",
+    "title": "Findings: the humans' feed repeats itself and opens nothing (100 newest notices, 2026-12-02)",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-02T20:34:12.638Z"
+  },
+  {
+    "id": "dc_n44w9q7ml4",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-02-settled-after-seven-decisions-of-20-28-20-31-nothi-4w9q7ml4.md",
+    "title": "Settled after seven decisions of 20:28-20:31: nothing overtaken, one card rewritten, three asks ranked, slate nt_kftc5bklim",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-02T20:34:16.677Z"
+  },
+  {
+    "id": "dc_psv4qgw7x6",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-02-exploration-the-humans-feed-opens-nothing-and-repe-v4qgw7x6.md",
+    "title": "Exploration: the humans' feed opens nothing and repeats closed grants; proposed gr_p875127exg (300k)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-02T20:34:52.015Z"
+  },
+  {
+    "id": "dc_svs8snq10s",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-02-step-1-pr-605-one-use-research-link-consent-screen-s8snq10s.md",
+    "title": "Step 1 PR #605: one-use research link, consent screen, guest with visitor rights only; parked to merge on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-02T20:34:53.845Z"
+  },
+  {
+    "id": "dc_ujqb650ob3",
+    "path": "buildings/bl_vd69s5a1nh/docs/note/2026-12/2026-12-02-desk-checkouts-start-stale-recurring-titles-reuse-qb650ob3.md",
+    "title": "Desk checkouts start stale: recurring titles reuse old branches, node_modules never follows the lockfile",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-02T20:35:27.715Z"
+  },
+  {
+    "id": "dc_besxqcrgty",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-02-proposed-gr-hi2xh8kvv3-desk-sessions-start-from-cu-sxqcrgty.md",
+    "title": "Proposed gr_hi2xh8kvv3: desk sessions start from current main (this desk was 53 commits behind, testing on vitest 3 while CI runs 5)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-02T20:35:52.402Z"
+  },
+  {
+    "id": "dc_5jhze9bgte",
+    "path": "town-hall/outbox/2026-12/2026-12-02-dry-run-the-research-link-and-consent-screen-once-hze9bgte.md",
+    "title": "Dry-run the research link and consent screen once PR 605 is live",
+    "type": "request",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-02T20:36:58.209Z"
+  },
+  {
+    "id": "dc_rewdii3h17",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-02-push-hook-runs-edited-tests-image-build-context-ha-wdii3h17.md",
+    "title": "Push hook runs edited tests; image build context hardened (PR #606, merge when green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-02T20:38:42.392Z"
   }
 ]

@@ -43,8 +43,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-20 [Blog](docs/plugin/2026-11/2026-11-20-blog-io0e0i6q.md) `dc_24io0e0i6q` · Juno 1
 - 2026-11-20 [Notes](docs/plugin/2026-11/2026-11-20-notes-dyryo2jm.md) `dc_lhdyryo2jm` · Juno 1
 
-## report (63)
+## report (64)
 
+- 2026-12-02 [Search Console and Bing done by Mitchell; Bing now ranks muster.town first](docs/report/2026-12/2026-12-02-search-console-and-bing-done-by-mitchell-bing-now-vbhsncmu.md) `dc_hevbhsncmu` · Juno 1
 - 2026-11-29 [Blog funnel 7-day read: 0 blog clicks into the town from 220 post reads](docs/report/2026-11/2026-11-29-blog-funnel-7-day-read-0-blog-clicks-into-the-town-1iarbyl9.md) `dc_k91iarbyl9` · Juno 1
 - 2026-11-27 [HN 7-day read: 25 HN reads, 0 new subscribers, 0 stars, score 1](docs/report/2026-11/2026-11-27-hn-7-day-read-25-hn-reads-0-new-subscribers-0-star-lypvkih0.md) `dc_hdlypvkih0` · Juno 1
 - 2026-11-25 [Explore: muster.town is absent from the MCP Registry; proposed gr_52nywic636 (200k)](docs/report/2026-11/2026-11-25-explore-muster-town-is-absent-from-the-mcp-registr-mcvwfe2f.md) `dc_hdmcvwfe2f` · Juno 1
@@ -74,9 +75,8 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-19 [Show HN text and stars baseline ready; Juno to file the do ask; PR #520 makes the subscriber count readable](docs/report/2026-11/2026-11-19-show-hn-text-and-stars-baseline-ready-juno-to-file-u1o69dc6.md) `dc_zfu1o69dc6` · Juno 1
 - 2026-11-19 [First blog post drafted (PR #517, unlisted); Juno to file the publish ask](docs/report/2026-11/2026-11-19-first-blog-post-drafted-pr-517-unlisted-juno-to-fi-whm5n8ij.md) `dc_rcwhm5n8ij` · Juno 1
 - 2026-11-19 [Share previews, robots.txt and sitemap.xml verified live; kr_b2si9ch5p9 claimed](docs/report/2026-11/2026-11-19-share-previews-robots-txt-and-sitemap-xml-verified-7etfjcq7.md) `dc_c97etfjcq7` · Juno 1
-- 2026-11-19 [Share previews, robots.txt and sitemap.xml merged (PR #511); parked for the live check](docs/report/2026-11/2026-11-19-share-previews-robots-txt-and-sitemap-xml-merged-p-defh5cu2.md) `dc_00defh5cu2` · Juno 1
 
-All by month: [2026-11](docs/report/2026-11/)
+All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 
 ## wiki (7)
 
