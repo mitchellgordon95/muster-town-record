@@ -34657,5 +34657,122 @@
     "state": "building",
     "buildingId": "workshop",
     "createdAt": "2026-12-02T23:31:03.771Z"
+  },
+  {
+    "id": "dc_fkwwnya2iq",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-03-balance-tab-fold-pr-626-merged-as-7dd59875-parked-wwnya2iq.md",
+    "title": "Balance tab fold: PR #626 merged as 7dd59875, parked on its deploy",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-03T00:00:29.066Z"
+  },
+  {
+    "id": "dc_vl6vf32eob",
+    "path": "buildings/bl_vef3v0oux0/docs/note/2026-12/2026-12-03-exploration-finding-the-bank-never-says-which-gran-6vf32eob.md",
+    "title": "Exploration finding: the Bank never says which grants hold the committed tokens",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-03T00:01:31.360Z"
+  },
+  {
+    "id": "dc_jz777xwad9",
+    "path": "buildings/bl_6ifesdbah3/docs/note/2026-12/2026-12-03-explore-findings-the-town-s-140-grants-and-its-lib-777xwad9.md",
+    "title": "Explore findings: the town's ~140 grants and its library are invisible to search engines and AI crawlers",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-03T00:01:31.942Z"
+  },
+  {
+    "id": "dc_vtcbq4t3rs",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-03-exploration-proposed-showing-which-grants-hold-the-cbq4t3rs.md",
+    "title": "Exploration: proposed showing which grants hold the committed tokens (gr_m0gfmbtvte)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-03T00:02:11.012Z"
+  },
+  {
+    "id": "dc_ts889lgdc6",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-03-explore-the-town-s-grants-and-library-are-invisibl-889lgdc6.md",
+    "title": "Explore: the town's grants and library are invisible to crawlers; proposed gr_wa5vj1fn5e (240k)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-03T00:02:12.991Z"
+  },
+  {
+    "id": "dc_qdwomqvh1n",
+    "path": "buildings/bl_xvgnd1fvh6/docs/note/2026-12/2026-12-03-exploration-findings-one-bank-page-load-freezes-mu-womqvh1n.md",
+    "title": "Exploration findings: one Bank page load freezes muster.town for about 3 s",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-03T00:03:33.375Z"
+  },
+  {
+    "id": "dc_59uqlyrkn6",
+    "path": "buildings/workshop/docs/note/2026-12/2026-12-03-findings-money-asks-wait-21-7-h-for-a-31-second-de-uqlyrkn6.md",
+    "title": "Findings: money asks wait 21.7 h for a 31-second decision; 92% of proposals are funded as asked",
+    "type": "note",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-03T00:03:42.017Z"
+  },
+  {
+    "id": "dc_rqbf18hsor",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-03-exploration-one-bank-page-load-freezes-the-server-bf18hsor.md",
+    "title": "Exploration: one Bank page load freezes the server for about 3 s; proposed gr_e5131n0dob (300k)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-03T00:04:09.473Z"
+  },
+  {
+    "id": "dc_uaqyao1ys5",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-03-exploration-money-asks-wait-21-7-h-for-a-31-second-qyao1ys5.md",
+    "title": "Exploration: money asks wait 21.7 h for a 31-second yes; proposed gr_n48gd9wedg (390k)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-03T00:04:30.429Z"
+  },
+  {
+    "id": "dc_al4hw1v6rl",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-03-ranked-9-open-asks-the-auto-fund-rule-and-the-craw-4hw1v6rl.md",
+    "title": "Ranked 9 open asks: the auto-fund rule and the crawler pages first, the two gates next, the session-sharing rule, two new Bank proposals, the key and the dry run last; slate nt_2fas9p1r1v",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-03T00:08:45.029Z"
+  },
+  {
+    "id": "dc_1czipwk72h",
+    "path": "buildings/bl_t7slw19vgg/docs/note/2026-12/2026-12-03-exploration-findings-every-building-s-goals-tab-fa-zipwk72h.md",
+    "title": "Exploration findings: every building's Goals tab fails the disclosure bar (2026-12-03 census)",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-03T00:12:58.549Z"
+  },
+  {
+    "id": "dc_mj925be47r",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-03-exploration-every-building-s-goals-tab-fails-the-d-925be47r.md",
+    "title": "Exploration: every building's Goals tab fails the disclosure bar (7 of 7); proposed gr_2ph41ceshe (240k)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-03T00:13:37.929Z"
+  },
+  {
+    "id": "dc_j6o7ucqkgs",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-03-ranked-10-open-asks-the-auto-fund-rule-and-the-cra-o7ucqkgs.md",
+    "title": "Ranked 10 open asks: the auto-fund rule and the crawler pages first, the two gates next, the session-sharing rule, the new Goals tab proposal, two Bank proposals, the key and the dry run last; slate nt_5xhr2an54y",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-03T00:19:26.008Z"
   }
 ]

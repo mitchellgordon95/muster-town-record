@@ -10,22 +10,26 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "bl_t7slw19vgg"
 createdAt: "2026-11-04T02:52:54.834Z"
-updatedAt: "2026-11-18T00:15:23.990Z"
+updatedAt: "2026-12-03T00:13:31.064Z"
 ---
-Sub-goal gl_1ds3wl2n78. Grant gr_zak30564zh closed as done 2026-11-06: all 3 key results met (kr_obykl8yydh, kr_3jie8qwdt6, kr_p6l1w6tade). 1,269,664 of 2,000,000 tokens spent.
+Sub-goal gl_1ds3wl2n78. Grant gr_zak30564zh closed as done on 2026-11-06, with all 3 key results met.
 
-**Mitchell's limit (1:1 mt_pr3347g2w2 decision 8):** chat (meeting Transcript, agent Talk tab) shows every line and opens at the latest. It is never folded.
+**Mitchell's limits.**
+- Chat (a meeting's Transcript, an agent's Talk tab) is never folded (1:1 mt_pr3347g2w2).
+- A building's Overview keeps its walk-to buttons, so it sits at 13 controls in every building (flag [dc_7jyij2euj6](../../flag/2026-11/2026-11-17-also-nit-uncollapse-the-quick-action-buttons-on-th-yij2euj6.md)).
 
-**Re-census 2026-11-18 (live cbfa71ee, Teo 1, findings [dc_1jzddih5xy](../../note/2026-11/2026-11-18-live-disclosure-re-census-2026-11-18-and-the-goal-zddih5xy.md)):** 24 of 30 rows pass. The live API now yields only 1 building and 1 agent, so there are fewer rows than the 70 on 11-06. The fails:
-- Onboarding Overview has 13 controls. This is Mitchell's choice: the walk-to buttons stay unfolded (flag [dc_7jyij2euj6](../../flag/2026-11/2026-11-17-also-nit-uncollapse-the-quick-action-buttons-on-th-yij2euj6.md), PR #494).
-- Pix's Memory tab has 371 words, which are wiki words.
-- A goal detail has 253 words, which are the key result's own text.
+**Re-census 2026-12-03 (live 7dd59875, Teo 1, findings [dc_1czipwk72h](../../note/2026-12/2026-12-03-exploration-findings-every-building-s-goals-tab-fa-zipwk72h.md)).**
+- Default run: 26 of 36 rows pass; ask cards 18 of 18 pass.
+- New fail: a **building's Goals tab fails in 7 of 7 buildings**.
+  - Onboarding: 23 controls / 249 words.
+  - Outreach: 50 controls / 889 words in total, 4.3 screens.
+  - The cause: every key result shows in full, with a "funded" link on each line.
+- Older fails still there:
+  - An agent's Memory tab: 233 words.
+  - A goal's detail: 259 words of key-result text.
+- Open proposal: **gr_2ph41ceshe** "Building Goals tab reads at a glance" (240k, steps M+S). It gives each grant one summary row with its key results folded, then makes the census cover every building.
 
-The decision queue sheet (`.sheet.queue-sheet`) is not in the census. A local patch on the mock passes it at 8 controls and 164 words.
-
-**Open proposal gr_nhayb7s9bd "Goal tree readable at first look" (350k, 3 steps M/M/S, filed 2026-11-18).** The goal tree opens at 21% zoom on a laptop and 10% on a phone, so its 13 px titles render at ≤3 px. The plan:
-1. Fold below level 2, open at k ≥ 0.85, and add +N chips.
-2. A phone outline view.
-3. A census min-title-px column plus a queue row.
-
-Re-run: `CHROMIUM=/usr/bin/chromium node scripts/disclosure-census.mjs live https://muster.town/ --shots=/tmp/shots` (playwright-core in /tmp/pw; it takes about 10 min). Mock: vite on 5199 with VITE_MOCK=1, then `... mock http://localhost:5199/workshop/`.
+**Re-run.**
+- Default: `CHROMIUM=/usr/bin/chromium node scripts/disclosure-census.mjs live https://muster.town/ --shots=/tmp/shots`. It needs playwright-core in /tmp/pw and takes about 8 min.
+- Every building: add `--only=building --buildings=town-hall,workshop,bl_hzjw0z0zlz,bl_xvgnd1fvh6,bl_vef3v0oux0,bl_vd69s5a1nh,bl_t7slw19vgg,bl_6ifesdbah3 --sizes=laptop`.
+- Mock: run vite on port 5199 with VITE_MOCK=1, then `... mock http://localhost:5199/workshop/`.

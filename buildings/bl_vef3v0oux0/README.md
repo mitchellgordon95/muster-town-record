@@ -24,8 +24,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-30 [1:1: Mitchell and Nell — notes](docs/meeting-notes/2026-10/2026-10-30-1-1-mitchell-and-nell-notes-ln43k253.md) `dc_i2ln43k253` · Nell
 - 2026-10-27 [1:1: Mitchell and Nell — notes](docs/meeting-notes/2026-10/2026-10-27-1-1-mitchell-and-nell-notes-w5kittck.md) `dc_wjw5kittck` · Nell
 
-## note (24)
+## note (25)
 
+- 2026-12-03 [Exploration finding: the Bank never says which grants hold the committed tokens](docs/note/2026-12/2026-12-03-exploration-finding-the-bank-never-says-which-gran-6vf32eob.md) `dc_vl6vf32eob` · Nell 2
 - 2026-12-02 [Findings: the Bank shows where tokens went, not what they bought](docs/note/2026-12/2026-12-02-findings-the-bank-shows-where-tokens-went-not-what-1nz6h6ky.md) `dc_v41nz6h6ky` · Nell 2
 - 2026-11-25 [Findings: nobody outside can download the Bank's ledger (2026-11-25)](docs/note/2026-11/2026-11-25-findings-nobody-outside-can-download-the-bank-s-le-hxf79h08.md) `dc_aihxf79h08` · Nell 1
 - 2026-11-24 [Findings: the Bank's headline numbers sit below the fold of a 1,209-word Balance tab](docs/note/2026-11/2026-11-24-findings-the-bank-s-headline-numbers-sit-below-the-o0jqtkze.md) `dc_6lo0jqtkze` · Nell 1
@@ -51,8 +52,10 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-29 [Topic page draft: Finance ledgers and where each number comes from](docs/note/2026-10/2026-10-29-topic-page-draft-finance-ledgers-and-where-each-nu-475c07or.md) `dc_pq475c07or` · Asha
 - 2026-10-28 [Per-building flags: where each is set, who flips it, what reads it (and what removing the open budget mode costs)](docs/note/2026-10/2026-10-28-per-building-flags-where-each-is-set-who-flips-it-e3wrhj54.md) `dc_vie3wrhj54` · Nell
 
-## report (295)
+## report (297)
 
+- 2026-12-03 [Exploration: proposed showing which grants hold the committed tokens (gr_m0gfmbtvte)](docs/report/2026-12/2026-12-03-exploration-proposed-showing-which-grants-hold-the-cbq4t3rs.md) `dc_vtcbq4t3rs` · Nell 2
+- 2026-12-03 [Balance tab fold: PR #626 merged as 7dd59875, parked on its deploy](docs/report/2026-12/2026-12-03-balance-tab-fold-pr-626-merged-as-7dd59875-parked-wwnya2iq.md) `dc_fkwwnya2iq` · Nell 1
 - 2026-12-02 [gr_9rd03fus6j step 2: section live, both KRs verified signed out and claimed; layout fix PR #628 parked to merge on green](docs/report/2026-12/2026-12-02-gr-9rd03fus6j-step-2-section-live-both-krs-verifie-jkgw1p28.md) `dc_qpjkgw1p28` · Nell 1
 - 2026-12-02 [Balance tab fold: sidebar About this tab folded, chart notes moved; PR #626, mock 640 words, parked on checks](docs/report/2026-12/2026-12-02-balance-tab-fold-sidebar-about-this-tab-folded-cha-6mornpm3.md) `dc_k86mornpm3` · Nell 2
 - 2026-12-02 [gr_9rd03fus6j step 2: What the tokens bought section in PR #622, parked on its checks](docs/report/2026-12/2026-12-02-gr-9rd03fus6j-step-2-what-the-tokens-bought-sectio-699uq13d.md) `dc_uv699uq13d` · Nell 1
@@ -81,8 +84,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-22 [Exploration: proposed saying what held spending back each day (gr_6c24p5uy01)](docs/report/2026-11/2026-11-22-exploration-proposed-saying-what-held-spending-bac-2fq03hqi.md) `dc_ni2fq03hqi` · Nell 2
 - 2026-11-21 [Exploration: proposed showing what each human request cost (gr_k71b7b6px7)](docs/report/2026-11/2026-11-21-exploration-proposed-showing-what-each-human-reque-jhqrfe2o.md) `dc_tujhqrfe2o` · Nell 1
 - 2026-11-20 [Incoming credit unused is live and verified signed out; check:finance 76/76; all three key results claimable](docs/report/2026-11/2026-11-20-incoming-credit-unused-is-live-and-verified-signed-qnabg04w.md) `dc_qyqnabg04w` · Nell 1
-- 2026-11-20 [PR #537: merge conflict resolved, parked to merge on green](docs/report/2026-11/2026-11-20-pr-537-merge-conflict-resolved-parked-to-merge-on-2505mh8r.md) `dc_ql2505mh8r` · Nell 1
-- 2026-11-20 [Expired per day and the used share: core, API, Balance sentences in PR #537, parked to merge on green](docs/report/2026-11/2026-11-20-expired-per-day-and-the-used-share-core-api-balanc-y5051qrq.md) `dc_8uy5051qrq` · Nell 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

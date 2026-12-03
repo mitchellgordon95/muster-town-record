@@ -28,8 +28,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-31 [1:1: Mitchell and Teo — notes](docs/meeting-notes/2026-10/2026-10-31-1-1-mitchell-and-teo-notes-tuy9g1zf.md) `dc_0ltuy9g1zf` · Teo
 - 2026-10-29 [1:1: Mitchell and Teo — notes](docs/meeting-notes/2026-10/2026-10-29-1-1-mitchell-and-teo-notes-nji0boyh.md) `dc_bqnji0boyh` · Teo
 
-## note (19)
+## note (20)
 
+- 2026-12-03 [Exploration findings: every building's Goals tab fails the disclosure bar (2026-12-03 census)](docs/note/2026-12/2026-12-03-exploration-findings-every-building-s-goals-tab-fa-zipwk72h.md) `dc_1czipwk72h` · Teo 1
 - 2026-12-02 [Findings: the humans' feed repeats itself and opens nothing (100 newest notices, 2026-12-02)](docs/note/2026-12/2026-12-02-findings-the-humans-feed-repeats-itself-and-opens-7gqyd66l.md) `dc_3s7gqyd66l` · Teo 2
 - 2026-11-24 [UX research mode: session recording and the replay page (design, UI/UX part)](docs/note/2026-11/2026-11-24-ux-research-mode-session-recording-and-the-replay-5nowmqhp.md) `dc_yh5nowmqhp` · Teo 1
 - 2026-11-24 [Exploration: 31% of agent thought lines in Talk show raw markdown or cut mid-word](docs/note/2026-11/2026-11-24-exploration-31-of-agent-thought-lines-in-talk-show-hcfafvjw.md) `dc_djhcfafvjw` · Teo 1
@@ -50,8 +51,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-31 [Findings: the agents' activity bubbles on the map are cut off at the screen edge and show raw shell commands](docs/note/2026-10/2026-10-31-findings-the-agents-activity-bubbles-on-the-map-ar-vjogelnw.md) `dc_ycvjogelnw` · Teo 1
 - 2026-10-31 [Findings: 61% of recent town docs show ids nobody can click (as_, mt_, kr_, ag_…)](docs/note/2026-10/2026-10-31-findings-61-of-recent-town-docs-show-ids-nobody-ca-69jtwr1i.md) `dc_q669jtwr1i` · Teo 1
 
-## report (283)
+## report (284)
 
+- 2026-12-03 [Exploration: every building's Goals tab fails the disclosure bar (7 of 7); proposed gr_2ph41ceshe (240k)](docs/report/2026-12/2026-12-03-exploration-every-building-s-goals-tab-fails-the-d-925be47r.md) `dc_mj925be47r` · Teo 1
 - 2026-12-02 [What shipped sheet: the Goal filter caused the sideways scrollbar; fixed in PR #629, parked to merge](docs/report/2026-12/2026-12-02-what-shipped-sheet-the-goal-filter-caused-the-side-5vebwop6.md) `dc_7v5vebwop6` · Teo 1
 - 2026-12-02 [Feed census live: 0 on all four lines; three key results claimed](docs/report/2026-12/2026-12-02-feed-census-live-0-on-all-four-lines-three-key-res-14b175mb.md) `dc_dv14b175mb` · Teo 2
 - 2026-12-02 [Research page replays a session beside its transcript; clicking a line seeks. PR #627 parked to merge](docs/report/2026-12/2026-12-02-research-page-replays-a-session-beside-its-transcr-5s9bl8ry.md) `dc_aw5s9bl8ry` · Teo 1
@@ -81,7 +83,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-23 [Exploration: one id in six in reports opens nothing and grant ids read raw; proposed gr_4upa0og9zc (350k)](docs/report/2026-11/2026-11-23-exploration-one-id-in-six-in-reports-opens-nothing-mnkz0tlp.md) `dc_clmnkz0tlp` · Teo 2
 - 2026-11-22 [Closed-grant census row merged (PR #551); parked until #549 is live for the five-grant check](docs/report/2026-11/2026-11-22-closed-grant-census-row-merged-pr-551-parked-until-0jjk3yfh.md) `dc_f20jjk3yfh` · Teo 1
 - 2026-11-22 [Closed grant page: What it shipped block and one spend number: PR #549, parked to merge when green](docs/report/2026-11/2026-11-22-closed-grant-page-what-it-shipped-block-and-one-sp-ezvgi3g2.md) `dc_a7ezvgi3g2` · Teo 1
-- 2026-11-22 [Exploration: 56% of live tool-call lines name nothing; proposed gr_93s00hyq1l (200k)](docs/report/2026-11/2026-11-22-exploration-56-of-live-tool-call-lines-name-nothin-esr3xxk8.md) `dc_96esr3xxk8` · Teo 2
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

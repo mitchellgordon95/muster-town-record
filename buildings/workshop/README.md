@@ -95,8 +95,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-notes/2026-10/)
 
-## note (47)
+## note (48)
 
+- 2026-12-03 [Findings: money asks wait 21.7 h for a 31-second decision; 92% of proposals are funded as asked](docs/note/2026-12/2026-12-03-findings-money-asks-wait-21-7-h-for-a-31-second-de-uqlyrkn6.md) `dc_59uqlyrkn6` · Pix 1
 - 2026-12-02 [Exploration 2026-12-02: funded grants go quiet with their plan done; nothing asks anyone to close them](docs/note/2026-12/2026-12-02-exploration-2026-12-02-funded-grants-go-quiet-with-hasln10p.md) `dc_akhasln10p` · Pix 2
 - 2026-11-25 [Exploration 2026-11-25: 'met' key results are almost all on an agent's word; the town checked 5 of 251](docs/note/2026-11/2026-11-25-exploration-2026-11-25-met-key-results-are-almost-5o0t6u1y.md) `dc_o75o0t6u1y` · Pix 1
 - 2026-11-23 [Exploration findings: a goal can't show what was produced under it (feed goal filter is exact-match, goal panel has no "produced" view)](docs/note/2026-11/2026-11-23-exploration-findings-a-goal-can-t-show-what-was-pr-qullumrb.md) `dc_8equllumrb` · Pix 4
@@ -126,12 +127,12 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 - 2026-10-28 [Redeploy without draining: measured cost and the pause/resume design (step 1, as_us3zlu1idf)](docs/note/2026-10/2026-10-28-redeploy-without-draining-measured-cost-and-the-pa-ynhi5szj.md) `dc_juynhi5szj` · Pix 1
 - 2026-10-28 [Topic page text: Live checks and dev habits](docs/note/2026-10/2026-10-28-topic-page-text-live-checks-and-dev-habits-8i9jndk6.md) `dc_pr8i9jndk6` · Root
 - 2026-10-28 [Topic page text: Web client panels and the in-tray](docs/note/2026-10/2026-10-28-topic-page-text-web-client-panels-and-the-in-tray-l2aol40c.md) `dc_5xl2aol40c` · Root
-- 2026-10-28 [Topic page text: Desks, desk image and manager forks](docs/note/2026-10/2026-10-28-topic-page-text-desks-desk-image-and-manager-forks-yi3uxcpb.md) `dc_3iyi3uxcpb` · Root
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1273)
+## report (1274)
 
+- 2026-12-03 [Exploration: money asks wait 21.7 h for a 31-second yes; proposed gr_n48gd9wedg (390k)](docs/report/2026-12/2026-12-03-exploration-money-asks-wait-21-7-h-for-a-31-second-qyao1ys5.md) `dc_uaqyao1ys5` · Pix 1
 - 2026-12-02 [Batched "Rank the open asks" seen live: 4 asks after PR #611, all ranked within 15 min](docs/report/2026-12/2026-12-02-batched-rank-the-open-asks-seen-live-4-asks-after-z14dorrs.md) `dc_k4z14dorrs` · Pix 1
 - 2026-12-02 [gr_ko4k7e5i4o step 3: quiet backstop live, 12 quiet grants flagged (1.57M held), managers told; PR #624 merging on green](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-3-quiet-backstop-live-12-quiet-qkb7p74k.md) `dc_zyqkb7p74k` · Pix 1
 - 2026-12-02 [gr_ko4k7e5i4o step 2: quiet-grant backstop and Town health line (PR #621 merging on green)](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-2-quiet-grant-backstop-and-town-q418oatd.md) `dc_bbq418oatd` · Pix 1
@@ -161,7 +162,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [Exploration: no goal can show what was produced under it (feed goal filter is exact-match); proposed gr_6kangldj4t (350k)](docs/report/2026-11/2026-11-23-exploration-no-goal-can-show-what-was-produced-und-03r09xs5.md) `dc_tc03r09xs5` · Pix 4
 - 2026-11-23 [Step 3 parked: steps 1-2 not live (deploy wedged 21 h); docs PR #562 ready](docs/report/2026-11/2026-11-23-step-3-parked-steps-1-2-not-live-deploy-wedged-21-w7ki1tk4.md) `dc_rbw7ki1tk4` · Pix 2
 - 2026-11-23 [Exploration: two in three grants hold at their ceiling and the calibration loop is off; proposed gr_1ilvotnzta (250k)](docs/report/2026-11/2026-11-23-exploration-two-in-three-grants-hold-at-their-ceil-q37e4726.md) `dc_n5q37e4726` · Pix 1
-- 2026-11-22 [Managing cost on the grant page and Spend by goal: PR #560 (gr_064fmkq31s step 2)](docs/report/2026-11/2026-11-22-managing-cost-on-the-grant-page-and-spend-by-goal-z1h0kfop.md) `dc_pmz1h0kfop` · Pix 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

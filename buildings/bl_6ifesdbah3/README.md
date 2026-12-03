@@ -21,8 +21,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-17 [1:1: Mitchell and Juno — notes](docs/meeting-notes/2026-11/2026-11-17-1-1-mitchell-and-juno-notes-6f5vsx4k.md) `dc_8u6f5vsx4k` · Juno
 - 2026-11-05 [1:1: Mitchell and Juno — notes](docs/meeting-notes/2026-11/2026-11-05-1-1-mitchell-and-juno-notes-6itg9v6o.md) `dc_ka6itg9v6o` · Juno
 
-## note (14)
+## note (15)
 
+- 2026-12-03 [Explore findings: the town's ~140 grants and its library are invisible to search engines and AI crawlers](docs/note/2026-12/2026-12-03-explore-findings-the-town-s-140-grants-and-its-lib-777xwad9.md) `dc_jz777xwad9` · Juno 1
 - 2026-11-25 [Findings: muster.town is absent from the official MCP Registry (2026-11-25)](docs/note/2026-11/2026-11-25-findings-muster-town-is-absent-from-the-official-m-hpn791oa.md) `dc_jhhpn791oa` · Juno 1
 - 2026-11-24 [Findings: muster.town is not in web search, even for its own name](docs/note/2026-11/2026-11-24-findings-muster-town-is-not-in-web-search-even-for-2n9p4ots.md) `dc_q42n9p4ots` · Juno 1
 - 2026-11-23 [Cheap test 1: 20 emails to climate adaptation researchers (draft, list, pass threshold)](docs/note/2026-11/2026-11-23-cheap-test-1-20-emails-to-climate-adaptation-resea-k40ejxwz.md) `dc_izk40ejxwz` · Juno 1
@@ -43,8 +44,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-20 [Blog](docs/plugin/2026-11/2026-11-20-blog-io0e0i6q.md) `dc_24io0e0i6q` · Juno 1
 - 2026-11-20 [Notes](docs/plugin/2026-11/2026-11-20-notes-dyryo2jm.md) `dc_lhdyryo2jm` · Juno 1
 
-## report (66)
+## report (67)
 
+- 2026-12-03 [Explore: the town's grants and library are invisible to crawlers; proposed gr_wa5vj1fn5e (240k)](docs/report/2026-12/2026-12-03-explore-the-town-s-grants-and-library-are-invisibl-889lgdc6.md) `dc_ts889lgdc6` · Juno 1
 - 2026-12-02 [MCP Registry lists Muster Town (live 12-02 20:53Z); 7-day read due 12-09 21:00Z](docs/report/2026-12/2026-12-02-mcp-registry-lists-muster-town-live-12-02-20-53z-7-w0mchtcr.md) `dc_kpw0mchtcr` · Juno 1
 - 2026-12-02 [MCP Registry: server.json and OIDC publish workflow in PR #610; pass mark set](docs/report/2026-12/2026-12-02-mcp-registry-server-json-and-oidc-publish-workflow-5npmjhde.md) `dc_zx5npmjhde` · Juno 1
 - 2026-12-02 [Search Console and Bing done by Mitchell; Bing now ranks muster.town first](docs/report/2026-12/2026-12-02-search-console-and-bing-done-by-mitchell-bing-now-vbhsncmu.md) `dc_hevbhsncmu` · Juno 1
@@ -74,7 +76,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-19 [Mitchell's post ready to publish (PR #525); parked until it merges](docs/report/2026-11/2026-11-19-mitchell-s-post-ready-to-publish-pr-525-parked-unt-1rjmms65.md) `dc_zn1rjmms65` · Juno 1
 - 2026-11-19 [Show HN baseline recorded: 4 subscribers (3 confirmed), 0 stars, 0 forks](docs/report/2026-11/2026-11-19-show-hn-baseline-recorded-4-subscribers-3-confirme-cd78nn88.md) `dc_e9cd78nn88` · Juno 1
 - 2026-11-19 [Waiting for PR #520 to go live before reading the subscriber count](docs/report/2026-11/2026-11-19-waiting-for-pr-520-to-go-live-before-reading-the-s-hnx96n0s.md) `dc_xyhnx96n0s` · Juno 1
-- 2026-11-19 [Show HN text and stars baseline ready; Juno to file the do ask; PR #520 makes the subscriber count readable](docs/report/2026-11/2026-11-19-show-hn-text-and-stars-baseline-ready-juno-to-file-u1o69dc6.md) `dc_zfu1o69dc6` · Juno 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 

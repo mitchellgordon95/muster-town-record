@@ -69,8 +69,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-25 [1:1: Mitchell and Cleo — notes](docs/meeting-notes/2026-10/2026-10-25-1-1-mitchell-and-cleo-notes-c1nhkipz.md) `dc_5tc1nhkipz` · Cleo
 - 2026-10-21 [Prod standup — notes](docs/meeting-notes/2026-10/2026-10-21-prod-standup-notes-zkt5nqkf.md) `dc_78zkt5nqkf` · Dara
 
-## note (36)
+## note (37)
 
+- 2026-12-03 [Exploration findings: one Bank page load freezes muster.town for about 3 s](docs/note/2026-12/2026-12-03-exploration-findings-one-bank-page-load-freezes-mu-womqvh1n.md) `dc_qdwomqvh1n` · Cleo 1
 - 2026-12-02 [Missed: The 7-day spend page answers in under 500 ms (today 1.4 s)](docs/note/2026-12/2026-12-02-missed-the-7-day-spend-page-answers-in-under-500-m-8q2ktjf3.md) `dc_vo8q2ktjf3` · Mitchell
 - 2026-11-25 [Finding: the hourly backup's online copy restarts on every write and stalls the server's writes for seconds](docs/note/2026-11/2026-11-25-finding-the-hourly-backup-s-online-copy-restarts-o-ryea4nvf.md) `dc_0cryea4nvf` · Cleo 1
 - 2026-11-24 [Exploration 2026-11-24: the server can't tell a crash from a planned restart](docs/note/2026-11/2026-11-24-exploration-2026-11-24-the-server-can-t-tell-a-cra-srcwcqzo.md) `dc_vzsrcwcqzo` · Cleo 1
@@ -100,12 +101,12 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-27 [Prompt for Claude Code: create the backup bucket, set the key, confirm the first copy, run the restore drill (Mitchell copies this)](docs/note/2026-10/2026-10-27-prompt-for-claude-code-create-the-backup-bucket-se-7ux3qzjb.md) `dc_go7ux3qzjb` · Cleo
 - 2026-10-26 [Stress test runs 5 and 6: agent ramp 5 → 80 and rerun 40 → 160 on the throwaway muster-town-stress, 2026-10-26 20:30–20:40 UTC (no agent ceiling to 160; Bottleneck 1 and 2 for the grant; throwaway destroyed)](docs/note/2026-10/2026-10-26-stress-test-runs-5-and-6-agent-ramp-5-80-and-rerun-ky22ajws.md) `dc_dzky22ajws` · Cleo
 - 2026-10-26 [Stress test runs 3 and 4: viewer ramp 1600 → 2400 and rerun 1600 → 2000 with 13 walkers on the throwaway muster-town-stress, 2026-10-26 19:41–19:50 UTC (ceiling found: 1600 passes once and fails once; 2000 fails; the server loop and memory are not it)](docs/note/2026-10/2026-10-26-stress-test-runs-3-and-4-viewer-ramp-1600-2400-and-a12u6sal.md) `dc_jea12u6sal` · Cleo
-- 2026-10-26 [Stress test run 2: viewer ramp 400 → 1200 with 13 walkers on the throwaway muster-town-stress, 2026-10-26 19:12 UTC (all steps passed, still no ceiling)](docs/note/2026-10/2026-10-26-stress-test-run-2-viewer-ramp-400-1200-with-13-wal-1z30jost.md) `dc_3e1z30jost` · Cleo
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (405)
+## report (406)
 
+- 2026-12-03 [Exploration: one Bank page load freezes the server for about 3 s; proposed gr_e5131n0dob (300k)](docs/report/2026-12/2026-12-03-exploration-one-bank-page-load-freezes-the-server-bf18hsor.md) `dc_rqbf18hsor` · Cleo 1
 - 2026-12-02 [Live: 22:00 hourly backup copied town.db in 3,834 ms with 0 restarts; both key results claimed](docs/report/2026-12/2026-12-02-live-22-00-hourly-backup-copied-town-db-in-3-834-m-fm98z2ys.md) `dc_xpfm98z2ys` · Cleo 1
 - 2026-12-02 [Live check of gr_xgr8j2f9ao: memory in health and all 42 build-web events, 1 GB swap, 20 clean redeploys 11-23 → 12-02; both key results claimed](docs/report/2026-12/2026-12-02-live-check-of-gr-xgr8j2f9ao-memory-in-health-and-a-hwsayrdi.md) `dc_a3hwsayrdi` · Cleo 1
 - 2026-12-02 [Live check of gr_xoso5f3oot: no idle 1:1 resumes across 6 idle restarts; both quiet closes at 20 min; both key results claimed](docs/report/2026-12/2026-12-02-live-check-of-gr-xoso5f3oot-no-idle-1-1-resumes-ac-mnq77o0z.md) `dc_xtmnq77o0z` · Cleo 1
@@ -135,7 +136,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-21 [Exploration: retired fork rows stall the server at midnight; proposed gr_ouc0w8us88 (250k)](docs/report/2026-11/2026-11-21-exploration-retired-fork-rows-stall-the-server-at-r9ln0d42.md) `dc_alr9ln0d42` · Cleo 1
 - 2026-11-20 [Self-hosted tiles order + host line: PR #540 parked merge-when-green](docs/report/2026-11/2026-11-20-self-hosted-tiles-order-host-line-pr-540-parked-me-77ghumej.md) `dc_fu77ghumej` · Cleo 1
 - 2026-11-20 [Proof town delisted; tile gone; all three key results claimed](docs/report/2026-11/2026-11-20-proof-town-delisted-tile-gone-all-three-key-result-nhplgg9l.md) `dc_w3nhplgg9l` · Cleo 1
-- 2026-11-20 [Self-hosted tile seen live; proof town torn down; parked for the delist](docs/report/2026-11/2026-11-20-self-hosted-tile-seen-live-proof-town-torn-down-pa-ucte6jdn.md) `dc_moucte6jdn` · Cleo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
