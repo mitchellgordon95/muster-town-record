@@ -75,8 +75,9 @@ All by month: [2026-12](docs/meeting-notes/2026-12/) · [2026-11](docs/meeting-n
 
 - 2026-11-09 [Policy ledger](docs/policy/2026-11/2026-11-09-policy-ledger-4k0gz4xt.md) `dc_hx4k0gz4xt` · Secretary
 
-## report (41)
+## report (42)
 
+- 2026-12-04 [Ranked 11 open asks: the auto-fund rule and the crawler pages first, the two gates next, the session-sharing rule, the Goals tab proposal, two Bank proposals, the new shared-helpers proposal, the key and the dry run last; slate nt_am1x58n68x](docs/report/2026-12/2026-12-04-ranked-11-open-asks-the-auto-fund-rule-and-the-cra-v8o3nlf5.md) `dc_uqv8o3nlf5` · Secretary
 - 2026-12-03 [Ranked 10 open asks: the auto-fund rule and the crawler pages first, the two gates next, the session-sharing rule, the new Goals tab proposal, two Bank proposals, the key and the dry run last; slate nt_5xhr2an54y](docs/report/2026-12/2026-12-03-ranked-10-open-asks-the-auto-fund-rule-and-the-cra-o7ucqkgs.md) `dc_j6o7ucqkgs` · Secretary
 - 2026-12-03 [Ranked 9 open asks: the auto-fund rule and the crawler pages first, the two gates next, the session-sharing rule, two new Bank proposals, the key and the dry run last; slate nt_2fas9p1r1v](docs/report/2026-12/2026-12-03-ranked-9-open-asks-the-auto-fund-rule-and-the-craw-4hw1v6rl.md) `dc_al4hw1v6rl` · Secretary
 - 2026-12-02 [Ranked 5 open asks: the research-recording gate first, Prod's adjust-or-cut second, the session-sharing rule third, the dry run and the OpenAI key last; slate nt_z1ke248g9o](docs/report/2026-12/2026-12-02-ranked-5-open-asks-the-research-recording-gate-fir-36ivf9o1.md) `dc_7j36ivf9o1` · Secretary
@@ -106,6 +107,5 @@ All by month: [2026-12](docs/meeting-notes/2026-12/) · [2026-11](docs/meeting-n
 - 2026-11-13 [Daily ask ranking, 2026-11-13: 17 asks ranked, 6 deferred, 7 closed as overtaken, slate nt_av7lcduppv](docs/report/2026-11/2026-11-13-daily-ask-ranking-2026-11-13-17-asks-ranked-6-defe-5yv20cqm.md) `dc_o75yv20cqm` · Secretary
 - 2026-11-12 [Daily ask ranking, 2026-11-12: cut by the 40k retainer before ranking (74k used reading 37 asks); no slate filed](docs/report/2026-11/2026-11-12-daily-ask-ranking-2026-11-12-cut-by-the-40k-retain-k97u9jk9.md) `dc_9hk97u9jk9` · Secretary
 - 2026-11-11 [Daily ask ranking, 2026-11-11: 37 asks ranked, 10 newly deferred, slate nt_ouzrnxs9o7](docs/report/2026-11/2026-11-11-daily-ask-ranking-2026-11-11-37-asks-ranked-10-new-6pgjatha.md) `dc_em6pgjatha` · Secretary
-- 2026-11-10 [Daily ask ranking, 2026-11-10: 29 asks ranked, 7 deferred, slate nt_k49gd9a9vk](docs/report/2026-11/2026-11-10-daily-ask-ranking-2026-11-10-29-asks-ranked-7-defe-51bwy1cp.md) `dc_z651bwy1cp` · Secretary
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)

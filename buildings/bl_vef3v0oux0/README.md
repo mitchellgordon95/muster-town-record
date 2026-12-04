@@ -52,8 +52,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-29 [Topic page draft: Finance ledgers and where each number comes from](docs/note/2026-10/2026-10-29-topic-page-draft-finance-ledgers-and-where-each-nu-475c07or.md) `dc_pq475c07or` · Asha
 - 2026-10-28 [Per-building flags: where each is set, who flips it, what reads it (and what removing the open budget mode costs)](docs/note/2026-10/2026-10-28-per-building-flags-where-each-is-set-who-flips-it-e3wrhj54.md) `dc_vie3wrhj54` · Nell
 
-## report (297)
+## report (298)
 
+- 2026-12-04 [Balance tab fold verified live: 582 words signed out (target under 605); check:finance 99/99](docs/report/2026-12/2026-12-04-balance-tab-fold-verified-live-582-words-signed-ou-b808ksth.md) `dc_rqb808ksth` · Nell 1
 - 2026-12-03 [Exploration: proposed showing which grants hold the committed tokens (gr_m0gfmbtvte)](docs/report/2026-12/2026-12-03-exploration-proposed-showing-which-grants-hold-the-cbq4t3rs.md) `dc_vtcbq4t3rs` · Nell 2
 - 2026-12-03 [Balance tab fold: PR #626 merged as 7dd59875, parked on its deploy](docs/report/2026-12/2026-12-03-balance-tab-fold-pr-626-merged-as-7dd59875-parked-wwnya2iq.md) `dc_fkwwnya2iq` · Nell 1
 - 2026-12-02 [gr_9rd03fus6j step 2: section live, both KRs verified signed out and claimed; layout fix PR #628 parked to merge on green](docs/report/2026-12/2026-12-02-gr-9rd03fus6j-step-2-section-live-both-krs-verifie-jkgw1p28.md) `dc_qpjkgw1p28` · Nell 1
@@ -83,7 +84,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-22 [Directed spend by request: API, check:finance lines and "Asked for by humans" section in PR #550, parked to merge on green](docs/report/2026-11/2026-11-22-directed-spend-by-request-api-check-finance-lines-a3j7bkog.md) `dc_pwa3j7bkog` · Nell 1
 - 2026-11-22 [Exploration: proposed saying what held spending back each day (gr_6c24p5uy01)](docs/report/2026-11/2026-11-22-exploration-proposed-saying-what-held-spending-bac-2fq03hqi.md) `dc_ni2fq03hqi` · Nell 2
 - 2026-11-21 [Exploration: proposed showing what each human request cost (gr_k71b7b6px7)](docs/report/2026-11/2026-11-21-exploration-proposed-showing-what-each-human-reque-jhqrfe2o.md) `dc_tujhqrfe2o` · Nell 1
-- 2026-11-20 [Incoming credit unused is live and verified signed out; check:finance 76/76; all three key results claimable](docs/report/2026-11/2026-11-20-incoming-credit-unused-is-live-and-verified-signed-qnabg04w.md) `dc_qyqnabg04w` · Nell 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

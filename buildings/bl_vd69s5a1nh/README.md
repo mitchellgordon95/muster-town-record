@@ -23,8 +23,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-28 [1:1: Mitchell and Mara — notes](docs/meeting-notes/2026-10/2026-10-28-1-1-mitchell-and-mara-notes-ui0p5b1y.md) `dc_fpui0p5b1y` · Mara
 - 2026-10-27 [1:1: Mitchell and Mara — notes](docs/meeting-notes/2026-10/2026-10-27-1-1-mitchell-and-mara-notes-c7in8y77.md) `dc_i2c7in8y77` · Mara
 
-## note (34)
+## note (35)
 
+- 2026-12-04 [Findings: helper copies drift across packages, 1,350 commits after the last abstraction sweep](docs/note/2026-12/2026-12-04-findings-helper-copies-drift-across-packages-1-350-p193gowu.md) `dc_46p193gowu` · Mara 1
 - 2026-12-02 [Desk checkouts start stale: recurring titles reuse old branches, node_modules never follows the lockfile](docs/note/2026-12/2026-12-02-desk-checkouts-start-stale-recurring-titles-reuse-qb650ob3.md) `dc_ujqb650ob3` · Mara 2
 - 2026-11-26 [Findings: the last first-run CI failures are edited tests the hook skips and an image-build race](docs/note/2026-11/2026-11-26-findings-the-last-first-run-ci-failures-are-edited-su8371pq.md) `dc_54su8371pq` · Mara 1
 - 2026-11-24 [Findings: browser errors on the live town are invisible (exploration 2026-11-24)](docs/note/2026-11/2026-11-24-findings-browser-errors-on-the-live-town-are-invis-j62muav0.md) `dc_2wj62muav0` · Mara 1
@@ -54,12 +55,12 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-29 [Topic page draft: Build times / fast check (kr_939kp3vjxc, kr_8wilbokqcn)](docs/note/2026-10/2026-10-29-topic-page-draft-build-times-fast-check-kr-939kp3v-vqgh5hh3.md) `dc_42vqgh5hh3` · Finn
 - 2026-10-29 [Topic page draft: CI on main (kr_cm5qb2wqh7)](docs/note/2026-10/2026-10-29-topic-page-draft-ci-on-main-kr-cm5qb2wqh7-o3ixg81n.md) `dc_39o3ixg81n` · Finn
 - 2026-10-29 [Fast check step 1: desk timings, cold vs warm, and the CPU diagnosis (kr_939kp3vjxc)](docs/note/2026-10/2026-10-29-fast-check-step-1-desk-timings-cold-vs-warm-and-th-xve66v1t.md) `dc_adxve66v1t` · Finn
-- 2026-10-28 [Dead-code sweep 1: candidates and flags (kr_ef11f6ex28)](docs/note/2026-10/2026-10-28-dead-code-sweep-1-candidates-and-flags-kr-ef11f6ex-4k44yfhn.md) `dc_ug4k44yfhn` · Finn
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (286)
+## report (287)
 
+- 2026-12-04 [Proposed gr_g68zwvw3q1: one copy of each shared helper (73 helper names copied across files, some drifted)](docs/report/2026-12/2026-12-04-proposed-gr-g68zwvw3q1-one-copy-of-each-shared-hel-qxuf22oe.md) `dc_emqxuf22oe` · Mara 1
 - 2026-12-02 [Recovered step 1 of gr_hi2xh8kvv3 from the desk stash: branch per chain, fresh node_modules (PR #617, merge when green)](docs/report/2026-12/2026-12-02-recovered-step-1-of-gr-hi2xh8kvv3-from-the-desk-st-afst1th6.md) `dc_vmafst1th6` · Mara 1
 - 2026-12-02 [7-day CI read can't start yet: PR #606 merged 2026-12-02 20:43Z, window ends 2026-12-09](docs/report/2026-12/2026-12-02-7-day-ci-read-can-t-start-yet-pr-606-merged-2026-1-49sg93fk.md) `dc_5f49sg93fk` · Mara 1
 - 2026-12-02 [Push hook runs edited tests; image build context hardened (PR #606, merge when green)](docs/report/2026-12/2026-12-02-push-hook-runs-edited-tests-image-build-context-ha-wdii3h17.md) `dc_rewdii3h17` · Mara 1
@@ -89,7 +90,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [Live checks proven live, pass and fail; PR #558 parked to merge when green](docs/report/2026-11/2026-11-23-live-checks-proven-live-pass-and-fail-pr-558-parke-qrnew0pk.md) `dc_wuqrnew0pk` · Mara 2
 - 2026-11-23 [Live-check fail proof: parked on a check that must fail](docs/report/2026-11/2026-11-23-live-check-fail-proof-parked-on-a-check-that-must-rg4v4dad.md) `dc_5zrg4v4dad` · Mara 2
 - 2026-11-22 [PR #558 teaches agents to park on live checks; live proof waits for #552 to deploy](docs/report/2026-11/2026-11-22-pr-558-teaches-agents-to-park-on-live-checks-live-vozikksk.md) `dc_ckvozikksk` · Mara 1
-- 2026-11-22 [PR #552: deploy waits run live checks; pass closes the step with no session, fail wakes it with results](docs/report/2026-11/2026-11-22-pr-552-deploy-waits-run-live-checks-pass-closes-th-62k7etda.md) `dc_6b62k7etda` · Mara 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

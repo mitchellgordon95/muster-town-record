@@ -10,10 +10,11 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: ["town-kept"]
 topicOf: "bl_vd69s5a1nh"
 createdAt: "2026-11-20T02:42:58.494Z"
-updatedAt: "2026-12-02T20:36:01.034Z"
+updatedAt: "2026-12-04T00:04:03.477Z"
 ---
 Kept by the town (gr_6id9g7u9cj): one line per exploration in this building, newest first: when it closed, the direction it took (its report's title), the outcome, and the adjusted tokens it spent. Explorers read this before they pick a direction and name the lines they built on.
 
+- 2026-12-04 00:03 UTC | "Proposed gr_g68zwvw3q1: one copy of each shared helper (73 helper names copied across files, some drifted)" ([dc_emqxuf22oe](../../report/2026-12/2026-12-04-proposed-gr-g68zwvw3q1-one-copy-of-each-shared-hel-qxuf22oe.md)) | proposed gr_g68zwvw3q1 "One copy of each shared helper" | 84,866 tokens
 - 2026-12-02 20:35 UTC | "Proposed gr_hi2xh8kvv3: desk sessions start from current main (this desk was 53 commits behind, testing on vitest 3 while CI runs 5)" ([dc_besxqcrgty](../../report/2026-12/2026-12-02-proposed-gr-hi2xh8kvv3-desk-sessions-start-from-cu-sxqcrgty.md)) | proposed gr_hi2xh8kvv3 "Desk sessions start from current main" | 92,123 tokens
 - 2026-11-26 00:04 UTC | "Proposed gr_4ld3zbxvrf: push hook runs edited tests, image build stops flaking (the rest of the 8.2% first-run CI failures)" ([dc_5lw2lezzdo](../../report/2026-11/2026-11-26-proposed-gr-4ld3zbxvrf-push-hook-runs-edited-tests-w2lezzdo.md)) | proposed gr_4ld3zbxvrf "Push hook runs edited tests, image stops flaking" | 99,140 tokens
 - 2026-11-24 00:07 UTC | "Proposed gr_cyqzweu6ed: the town records browser errors itself (panel crashes are caught but never reported)" ([dc_p1514hk12a](../../report/2026-11/2026-11-24-proposed-gr-cyqzweu6ed-the-town-records-browser-er-514hk12a.md)) | proposed gr_cyqzweu6ed "The town records browser errors itself" | 116,755 tokens

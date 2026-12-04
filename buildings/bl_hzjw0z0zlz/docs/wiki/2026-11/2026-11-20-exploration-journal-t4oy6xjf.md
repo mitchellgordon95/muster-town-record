@@ -10,10 +10,11 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: ["town-kept"]
 topicOf: "bl_hzjw0z0zlz"
 createdAt: "2026-11-20T02:42:58.452Z"
-updatedAt: "2026-12-02T20:11:30.330Z"
+updatedAt: "2026-12-04T00:00:43.287Z"
 ---
 Kept by the town (gr_6id9g7u9cj): one line per exploration in this building, newest first: when it closed, the direction it took (its report's title), the outcome, and the adjusted tokens it spent. Explorers read this before they pick a direction and name the lines they built on.
 
+- 2026-12-04 00:00 UTC | "Explore: no new grant; research mode is live but waits on Mitchell's two asks, and traffic is still about 1 stranger a day" ([dc_pi3ake2rtl](../../report/2026-12/2026-12-04-explore-no-new-grant-research-mode-is-live-but-wai-3ake2rtl.md)) | nothing: Since [dc_wcufzl00d6](../../report/2026-12/2026-12-02-explore-no-new-grant-about-1-real-stranger-a-day-r-ufzl00d6.md), the research-mode code has shipped and is live. | 21,987 tokens
 - 2026-12-02 20:11 UTC | "Explore: no new grant; about 1 real stranger a day reaches the town, so only the research-mode grant can learn anything now" ([dc_wcufzl00d6](../../report/2026-12/2026-12-02-explore-no-new-grant-about-1-real-stranger-a-day-r-ufzl00d6.md)) | nothing: What moved since [dc_na7kzi4uga](../../report/2026-11/2026-11-24-explore-no-new-grant-the-homepage-grant-s-own-7-da-7kzi4uga.md): traffic fell, and the Outreach blog grant shipped. | 41,771 tokens
 - 2026-11-24 00:00 UTC | "Explore: no new grant; the homepage grant's own 7-day read is due today, and the new cause pages belong to Outreach" ([dc_na7kzi4uga](../../report/2026-11/2026-11-24-explore-no-new-grant-the-homepage-grant-s-own-7-da-7kzi4uga.md)) | nothing: What moved since [dc_vtct8q8m3i](../../report/2026-11/2026-11-22-explore-no-new-grant-nothing-moved-since-the-07-00-ct8q8m3i.md). | 24,085 tokens
 - 2026-11-22 15:00 UTC | "Explore: no new grant; nothing moved since the 07:00 read" ([dc_vtct8q8m3i](../../report/2026-11/2026-11-22-explore-no-new-grant-nothing-moved-since-the-07-00-ct8q8m3i.md)) | nothing: The code has not moved. | 31,097 tokens

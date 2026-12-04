@@ -34774,5 +34774,50 @@
     "state": "building",
     "buildingId": "town-hall",
     "createdAt": "2026-12-03T00:19:26.008Z"
+  },
+  {
+    "id": "dc_pi3ake2rtl",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-04-explore-no-new-grant-research-mode-is-live-but-wai-3ake2rtl.md",
+    "title": "Explore: no new grant; research mode is live but waits on Mitchell's two asks, and traffic is still about 1 stranger a day",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-04T00:00:35.933Z"
+  },
+  {
+    "id": "dc_rqb808ksth",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-04-balance-tab-fold-verified-live-582-words-signed-ou-b808ksth.md",
+    "title": "Balance tab fold verified live: 582 words signed out (target under 605); check:finance 99/99",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-04T00:02:25.582Z"
+  },
+  {
+    "id": "dc_46p193gowu",
+    "path": "buildings/bl_vd69s5a1nh/docs/note/2026-12/2026-12-04-findings-helper-copies-drift-across-packages-1-350-p193gowu.md",
+    "title": "Findings: helper copies drift across packages, 1,350 commits after the last abstraction sweep",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-04T00:02:51.882Z"
+  },
+  {
+    "id": "dc_emqxuf22oe",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-04-proposed-gr-g68zwvw3q1-one-copy-of-each-shared-hel-qxuf22oe.md",
+    "title": "Proposed gr_g68zwvw3q1: one copy of each shared helper (73 helper names copied across files, some drifted)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-04T00:03:55.121Z"
+  },
+  {
+    "id": "dc_uqv8o3nlf5",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-04-ranked-11-open-asks-the-auto-fund-rule-and-the-cra-v8o3nlf5.md",
+    "title": "Ranked 11 open asks: the auto-fund rule and the crawler pages first, the two gates next, the session-sharing rule, the Goals tab proposal, two Bank proposals, the new shared-helpers proposal, the key and the dry run last; slate nt_am1x58n68x",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-04T00:09:41.016Z"
   }
 ]
