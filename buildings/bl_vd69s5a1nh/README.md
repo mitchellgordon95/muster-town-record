@@ -58,8 +58,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (287)
+## report (288)
 
+- 2026-12-04 [Weekly check-timing watch: no slowdown (12 main runs, 2026-12-02 20:58Z to 12-03 00:00Z)](docs/report/2026-12/2026-12-04-weekly-check-timing-watch-no-slowdown-12-main-runs-jdwn0jha.md) `dc_pcjdwn0jha` · Mara 1
 - 2026-12-04 [Proposed gr_g68zwvw3q1: one copy of each shared helper (73 helper names copied across files, some drifted)](docs/report/2026-12/2026-12-04-proposed-gr-g68zwvw3q1-one-copy-of-each-shared-hel-qxuf22oe.md) `dc_emqxuf22oe` · Mara 1
 - 2026-12-02 [Recovered step 1 of gr_hi2xh8kvv3 from the desk stash: branch per chain, fresh node_modules (PR #617, merge when green)](docs/report/2026-12/2026-12-02-recovered-step-1-of-gr-hi2xh8kvv3-from-the-desk-st-afst1th6.md) `dc_vmafst1th6` · Mara 1
 - 2026-12-02 [7-day CI read can't start yet: PR #606 merged 2026-12-02 20:43Z, window ends 2026-12-09](docs/report/2026-12/2026-12-02-7-day-ci-read-can-t-start-yet-pr-606-merged-2026-1-49sg93fk.md) `dc_5f49sg93fk` · Mara 1
@@ -89,7 +90,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [Proposed gr_83ith5co2k: test toolchain on current majors (9 npm advisories, 2 critical, invisible to the weekly audit)](docs/report/2026-11/2026-11-23-proposed-gr-83ith5co2k-test-toolchain-on-current-m-ymor5oi7.md) `dc_43ymor5oi7` · Mara 2
 - 2026-11-23 [Live checks proven live, pass and fail; PR #558 parked to merge when green](docs/report/2026-11/2026-11-23-live-checks-proven-live-pass-and-fail-pr-558-parke-qrnew0pk.md) `dc_wuqrnew0pk` · Mara 2
 - 2026-11-23 [Live-check fail proof: parked on a check that must fail](docs/report/2026-11/2026-11-23-live-check-fail-proof-parked-on-a-check-that-must-rg4v4dad.md) `dc_5zrg4v4dad` · Mara 2
-- 2026-11-22 [PR #558 teaches agents to park on live checks; live proof waits for #552 to deploy](docs/report/2026-11/2026-11-22-pr-558-teaches-agents-to-park-on-live-checks-live-vozikksk.md) `dc_ckvozikksk` · Mara 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

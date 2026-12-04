@@ -555,7 +555,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 158444
+    "familySpentToday": 159630
   },
   {
     "id": "ag_ehvfty1gx3",
@@ -69774,6 +69774,37 @@
     "createdAt": "2026-12-04T00:00:05.077Z",
     "lastActiveAt": "2026-12-04T00:03:55.358Z",
     "lastSeenAt": "2026-12-04T00:04:02.354Z",
+    "inheritsOwner": false,
+    "deniedPermissions": [],
+    "forkOf": "ag_croreod6q3",
+    "forkN": 1,
+    "familySpentToday": 0
+  },
+  {
+    "id": "ag_1uvuibhi51",
+    "name": "Mara 1",
+    "kind": "resident",
+    "buildingId": "bl_vd69s5a1nh",
+    "homeBuildingId": "bl_vd69s5a1nh",
+    "ownerUserId": "us_1la74k332n",
+    "title": "",
+    "direction": "",
+    "sprite": 1,
+    "pos": {
+      "x": 152,
+      "y": 10
+    },
+    "status": "retired",
+    "activity": "",
+    "model": "claude-haiku-5-5",
+    "spentTokensToday": 1186,
+    "spentTokensTotal": 1186,
+    "spentUsdTotal": 0.023725969999999996,
+    "currentAssignmentId": null,
+    "currentMeetingId": null,
+    "createdAt": "2026-12-04T06:00:05.108Z",
+    "lastActiveAt": "2026-12-04T06:01:20.378Z",
+    "lastSeenAt": "2026-12-04T06:01:16.527Z",
     "inheritsOwner": false,
     "deniedPermissions": [],
     "forkOf": "ag_croreod6q3",
