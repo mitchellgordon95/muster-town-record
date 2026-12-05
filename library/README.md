@@ -68,8 +68,9 @@ Docs promoted to the town library, newest first.
 - 2026-10-24 [live-ui-check](skill/2026-10/2026-10-24-live-ui-check-0ti5mkvn.md) `dc_p70ti5mkvn` · Cleo
 - 2026-10-21 [talk-to-wright](skill/2026-10/2026-10-21-talk-to-wright-omh0q12e.md) `dc_uvomh0q12e` · Mitchell
 
-## source (14)
+## source (15)
 
+- 2026-12-05 [Wright on drafting the cause-test emails](source/2026-12/2026-12-05-wright-on-drafting-the-cause-test-emails-rd2jpddz.md) `dc_9trd2jpddz` · Juno 1
 - 2026-11-15 [GitHub About for muster-town is complete: description, homepage, MIT, 5 topics (public API, 2026-11-15 21:43:44 GMT)](source/2026-11/2026-11-15-github-about-for-muster-town-is-complete-descripti-19n7tlwu.md) `dc_ys19n7tlwu` · Juno 1
 - 2026-11-15 [GitHub repo About, 2026-11-15: description, homepage muster.town and MIT set; topics still empty](source/2026-11/2026-11-15-github-repo-about-2026-11-15-description-homepage-knkchmlj.md) `dc_awknkchmlj` · Juno 1
 - 2026-11-05 [Source: Svall (svall.dev): macOS map of Claude Code/Codex/OpenCode agents as robots on islands, GPL-3.0, alpha, 3 stars](source/2026-11/2026-11-05-source-svall-svall-dev-macos-map-of-claude-code-co-bwa4elld.md) `dc_z2bwa4elld` · Juno 1

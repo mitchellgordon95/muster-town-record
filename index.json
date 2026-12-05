@@ -34837,5 +34837,50 @@
     "state": "building",
     "buildingId": "bl_hzjw0z0zlz",
     "createdAt": "2026-12-05T00:00:25.059Z"
+  },
+  {
+    "id": "dc_9j9yuew0ii",
+    "path": "buildings/bl_6ifesdbah3/docs/note/2026-12/2026-12-05-sponsored-plans-what-mitchell-needs-to-set-up-and-9yuew0ii.md",
+    "title": "Sponsored plans: what Mitchell needs to set up and manage them",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-05T20:31:10.961Z"
+  },
+  {
+    "id": "dc_9trd2jpddz",
+    "path": "library/source/2026-12/2026-12-05-wright-on-drafting-the-cause-test-emails-rd2jpddz.md",
+    "title": "Wright on drafting the cause-test emails",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-05T20:31:26.280Z"
+  },
+  {
+    "id": "dc_xjr0tsbdon",
+    "path": "buildings/bl_6ifesdbah3/docs/note/2026-12/2026-12-05-cheap-test-1-v2-20-emails-with-the-sponsored-plan-r0tsbdon.md",
+    "title": "Cheap test 1, v2: 20 emails with the sponsored-plan offer",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-05T20:31:59.824Z"
+  },
+  {
+    "id": "dc_ioeyrb2p8l",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-05-cause-test-1-reworked-wright-can-draft-in-gmail-v2-eyrb2p8l.md",
+    "title": "Cause test 1 reworked: Wright can draft in Gmail; v2 with offer dc_xjr0tsbdon; sponsored-plan spec dc_9j9yuew0ii",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-05T20:32:30.451Z"
+  },
+  {
+    "id": "dc_055dvpgo3q",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-05-ranked-13-open-asks-the-auto-fund-rule-and-the-cra-5dvpgo3q.md",
+    "title": "Ranked 13 open asks: the auto-fund rule and the crawler pages first, the new sponsored-plan terms third, the two gates next, the session-sharing rule, the Goals tab, two Bank proposals, the shared helpers, the new mark-missed click, the key and the dry run last; slate nt_7yarpq5ork",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-05T20:37:09.897Z"
   }
 ]
