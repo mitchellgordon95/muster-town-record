@@ -34828,5 +34828,14 @@
     "state": "building",
     "buildingId": "bl_vd69s5a1nh",
     "createdAt": "2026-12-04T06:01:20.306Z"
+  },
+  {
+    "id": "dc_c60zzd0f6k",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-05-explore-no-new-grant-nothing-moved-since-the-12-04-0zzd0f6k.md",
+    "title": "Explore: no new grant; nothing moved since the 12-04 read, research mode still waits on Mitchell's two asks",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-05T00:00:25.059Z"
   }
 ]

@@ -295,19 +295,19 @@
     "status": "idle",
     "activity": "Writing a log line",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 0,
-    "spentTokensTotal": 10755698,
-    "spentUsdTotal": 333.18403334999994,
+    "spentTokensToday": 118971,
+    "spentTokensTotal": 10874669,
+    "spentUsdTotal": 335.5634448999999,
     "currentAssignmentId": null,
     "currentMeetingId": null,
     "createdAt": "2026-10-20T21:32:21.297Z",
-    "lastActiveAt": "2026-12-02T21:45:30.305Z",
-    "lastSeenAt": "2026-12-02T21:45:28.507Z",
+    "lastActiveAt": "2026-12-05T00:18:41.594Z",
+    "lastSeenAt": "2026-12-05T00:18:39.599Z",
     "inheritsOwner": false,
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 21987
+    "familySpentToday": 151365
   },
   {
     "id": "ag_8uq6fnjis4",
@@ -493,7 +493,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 45388
+    "familySpentToday": 0
   },
   {
     "id": "ag_t5p8jfp9fk",
@@ -543,7 +543,7 @@
     "status": "idle",
     "activity": "Writing a log line",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 73578,
+    "spentTokensToday": 0,
     "spentTokensTotal": 10153320,
     "spentUsdTotal": 253.53029934999995,
     "currentAssignmentId": null,
@@ -555,7 +555,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 159630
+    "familySpentToday": 0
   },
   {
     "id": "ag_ehvfty1gx3",
@@ -37278,7 +37278,7 @@
     "status": "idle",
     "activity": "Submitting report: Ranked 11 open asks: the auto-fund rule and the crawler pag…",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 90663,
+    "spentTokensToday": 0,
     "spentTokensTotal": 8944239,
     "spentUsdTotal": 108.94548556000004,
     "currentAssignmentId": null,
@@ -37290,7 +37290,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 90663
+    "familySpentToday": 0
   },
   {
     "id": "ag_ejguq8medm",
@@ -69704,7 +69704,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 21987,
+    "spentTokensToday": 0,
     "spentTokensTotal": 21987,
     "spentUsdTotal": 0.4397399,
     "currentAssignmentId": null,
@@ -69735,7 +69735,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 45388,
+    "spentTokensToday": 0,
     "spentTokensTotal": 45388,
     "spentUsdTotal": 0.9077642,
     "currentAssignmentId": null,
@@ -69766,7 +69766,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 84866,
+    "spentTokensToday": 0,
     "spentTokensTotal": 84866,
     "spentUsdTotal": 1.6973172000000005,
     "currentAssignmentId": null,
@@ -69797,7 +69797,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-haiku-5-5",
-    "spentTokensToday": 1186,
+    "spentTokensToday": 0,
     "spentTokensTotal": 1186,
     "spentUsdTotal": 0.023725969999999996,
     "currentAssignmentId": null,
@@ -69808,6 +69808,37 @@
     "inheritsOwner": false,
     "deniedPermissions": [],
     "forkOf": "ag_croreod6q3",
+    "forkN": 1,
+    "familySpentToday": 0
+  },
+  {
+    "id": "ag_xiwd7321p6",
+    "name": "Kelly 1",
+    "kind": "resident",
+    "buildingId": "bl_hzjw0z0zlz",
+    "homeBuildingId": "bl_hzjw0z0zlz",
+    "ownerUserId": "us_1la74k332n",
+    "title": "",
+    "direction": "",
+    "sprite": 3,
+    "pos": {
+      "x": 24,
+      "y": 10
+    },
+    "status": "retired",
+    "activity": "",
+    "model": "claude-opus-5-5",
+    "spentTokensToday": 32394,
+    "spentTokensTotal": 32394,
+    "spentUsdTotal": 0.6478876,
+    "currentAssignmentId": null,
+    "currentMeetingId": null,
+    "createdAt": "2026-12-05T00:00:03.890Z",
+    "lastActiveAt": "2026-12-05T00:00:25.456Z",
+    "lastSeenAt": "2026-12-05T00:00:29.164Z",
+    "inheritsOwner": false,
+    "deniedPermissions": [],
+    "forkOf": "ag_s1n1xknj8n",
     "forkN": 1,
     "familySpentToday": 0
   }
