@@ -53,8 +53,10 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-29 [Topic page draft: Finance ledgers and where each number comes from](docs/note/2026-10/2026-10-29-topic-page-draft-finance-ledgers-and-where-each-nu-475c07or.md) `dc_pq475c07or` · Asha
 - 2026-10-28 [Per-building flags: where each is set, who flips it, what reads it (and what removing the open budget mode costs)](docs/note/2026-10/2026-10-28-per-building-flags-where-each-is-set-who-flips-it-e3wrhj54.md) `dc_vie3wrhj54` · Nell
 
-## report (301)
+## report (303)
 
+- 2026-12-06 [gr_m0gfmbtvte step 2: Spoken for and /api/finance/claims verified live signed out; both key results claimed](docs/report/2026-12/2026-12-06-gr-m0gfmbtvte-step-2-spoken-for-and-api-finance-cl-qm59cfyb.md) `dc_6xqm59cfyb` · Nell 1
+- 2026-12-06 [gr_m0gfmbtvte step 2: PR #637 merged as 21ad2797, parked on its deploy](docs/report/2026-12/2026-12-06-gr-m0gfmbtvte-step-2-pr-637-merged-as-21ad2797-par-onyjk1ks.md) `dc_plonyjk1ks` · Nell 1
 - 2026-12-06 [gr_m0gfmbtvte step 2: Spoken for section in PR #637, parked on its checks](docs/report/2026-12/2026-12-06-gr-m0gfmbtvte-step-2-spoken-for-section-in-pr-637-tpi0r59q.md) `dc_a8tpi0r59q` · Nell 1
 - 2026-12-06 [gr_m0gfmbtvte step 1: GET /api/finance/claims with claimsCheck in PR #634, parked to merge on green](docs/report/2026-12/2026-12-06-gr-m0gfmbtvte-step-1-get-api-finance-claims-with-c-4o057iaj.md) `dc_2k4o057iaj` · Nell 1
 - 2026-12-06 [Exploration: proposed a Bank page readers without JavaScript can read (gr_8wozhlzxma)](docs/report/2026-12/2026-12-06-exploration-proposed-a-bank-page-readers-without-j-o588ahci.md) `dc_uao588ahci` · Nell 2
@@ -83,8 +85,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-23 [gr_k71b7b6px7 step 3: all three key results verified live signed out, check:finance 81/81, pictures uploaded, claimed](docs/report/2026-11/2026-11-23-gr-k71b7b6px7-step-3-all-three-key-results-verifie-ankkgvse.md) `dc_0dankkgvse` · Nell 1
 - 2026-11-23 [PR #559 after-check: live ae5fd336, check:finance 81 of 81 ✓, every sum check diff 0](docs/report/2026-11/2026-11-23-pr-559-after-check-live-ae5fd336-check-finance-81-3fkcdson.md) `dc_q03fkcdson` · Nell 1
 - 2026-11-23 [PR #559 reviewed: no output difference found; live still pre-merge, before-numbers recorded](docs/report/2026-11/2026-11-23-pr-559-reviewed-no-output-difference-found-live-st-x02ublgq.md) `dc_94x02ublgq` · Nell 1
-- 2026-11-22 [Meeting panel cost line: GET /api/meetings/:id/cost and "Work asked for here" in PR #554, parked to merge on green](docs/report/2026-11/2026-11-22-meeting-panel-cost-line-get-api-meetings-id-cost-a-3r0ghwb8.md) `dc_8w3r0ghwb8` · Nell 1
-- 2026-11-22 [PR #550: image job flaked; empty commit pushed to retrigger, parked to merge on green](docs/report/2026-11/2026-11-22-pr-550-image-job-flaked-empty-commit-pushed-to-ret-1go8oern.md) `dc_bi1go8oern` · Nell 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

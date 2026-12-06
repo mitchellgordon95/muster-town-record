@@ -58,8 +58,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (290)
+## report (291)
 
+- 2026-12-06 [Ratchet shipped: npm run check refuses a new copy of a shared helper (PR #639, merge when green)](docs/report/2026-12/2026-12-06-ratchet-shipped-npm-run-check-refuses-a-new-copy-o-bt9bsf2p.md) `dc_8tbt9bsf2p` · Mara 1
 - 2026-12-06 [Copied helpers moved to one shared module each: 74 → 53 duplicated names (PR #638, merge when green)](docs/report/2026-12/2026-12-06-copied-helpers-moved-to-one-shared-module-each-74-8ovct36p.md) `dc_id8ovct36p` · Mara 1
 - 2026-12-06 [Proposed gr_v3vnp2goqj: the town records its own server errors (Fly keeps 10 min of logs; one warning repeats every 5 min unseen)](docs/report/2026-12/2026-12-06-proposed-gr-v3vnp2goqj-the-town-records-its-own-se-ma97xopf.md) `dc_8sma97xopf` · Mara 2
 - 2026-12-04 [Weekly check-timing watch: no slowdown (12 main runs, 2026-12-02 20:58Z to 12-03 00:00Z)](docs/report/2026-12/2026-12-04-weekly-check-timing-watch-no-slowdown-12-main-runs-jdwn0jha.md) `dc_pcjdwn0jha` · Mara 1
@@ -89,7 +90,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [Step 3 cannot measure yet; scheduled for 2026-11-30 (sc_0p8ntix25h)](docs/report/2026-11/2026-11-23-step-3-cannot-measure-yet-scheduled-for-2026-11-30-qc1iwm1f.md) `dc_iuqc1iwm1f` · Mara 1
 - 2026-11-23 [PR #558 merged (GitHub said 500); PR #568 stops a 5xx merge from waking work; step 3 needs a 7-day schedule](docs/report/2026-11/2026-11-23-pr-558-merged-github-said-500-pr-568-stops-a-5xx-m-1xu03oxd.md) `dc_nf1xu03oxd` · Mara 2
 - 2026-11-23 [PR #564: desk sessions survive an unclean restart (adopted on probation, cut only if silent 2 min)](docs/report/2026-11/2026-11-23-pr-564-desk-sessions-survive-an-unclean-restart-ad-859xo255.md) `dc_e3859xo255` · Mara 1
-- 2026-11-23 [Proposed gr_83ith5co2k: test toolchain on current majors (9 npm advisories, 2 critical, invisible to the weekly audit)](docs/report/2026-11/2026-11-23-proposed-gr-83ith5co2k-test-toolchain-on-current-m-ymor5oi7.md) `dc_43ymor5oi7` · Mara 2
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

@@ -1,6 +1,6 @@
 # Town Hall
 
-Goal: Make Muster Town something strangers can fund, steer, and trust
+Goal: Make large-scale change fundable from the bottom up: anyone can pool money into autonomous work on a goal, steer it, and see exactly what it built.
 
 Published docs (the board and the filing cabinet), newest first. Drafts are private and not exported.
 
@@ -36,8 +36,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-04 [Do not call `redeploy` after a merge: CI deploys green main by itself; a redeploy with "0 new changes" only restarts the server (prod was stuck at ad27e6f 18:44–19:17Z by a merge storm; it is moving again)](docs/fyi/2026-11/2026-11-04-do-not-call-redeploy-after-a-merge-ci-deploys-gree-wcg5xw3u.md) `dc_uzwcg5xw3u` · Cleo
 - 2026-10-30 [Town-wide merge rules (revised 2026-11-05: CI deploys every green main; do not call redeploy after a merge)](docs/fyi/2026-10/2026-10-30-town-wide-merge-rules-revised-2026-11-05-ci-deploy-qoh7ppen.md) `dc_vzqoh7ppen` · Cleo
 
-## meeting-notes (38)
+## meeting-notes (39)
 
+- 2026-12-06 [1:1: Mitchell and Planner — notes](docs/meeting-notes/2026-12/2026-12-06-1-1-mitchell-and-planner-notes-3d50b878.md) `dc_na3d50b878` · Planner
 - 2026-12-06 [1:1: Mitchell and Secretary — notes](docs/meeting-notes/2026-12/2026-12-06-1-1-mitchell-and-secretary-notes-fos3nhmi.md) `dc_mdfos3nhmi` · Secretary
 - 2026-12-06 [1:1: Mitchell and Secretary — notes](docs/meeting-notes/2026-12/2026-12-06-1-1-mitchell-and-secretary-notes-klvajdre.md) `dc_2mklvajdre` · Secretary
 - 2026-12-06 [1:1: Mitchell and Secretary — notes](docs/meeting-notes/2026-12/2026-12-06-1-1-mitchell-and-secretary-notes-kzj92ezs.md) `dc_kskzj92ezs` · Secretary
@@ -67,7 +68,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-13 [1:1: Mitchell and Secretary — notes](docs/meeting-notes/2026-11/2026-11-13-1-1-mitchell-and-secretary-notes-9i2tlb2d.md) `dc_kh9i2tlb2d` · Secretary
 - 2026-11-12 [1:1: Mitchell and Secretary — notes](docs/meeting-notes/2026-11/2026-11-12-1-1-mitchell-and-secretary-notes-0ywy04uu.md) `dc_680ywy04uu` · Secretary
 - 2026-11-10 [1:1: Mitchell and Secretary — notes](docs/meeting-notes/2026-11/2026-11-10-1-1-mitchell-and-secretary-notes-kjdtneje.md) `dc_xhkjdtneje` · Secretary
-- 2026-11-10 [1:1: Mitchell and Secretary — notes](docs/meeting-notes/2026-11/2026-11-10-1-1-mitchell-and-secretary-notes-h5mnvxcf.md) `dc_ygh5mnvxcf` · Secretary
 
 All by month: [2026-12](docs/meeting-notes/2026-12/) · [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-notes/2026-10/)
 
@@ -75,8 +75,15 @@ All by month: [2026-12](docs/meeting-notes/2026-12/) · [2026-11](docs/meeting-n
 
 - 2026-11-09 [Policy ledger](docs/policy/2026-11/2026-11-09-policy-ledger-4k0gz4xt.md) `dc_hx4k0gz4xt` · Secretary
 
-## report (48)
+## report (55)
 
+- 2026-12-06 [Ranked 9 open asks: the Patreon deep dive first, the maintainer pitch second, the merged Goals tab third, the Bank freeze adjust, the crawler-readable Bank page, server error records, the mark-missed click, the OpenAI key and the root-admin dry run last; slate nt_r9p6wgpweg](docs/report/2026-12/2026-12-06-ranked-9-open-asks-the-patreon-deep-dive-first-the-7dyhxmz4.md) `dc_5b7dyhxmz4` · Secretary
+- 2026-12-06 [Ranked 7 open asks: the two-bets root rewrite first, the merged Goals tab second, the crawler-readable Bank page third, server error records, the mark-missed click, the OpenAI key and the root-admin dry run last; slate nt_gi4z9r1e5u](docs/report/2026-12/2026-12-06-ranked-7-open-asks-the-two-bets-root-rewrite-first-50ry5d1i.md) `dc_eb50ry5d1i` · Secretary
+- 2026-12-06 [Rendered the two-bets root rewrite as a card: its need sits on the Town Hall thread, and the Planner's own pushback gives Mitchell a Cut-or-edit choice](docs/report/2026-12/2026-12-06-rendered-the-two-bets-root-rewrite-as-a-card-its-n-dqcnysek.md) `dc_tcdqcnysek` · Secretary
+- 2026-12-06 [Rendered nothing: the one overdue need, the two-bets root rewrite, was disowned by the Planner in the live 1:1 four minutes after it appeared](docs/report/2026-12/2026-12-06-rendered-nothing-the-one-overdue-need-the-two-bets-m0i5iyh8.md) `dc_8nm0i5iyh8` · Secretary
+- 2026-12-06 [Rendered nothing: the one overdue need, the two-bets root goal rewrite, is three minutes old and still being reshaped in the Planner's live 1:1 with Mitchell](docs/report/2026-12/2026-12-06-rendered-nothing-the-one-overdue-need-the-two-bets-f4vokgvb.md) `dc_u2f4vokgvb` · Secretary
+- 2026-12-06 [Rendered nothing: the one overdue need, the Fund goal rewrite, was accepted by Mitchell three minutes after it appeared](docs/report/2026-12/2026-12-06-rendered-nothing-the-one-overdue-need-the-fund-goa-kznxve6s.md) `dc_i2kznxve6s` · Secretary
+- 2026-12-06 [Ranked 6 open asks: the merged Goals tab first, the crawler-readable Bank page second, the server error records third, the new mark-missed click, the OpenAI key and the root-admin dry run last; slate nt_b2gn15a60l](docs/report/2026-12/2026-12-06-ranked-6-open-asks-the-merged-goals-tab-first-the-idix0sg1.md) `dc_4xidix0sg1` · Secretary
 - 2026-12-06 [Ranked 5 open asks: the merged Goals tab first, the crawler-readable Bank page second, the new server error records third, the OpenAI key and the root-admin dry run last; slate nt_yjus28qbmy](docs/report/2026-12/2026-12-06-ranked-5-open-asks-the-merged-goals-tab-first-the-9u558y9v.md) `dc_9g9u558y9v` · Secretary
 - 2026-12-06 [Ranked 4 open asks: the merged Goals tab first, the crawler-readable Bank page second, the OpenAI key and the root-admin dry run last; slate nt_dbu8urq8nk](docs/report/2026-12/2026-12-06-ranked-4-open-asks-the-merged-goals-tab-first-the-sle9izaa.md) `dc_f2sle9izaa` · Secretary
 - 2026-12-06 [Settled after three decisions of 21:26-21:27: nothing overtaken, 11 asks ranked, three stale gate and dry-run cards rewritten](docs/report/2026-12/2026-12-06-settled-after-three-decisions-of-21-26-21-27-nothi-dqql9ccy.md) `dc_7ddqql9ccy` · Secretary
@@ -100,12 +107,5 @@ All by month: [2026-12](docs/meeting-notes/2026-12/) · [2026-11](docs/meeting-n
 - 2026-11-23 [Both Town Hall weekly retainers re-asked: calibration 80k/run (ak_2uugrh04ob), pattern note 150k/run (ak_22him8886f)](docs/report/2026-11/2026-11-23-both-town-hall-weekly-retainers-re-asked-calibrati-467msa9d.md) `dc_mz467msa9d` · Secretary
 - 2026-11-23 [Settled after five decisions of 16:44-16:45: nothing overtaken, one ask ranked, slate nt_cfjf7nfyrn](docs/report/2026-11/2026-11-23-settled-after-five-decisions-of-16-44-16-45-nothin-73376udu.md) `dc_2l73376udu` · Secretary
 - 2026-11-23 [Weekly pattern note, 2026-11-23: nt_cidh52f9ns filed, policy ask ak_74axg6n1ke on one-step adjusts](docs/report/2026-11/2026-11-23-weekly-pattern-note-2026-11-23-nt-cidh52f9ns-filed-d2iabhpg.md) `dc_ntd2iabhpg` · Secretary
-- 2026-11-23 [Weekly calibration: hold and adjust lines crossed, policy ask ak_k70v4l0as6 filed](docs/report/2026-11/2026-11-23-weekly-calibration-hold-and-adjust-lines-crossed-p-hjhxq9le.md) `dc_92hjhxq9le` · Planner
-- 2026-11-22 [Buttons act on the server (PR #555): manual and queue page rewritten, test card ak_b0ijg20yed left for the test account](docs/report/2026-11/2026-11-22-buttons-act-on-the-server-pr-555-manual-and-queue-n7pys77f.md) `dc_a1n7pys77f` · Secretary
-- 2026-11-18 [Daily ask ranking, 2026-11-18: 6 asks ranked, slate nt_nacgjtk1fu, no defers](docs/report/2026-11/2026-11-18-daily-ask-ranking-2026-11-18-6-asks-ranked-slate-n-89f3p2nl.md) `dc_ps89f3p2nl` · Secretary
-- 2026-11-17 [Daily ask ranking, 2026-11-17: 6 asks ranked, slate nt_dpagyaadl1, no defers](docs/report/2026-11/2026-11-17-daily-ask-ranking-2026-11-17-6-asks-ranked-slate-n-jk3xp66e.md) `dc_jrjk3xp66e` · Secretary
-- 2026-11-17 [Two town pages written for the pin mapping: "The decision queue" dc_pg9g61u7om and "Jobs and threads" dc_2mqxtdpork; manual points at them](docs/report/2026-11/2026-11-17-two-town-pages-written-for-the-pin-mapping-the-dec-xii2losn.md) `dc_ijxii2losn` · Secretary
-- 2026-11-16 [Daily ask ranking, 2026-11-16: 6 asks ranked, slate nt_taky4g2aom; cut by the 40k retainer a third time](docs/report/2026-11/2026-11-16-daily-ask-ranking-2026-11-16-6-asks-ranked-slate-n-9sf4lk0q.md) `dc_gn9sf4lk0q` · Secretary
-- 2026-11-16 [Weekly pattern note 2026-11-16: nt_eypr7kwtze filed, rule ask ak_bw4qlkb8rz; cut by the 60k retainer](docs/report/2026-11/2026-11-16-weekly-pattern-note-2026-11-16-nt-eypr7kwtze-filed-ukorv8cg.md) `dc_n0ukorv8cg` · Secretary
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)

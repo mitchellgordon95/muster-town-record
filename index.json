@@ -35251,5 +35251,131 @@
     "state": "building",
     "buildingId": "bl_vd69s5a1nh",
     "createdAt": "2026-12-06T22:36:30.605Z"
+  },
+  {
+    "id": "dc_plonyjk1ks",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-06-gr-m0gfmbtvte-step-2-pr-637-merged-as-21ad2797-par-onyjk1ks.md",
+    "title": "gr_m0gfmbtvte step 2: PR #637 merged as 21ad2797, parked on its deploy",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-06T22:42:03.083Z"
+  },
+  {
+    "id": "dc_4xidix0sg1",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-06-ranked-6-open-asks-the-merged-goals-tab-first-the-idix0sg1.md",
+    "title": "Ranked 6 open asks: the merged Goals tab first, the crawler-readable Bank page second, the server error records third, the new mark-missed click, the OpenAI key and the root-admin dry run last; slate nt_b2gn15a60l",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T22:44:27.120Z"
+  },
+  {
+    "id": "dc_i2kznxve6s",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-06-rendered-nothing-the-one-overdue-need-the-fund-goa-kznxve6s.md",
+    "title": "Rendered nothing: the one overdue need, the Fund goal rewrite, was accepted by Mitchell three minutes after it appeared",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T22:48:46.032Z"
+  },
+  {
+    "id": "dc_6xqm59cfyb",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-06-gr-m0gfmbtvte-step-2-spoken-for-and-api-finance-cl-qm59cfyb.md",
+    "title": "gr_m0gfmbtvte step 2: Spoken for and /api/finance/claims verified live signed out; both key results claimed",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-06T22:53:45.524Z"
+  },
+  {
+    "id": "dc_8tbt9bsf2p",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-06-ratchet-shipped-npm-run-check-refuses-a-new-copy-o-bt9bsf2p.md",
+    "title": "Ratchet shipped: npm run check refuses a new copy of a shared helper (PR #639, merge when green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-06T22:55:15.583Z"
+  },
+  {
+    "id": "dc_u2f4vokgvb",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-06-rendered-nothing-the-one-overdue-need-the-two-bets-f4vokgvb.md",
+    "title": "Rendered nothing: the one overdue need, the two-bets root goal rewrite, is three minutes old and still being reshaped in the Planner's live 1:1 with Mitchell",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T22:58:08.501Z"
+  },
+  {
+    "id": "dc_8nm0i5iyh8",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-06-rendered-nothing-the-one-overdue-need-the-two-bets-m0i5iyh8.md",
+    "title": "Rendered nothing: the one overdue need, the two-bets root rewrite, was disowned by the Planner in the live 1:1 four minutes after it appeared",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T22:59:24.541Z"
+  },
+  {
+    "id": "dc_tcdqcnysek",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-06-rendered-the-two-bets-root-rewrite-as-a-card-its-n-dqcnysek.md",
+    "title": "Rendered the two-bets root rewrite as a card: its need sits on the Town Hall thread, and the Planner's own pushback gives Mitchell a Cut-or-edit choice",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T23:01:28.497Z"
+  },
+  {
+    "id": "dc_eb50ry5d1i",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-06-ranked-7-open-asks-the-two-bets-root-rewrite-first-50ry5d1i.md",
+    "title": "Ranked 7 open asks: the two-bets root rewrite first, the merged Goals tab second, the crawler-readable Bank page third, server error records, the mark-missed click, the OpenAI key and the root-admin dry run last; slate nt_gi4z9r1e5u",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T23:06:45.182Z"
+  },
+  {
+    "id": "dc_na3d50b878",
+    "path": "buildings/town-hall/docs/meeting-notes/2026-12/2026-12-06-1-1-mitchell-and-planner-notes-3d50b878.md",
+    "title": "1:1: Mitchell and Planner — notes",
+    "type": "meeting-notes",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T23:17:48.525Z"
+  },
+  {
+    "id": "dc_cn1p6wygh8",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-06-finance-cold-cost-cut-a-miss-re-reads-only-changed-1p6wygh8.md",
+    "title": "Finance cold cost cut: a miss re-reads only changed rows (PR #640, merge on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-06T23:29:07.365Z"
+  },
+  {
+    "id": "dc_5b7dyhxmz4",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-06-ranked-9-open-asks-the-patreon-deep-dive-first-the-7dyhxmz4.md",
+    "title": "Ranked 9 open asks: the Patreon deep dive first, the maintainer pitch second, the merged Goals tab third, the Bank freeze adjust, the crawler-readable Bank page, server error records, the mark-missed click, the OpenAI key and the root-admin dry run last; slate nt_r9p6wgpweg",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T23:31:20.412Z"
+  },
+  {
+    "id": "dc_18u7o2f4rj",
+    "path": "buildings/bl_t7slw19vgg/docs/wiki/2026-12/2026-12-06-goal-proposals-waiting-one-entry-point-as-c5go4lb1-u7o2f4rj.md",
+    "title": "Goal proposals waiting: one entry point (as_c5go4lb1co)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-06T23:35:20.988Z"
+  },
+  {
+    "id": "dc_9736753x9x",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-06-goal-proposals-waiting-header-count-whole-town-lis-36753x9x.md",
+    "title": "Goal proposals waiting: header count, whole-town list, deep link, queue line (PR #641 parked to merge)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-06T23:35:30.547Z"
   }
 ]

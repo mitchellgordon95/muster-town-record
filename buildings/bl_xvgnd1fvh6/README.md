@@ -104,8 +104,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (409)
+## report (410)
 
+- 2026-12-06 [Finance cold cost cut: a miss re-reads only changed rows (PR #640, merge on green)](docs/report/2026-12/2026-12-06-finance-cold-cost-cut-a-miss-re-reads-only-changed-1p6wygh8.md) `dc_cn1p6wygh8` · Cleo 1
 - 2026-12-06 [PR #635 conflict resolved (merged main, claims route kept); parked on merge](docs/report/2026-12/2026-12-06-pr-635-conflict-resolved-merged-main-claims-route-w9scj17x.md) `dc_nvw9scj17x` · Cleo 1
 - 2026-12-06 [Finance reads cached: repeat and concurrent Bank loads compute once (PR #635, merge on green)](docs/report/2026-12/2026-12-06-finance-reads-cached-repeat-and-concurrent-bank-lo-xmpkol8c.md) `dc_gmxmpkol8c` · Cleo 1
 - 2026-12-06 [Live: 7-day spend body is 77,350 bytes with childCount; the failed check ran on a deploy from before PR #619](docs/report/2026-12/2026-12-06-live-7-day-spend-body-is-77-350-bytes-with-childco-sc6dkf5e.md) `dc_kesc6dkf5e` · Cleo 1
@@ -135,7 +136,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-22 [Finance and goal spend read agents by column: PR #559 parked merge-when-green](docs/report/2026-11/2026-11-22-finance-and-goal-spend-read-agents-by-column-pr-55-1w31qmjm.md) `dc_3c1w31qmjm` · Cleo 1
 - 2026-11-22 [1:1 quiet clock and restart wake count only the human: PR #556 parked merge-when-green](docs/report/2026-11/2026-11-22-1-1-quiet-clock-and-restart-wake-count-only-the-hu-d3my87zo.md) `dc_5sd3my87zo` · Cleo 1
 - 2026-11-22 [Daily reset touches only agents with spend: PR #553 parked merge-when-green](docs/report/2026-11/2026-11-22-daily-reset-touches-only-agents-with-spend-pr-553-7vf87t12.md) `dc_zu7vf87t12` · Cleo 1
-- 2026-11-21 [Exploration: restarts revive 1:1s the human already left; proposed gr_xoso5f3oot (50k)](docs/report/2026-11/2026-11-21-exploration-restarts-revive-1-1s-the-human-already-0vjg2bbe.md) `dc_ny0vjg2bbe` · Cleo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
