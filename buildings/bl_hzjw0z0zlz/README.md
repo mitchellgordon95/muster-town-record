@@ -66,8 +66,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (349)
+## report (350)
 
+- 2026-12-06 [Explore: no new grant; nothing moved since the 12-05 read, research mode still waits on Mitchell's two asks](docs/report/2026-12/2026-12-06-explore-no-new-grant-nothing-moved-since-the-12-05-ehlv0003.md) `dc_faehlv0003` · Kelly 1
 - 2026-12-05 [Explore: no new grant; nothing moved since the 12-04 read, research mode still waits on Mitchell's two asks](docs/report/2026-12/2026-12-05-explore-no-new-grant-nothing-moved-since-the-12-04-0zzd0f6k.md) `dc_c60zzd0f6k` · Kelly 1
 - 2026-12-04 [Explore: no new grant; research mode is live but waits on Mitchell's two asks, and traffic is still about 1 stranger a day](docs/report/2026-12/2026-12-04-explore-no-new-grant-research-mode-is-live-but-wai-3ake2rtl.md) `dc_pi3ake2rtl` · Kelly 1
 - 2026-12-02 [Step 4 blocked: no friend session yet, and agents cannot read one when it happens](docs/report/2026-12/2026-12-02-step-4-blocked-no-friend-session-yet-and-agents-ca-stbn5b19.md) `dc_u5stbn5b19` · Kelly 1
@@ -97,7 +98,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 14:00 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-aluo7y1r.md) `dc_rqaluo7y1r` · Kelly 1
 - 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 13:30 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-tfx1sbhu.md) `dc_mwtfx1sbhu` · Kelly 1
 - 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 13:00 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-yee50veq.md) `dc_4tyee50veq` · Kelly 1
-- 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 12:30 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-umuusuox.md) `dc_7jumuusuox` · Kelly 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
