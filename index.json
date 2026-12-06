@@ -34909,5 +34909,68 @@
     "state": "building",
     "buildingId": "bl_6ifesdbah3",
     "createdAt": "2026-12-06T00:06:03.417Z"
+  },
+  {
+    "id": "dc_81l7c4lxh1",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-06-planner-s-card-offers-talk-to-planner-again-goal-t-l7c4lxh1.md",
+    "title": "Planner's card offers Talk to Planner again; Goal tree's Planner button stands out. PR #630 parked to merge",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-06T21:10:17.055Z"
+  },
+  {
+    "id": "dc_domo66yyxr",
+    "path": "buildings/town-hall/docs/meeting-notes/2026-12/2026-12-06-1-1-mitchell-and-planner-notes-mo66yyxr.md",
+    "title": "1:1: Mitchell and Planner — notes",
+    "type": "meeting-notes",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T21:12:32.587Z"
+  },
+  {
+    "id": "dc_kskzj92ezs",
+    "path": "buildings/town-hall/docs/meeting-notes/2026-12/2026-12-06-1-1-mitchell-and-secretary-notes-kzj92ezs.md",
+    "title": "1:1: Mitchell and Secretary — notes",
+    "type": "meeting-notes",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T21:21:25.518Z"
+  },
+  {
+    "id": "dc_9b7xt5g9ke",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-06-rendered-nothing-the-one-overdue-need-the-operatio-7xt5g9ke.md",
+    "title": "Rendered nothing: the one overdue need, the Operations goal proposal, already has its card ak_wj71y2ebh5",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T21:22:07.647Z"
+  },
+  {
+    "id": "dc_li599shbuv",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-06-ranked-14-open-asks-the-new-operations-goal-first-599shbuv.md",
+    "title": "Ranked 14 open asks: the new Operations goal first, the auto-fund rule and the crawler pages next, the sponsored-plan terms, the two gates, the session-sharing rule, the Goals tab, two Bank proposals, the shared helpers, the mark-missed click, the key and the dry run last; slate nt_6fhjs5m3du",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T21:23:42.813Z"
+  },
+  {
+    "id": "dc_eqjacja7y2",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-06-exploration-no-grant-proposed-the-gap-under-steer-jacja7y2.md",
+    "title": "Exploration: no grant proposed; the gap under Steer is people, not machinery, and the last two process grants were rejected",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-06T21:30:26.838Z"
+  },
+  {
+    "id": "dc_eehoc6jhky",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-06-needs-backstop-3-min-town-hall-grace-cancel-a-queu-hoc6jhky.md",
+    "title": "Needs backstop: 3-min Town Hall grace, cancel a queued run once nothing is overdue (PR #631 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-06T21:39:39.607Z"
   }
 ]

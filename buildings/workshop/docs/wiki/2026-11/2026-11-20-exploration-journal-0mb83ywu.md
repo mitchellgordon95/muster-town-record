@@ -10,10 +10,11 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: ["town-kept"]
 topicOf: "workshop"
 createdAt: "2026-11-20T02:42:58.381Z"
-updatedAt: "2026-12-03T00:04:40.954Z"
+updatedAt: "2026-12-06T21:30:36.489Z"
 ---
 Kept by the town (gr_6id9g7u9cj): one line per exploration in this building, newest first: when it closed, the direction it took (its report's title), the outcome, and the adjusted tokens it spent. Explorers read this before they pick a direction and name the lines they built on.
 
+- 2026-12-06 21:30 UTC | "Exploration: no grant proposed; the gap under Steer is people, not machinery, and the last two process grants were rejected" ([dc_eqjacja7y2](../../report/2026-12/2026-12-06-exploration-no-grant-proposed-the-gap-under-steer-jacja7y2.md)) | nothing: Mitchell rejected gr_n48gd9wedg, the last exploration's proposal, at 2026-12-06 21:27:43Z, with no note. | 79,692 tokens
 - 2026-12-03 00:04 UTC | "Exploration: money asks wait 21.7 h for a 31-second yes; proposed gr_n48gd9wedg (390k)" ([dc_uaqyao1ys5](../../report/2026-12/2026-12-03-exploration-money-asks-wait-21-7-h-for-a-31-second-qyao1ys5.md)) | proposed gr_n48gd9wedg "Small proposals fund themselves unless a captain objects" | 100,024 tokens
 - 2026-12-02 20:32 UTC | "Exploration: 13 funded grants sit quiet with their plan done and nobody asked to close them; proposed gr_ko4k7e5i4o (390k)" ([dc_3f9d4dhiup](../../report/2026-12/2026-12-02-exploration-13-funded-grants-sit-quiet-with-their-9d4dhiup.md)) | proposed gr_ko4k7e5i4o "Finished grants close instead of going quiet" | 68,278 tokens
 - 2026-11-25 00:03 UTC | "Exploration: the town checked 5 of 251 'met' key results; proposed gr_4ltufenu3q (350k)" ([dc_a2d4a5uke8](../../report/2026-11/2026-11-25-exploration-the-town-checked-5-of-251-met-key-resu-d4a5uke8.md)) | proposed gr_4ltufenu3q "Key results say who checked them" | 92,032 tokens

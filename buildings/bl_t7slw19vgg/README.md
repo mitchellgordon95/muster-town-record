@@ -51,8 +51,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-31 [Findings: the agents' activity bubbles on the map are cut off at the screen edge and show raw shell commands](docs/note/2026-10/2026-10-31-findings-the-agents-activity-bubbles-on-the-map-ar-vjogelnw.md) `dc_ycvjogelnw` · Teo 1
 - 2026-10-31 [Findings: 61% of recent town docs show ids nobody can click (as_, mt_, kr_, ag_…)](docs/note/2026-10/2026-10-31-findings-61-of-recent-town-docs-show-ids-nobody-ca-69jtwr1i.md) `dc_q669jtwr1i` · Teo 1
 
-## report (284)
+## report (285)
 
+- 2026-12-06 [Planner's card offers Talk to Planner again; Goal tree's Planner button stands out. PR #630 parked to merge](docs/report/2026-12/2026-12-06-planner-s-card-offers-talk-to-planner-again-goal-t-l7c4lxh1.md) `dc_81l7c4lxh1` · Teo 1
 - 2026-12-03 [Exploration: every building's Goals tab fails the disclosure bar (7 of 7); proposed gr_2ph41ceshe (240k)](docs/report/2026-12/2026-12-03-exploration-every-building-s-goals-tab-fails-the-d-925be47r.md) `dc_mj925be47r` · Teo 1
 - 2026-12-02 [What shipped sheet: the Goal filter caused the sideways scrollbar; fixed in PR #629, parked to merge](docs/report/2026-12/2026-12-02-what-shipped-sheet-the-goal-filter-caused-the-side-5vebwop6.md) `dc_7v5vebwop6` · Teo 1
 - 2026-12-02 [Feed census live: 0 on all four lines; three key results claimed](docs/report/2026-12/2026-12-02-feed-census-live-0-on-all-four-lines-three-key-res-14b175mb.md) `dc_dv14b175mb` · Teo 2
@@ -82,7 +83,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-23 [Bash tool lines name the file or search term: PR #563, parked to merge when green](docs/report/2026-11/2026-11-23-bash-tool-lines-name-the-file-or-search-term-pr-56-h1r9vo1d.md) `dc_28h1r9vo1d` · Teo 1
 - 2026-11-23 [Exploration: one id in six in reports opens nothing and grant ids read raw; proposed gr_4upa0og9zc (350k)](docs/report/2026-11/2026-11-23-exploration-one-id-in-six-in-reports-opens-nothing-mnkz0tlp.md) `dc_clmnkz0tlp` · Teo 2
 - 2026-11-22 [Closed-grant census row merged (PR #551); parked until #549 is live for the five-grant check](docs/report/2026-11/2026-11-22-closed-grant-census-row-merged-pr-551-parked-until-0jjk3yfh.md) `dc_f20jjk3yfh` · Teo 1
-- 2026-11-22 [Closed grant page: What it shipped block and one spend number: PR #549, parked to merge when green](docs/report/2026-11/2026-11-22-closed-grant-page-what-it-shipped-block-and-one-sp-ezvgi3g2.md) `dc_a7ezvgi3g2` · Teo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

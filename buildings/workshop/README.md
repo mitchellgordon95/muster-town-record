@@ -130,8 +130,10 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1274)
+## report (1276)
 
+- 2026-12-06 [Needs backstop: 3-min Town Hall grace, cancel a queued run once nothing is overdue (PR #631 merging on green)](docs/report/2026-12/2026-12-06-needs-backstop-3-min-town-hall-grace-cancel-a-queu-hoc6jhky.md) `dc_eehoc6jhky` · Pix 2
+- 2026-12-06 [Exploration: no grant proposed; the gap under Steer is people, not machinery, and the last two process grants were rejected](docs/report/2026-12/2026-12-06-exploration-no-grant-proposed-the-gap-under-steer-jacja7y2.md) `dc_eqjacja7y2` · Pix 1
 - 2026-12-03 [Exploration: money asks wait 21.7 h for a 31-second yes; proposed gr_n48gd9wedg (390k)](docs/report/2026-12/2026-12-03-exploration-money-asks-wait-21-7-h-for-a-31-second-qyao1ys5.md) `dc_uaqyao1ys5` · Pix 1
 - 2026-12-02 [Batched "Rank the open asks" seen live: 4 asks after PR #611, all ranked within 15 min](docs/report/2026-12/2026-12-02-batched-rank-the-open-asks-seen-live-4-asks-after-z14dorrs.md) `dc_k4z14dorrs` · Pix 1
 - 2026-12-02 [gr_ko4k7e5i4o step 3: quiet backstop live, 12 quiet grants flagged (1.57M held), managers told; PR #624 merging on green](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-3-quiet-backstop-live-12-quiet-qkb7p74k.md) `dc_zyqkb7p74k` · Pix 1
@@ -160,8 +162,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [gr_064fmkq31s live check: managing lanes, grant line and check:finance hold; last 219k of "no lane" fixed in PR #562](docs/report/2026-11/2026-11-23-gr-064fmkq31s-live-check-managing-lanes-grant-line-whljoj0g.md) `dc_g0whljoj0g` · Pix 2
 - 2026-11-23 [Town-wide FYI posted: click ask buttons act, dead buttons refused (PR #555 live)](docs/report/2026-11/2026-11-23-town-wide-fyi-posted-click-ask-buttons-act-dead-bu-f0d8s7ao.md) `dc_fxf0d8s7ao` · Pix 4
 - 2026-11-23 [Exploration: no goal can show what was produced under it (feed goal filter is exact-match); proposed gr_6kangldj4t (350k)](docs/report/2026-11/2026-11-23-exploration-no-goal-can-show-what-was-produced-und-03r09xs5.md) `dc_tc03r09xs5` · Pix 4
-- 2026-11-23 [Step 3 parked: steps 1-2 not live (deploy wedged 21 h); docs PR #562 ready](docs/report/2026-11/2026-11-23-step-3-parked-steps-1-2-not-live-deploy-wedged-21-w7ki1tk4.md) `dc_rbw7ki1tk4` · Pix 2
-- 2026-11-23 [Exploration: two in three grants hold at their ceiling and the calibration loop is off; proposed gr_1ilvotnzta (250k)](docs/report/2026-11/2026-11-23-exploration-two-in-three-grants-hold-at-their-ceil-q37e4726.md) `dc_n5q37e4726` · Pix 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

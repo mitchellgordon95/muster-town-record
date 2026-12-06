@@ -10,16 +10,16 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "workshop"
 createdAt: "2026-11-15T20:40:57.133Z"
-updatedAt: "2026-11-15T21:55:55.432Z"
+updatedAt: "2026-12-06T21:34:01.596Z"
 ---
-State 2026-11-15 (after Pix 3, as_y7mrnayxs2). Decisions 1-9 MERGED in PR #455 (b80f73cd, live: /api/health commit b80f73c seen at 21:43Z).
+State 2026-12-06 (Pix 2, as_bsa1rdj4za). Decisions 1-9 live since PR #455 (b80f73cd).
 
-**Needs (decisions 1-5):** `packages/core/src/needs.ts`. Grant proposals, gates, requests, retainers, captain and access requests, and rules write a need, an entry at level human. The manager renders it with `ask`. The Secretary renders a need after 1 h; Town Hall needs (captain, access) go to the Secretary at once. `rerenderAsks` never writes words. The decision entry carries the card the human saw. Boot step `templateCardsToNeeds` converts old template cards.
+**Needs:** `packages/core/src/needs.ts`. Proposals, gates, requests, retainers, captain/access requests, goal proposals and rules write a need (an entry at level human). The manager renders it with `ask`. Backstop: `overdueNeeds` = unrendered needs older than NEED_BACKSTOP_MS (1 h); the Town Hall's own needs after TOWN_HALL_NEED_GRACE_MS (3 min; was "at once" until as_bsa1rdj4za's PR). An ask points at its need by `sourceEntryId` (the Ask has no `needId` field; `needId` exists only as the `rank` render input). `liveAskForNeed` matches on it.
 
-**One entry point (7-8):** `packages/core/src/ask-verb.ts` (createAsk, askHumans, passUpWithAsk, renderNeed, askOnOwnNeed). `ask-entry-point.test.ts` fails other callers; tests seed via `seedAsk` / `renderNeeds` (core test helpers); server tests render with `world.verbs.ask(manager, {targetId})`. Invariant asks.md 18.
+**Backstop run:** `Secretary.needsOverdue` (secretary.ts), runtime tick every 5 s. One "Render the needs no manager rendered" run pending or active at a time, max 8/UTC day. Since as_bsa1rdj4za: a still-pending run is cancelled (heldReason "Nothing overdue any more…") on the tick after its needs got cards; an active run is left alone. Cause: run as_oxz0b0xqk2 (93k tokens, [dc_9b7xt5g9ke](../../../../town-hall/docs/report/2026-12/2026-12-06-rendered-nothing-the-one-overdue-need-the-operatio-7xt5g9ke.md)) for a need the Secretary rendered 15 s after writing it.
 
-**No raw rows (as_y7mrnayxs2, PR by Pix 3):** a need with no ask is no queue item and no deck slide. Web: `cardsBeingWritten` (queueOrder.ts) shows one plain line under the queue, "Proposal from Prod: its card is being written." Deck: one "Not yet on a slide:" line on the state-of-the-town slide (review-deck.ts NEEDS_A_CARD). Invariant asks.md 17. The Secretary's ledger-rule card recommends Add (RULE_RECOMMENDATION, secretary.ts) and states the rule and reversing cost; Add still appends the body's first line only.
+**One entry point:** `ask-verb.ts` (createAsk etc.); `ask-entry-point.test.ts` fails other callers. Tests seed via `seedAsk` / `renderNeeds(world, by)` (core test helpers).
 
-**Measure (9):** `legible.cardRewrites`. Invariant asks.md 19.
+**No raw rows:** a need with no ask is no queue item, no deck slide (asks.md 17). Measure: `legible.cardRewrites` (asks.md 19).
 
-**Open:** as_c90hwgtrpj (duplicate asks, mt_dwsxo7oms8, Pix 4).
+Gotcha: don't run `npm run typecheck` (it runs npm install) while vitest runs; it breaks node_modules under the run.
