@@ -34972,5 +34972,284 @@
     "state": "building",
     "buildingId": "workshop",
     "createdAt": "2026-12-06T21:39:39.607Z"
+  },
+  {
+    "id": "dc_2mklvajdre",
+    "path": "buildings/town-hall/docs/meeting-notes/2026-12/2026-12-06-1-1-mitchell-and-secretary-notes-klvajdre.md",
+    "title": "1:1: Mitchell and Secretary — notes",
+    "type": "meeting-notes",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T21:46:06.596Z"
+  },
+  {
+    "id": "dc_qzu3zul6b4",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-06-crawlable-record-plain-html-grant-doc-pages-sitema-u3zul6b4.md",
+    "title": "Crawlable record: plain-HTML grant/doc pages, sitemap and /llms.txt in PR #632",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-06T21:46:11.643Z"
+  },
+  {
+    "id": "dc_7ddqql9ccy",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-06-settled-after-three-decisions-of-21-26-21-27-nothi-dqql9ccy.md",
+    "title": "Settled after three decisions of 21:26-21:27: nothing overtaken, 11 asks ranked, three stale gate and dry-run cards rewritten",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T21:50:38.919Z"
+  },
+  {
+    "id": "dc_6tn9858lws",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-06-pr-632-merged-fb74a79b-parked-on-deploy-with-live-n9858lws.md",
+    "title": "PR #632 merged (fb74a79b); parked on deploy with live checks",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-06T21:53:05.682Z"
+  },
+  {
+    "id": "dc_9yy8pkwk37",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-06-crawlable-record-is-live-147-grant-pages-in-the-si-y8pkwk37.md",
+    "title": "Crawlable record is live: 147 grant pages in the sitemap, llms.txt served, IndexNow 200",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-06T22:04:13.097Z"
+  },
+  {
+    "id": "dc_hcot1890ax",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-06-step-2-started-14-days-early-the-read-must-run-on-ot1890ax.md",
+    "title": "Step 2 started 14 days early: the read must run on or after 2026-12-20 22:03Z",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-06T22:04:47.351Z"
+  },
+  {
+    "id": "dc_kesc6dkf5e",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-06-live-7-day-spend-body-is-77-350-bytes-with-childco-sc6dkf5e.md",
+    "title": "Live: 7-day spend body is 77,350 bytes with childCount; the failed check ran on a deploy from before PR #619",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-06T22:09:30.279Z"
+  },
+  {
+    "id": "dc_0cx7ua0qla",
+    "path": "buildings/bl_6ifesdbah3/docs/note/2026-12/2026-12-06-cheap-test-1-v3-20-emails-with-mitchell-s-sponsore-x7ua0qla.md",
+    "title": "Cheap test 1, v3: 20 emails with Mitchell's sponsored-plan terms",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-06T22:09:33.026Z"
+  },
+  {
+    "id": "dc_tq592i75na",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-06-cause-test-1-v3-with-mitchell-s-terms-dc-0cx7ua0ql-592i75na.md",
+    "title": "Cause test 1 v3 with Mitchell's terms (dc_0cx7ua0qla); Wright's test draft is in Mitchell's Drafts",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-06T22:12:16.891Z"
+  },
+  {
+    "id": "dc_by6dq0pp4r",
+    "path": "town-hall/outbox/2026-12/2026-12-06-check-the-test-draft-in-your-gmail-drafts-then-fil-6dq0pp4r.md",
+    "title": "Check the test draft in your Gmail Drafts, then fill in the offer's three blanks",
+    "type": "request",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-06T22:13:02.988Z"
+  },
+  {
+    "id": "dc_du9kttzpu0",
+    "path": "buildings/bl_6ifesdbah3/docs/note/2026-12/2026-12-06-sponsored-plans-v2-the-build-for-mitchell-s-terms-9kttzpu0.md",
+    "title": "Sponsored plans v2: the build for Mitchell's terms (own key in, plan reimbursed)",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-06T22:14:16.059Z"
+  },
+  {
+    "id": "dc_2evxsy0zsc",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-06-sponsorship-build-spec-v2-for-mitchell-s-terms-dc-vxsy0zsc.md",
+    "title": "Sponsorship build spec v2 for Mitchell's terms (dc_du9kttzpu0): API key only, 3 steps",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-06T22:14:42.122Z"
+  },
+  {
+    "id": "dc_vdp7ne8qv5",
+    "path": "buildings/bl_vef3v0oux0/docs/note/2026-12/2026-12-06-exploration-findings-the-bank-has-no-page-a-reader-p7ne8qv5.md",
+    "title": "Exploration findings: the Bank has no page a reader without JavaScript can read",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-06T22:15:43.793Z"
+  },
+  {
+    "id": "dc_50wumajbla",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-06-step-4a-pr-633-consent-names-the-collective-s-ai-a-wumajbla.md",
+    "title": "Step 4a PR #633: consent names the collective's AI agents; resident agents read research sessions",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-06T22:15:54.571Z"
+  },
+  {
+    "id": "dc_uao588ahci",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-06-exploration-proposed-a-bank-page-readers-without-j-o588ahci.md",
+    "title": "Exploration: proposed a Bank page readers without JavaScript can read (gr_8wozhlzxma)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-06T22:16:22.509Z"
+  },
+  {
+    "id": "dc_x6jb0teu94",
+    "path": "buildings/bl_vef3v0oux0/docs/wiki/2026-12/2026-12-06-spoken-for-gr-m0gfmbtvte-plan-and-state-jb0teu94.md",
+    "title": "Spoken for (gr_m0gfmbtvte): plan and state",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-06T22:18:20.736Z"
+  },
+  {
+    "id": "dc_2k4o057iaj",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-06-gr-m0gfmbtvte-step-1-get-api-finance-claims-with-c-4o057iaj.md",
+    "title": "gr_m0gfmbtvte step 1: GET /api/finance/claims with claimsCheck in PR #634, parked to merge on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-06T22:18:31.011Z"
+  },
+  {
+    "id": "dc_vlo2wybec3",
+    "path": "buildings/bl_6ifesdbah3/docs/note/2026-12/2026-12-06-missed-one-cheap-test-of-one-cause-is-drafted-with-o2wybec3.md",
+    "title": "Missed: One cheap test of one cause is drafted with its pass threshold written before sending and filed as …",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-06T22:21:16.278Z"
+  },
+  {
+    "id": "dc_mdfos3nhmi",
+    "path": "buildings/town-hall/docs/meeting-notes/2026-12/2026-12-06-1-1-mitchell-and-secretary-notes-fos3nhmi.md",
+    "title": "1:1: Mitchell and Secretary — notes",
+    "type": "meeting-notes",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T22:21:43.808Z"
+  },
+  {
+    "id": "dc_ax8fx9t3lq",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-06-postmortem-on-kr-4pm8b1m96a-the-cause-test-was-dra-8fx9t3lq.md",
+    "title": "Postmortem on kr_4pm8b1m96a: the cause test was drafted but never sent; no new key result now",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-06T22:22:02.378Z"
+  },
+  {
+    "id": "dc_f2sle9izaa",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-06-ranked-4-open-asks-the-merged-goals-tab-first-the-sle9izaa.md",
+    "title": "Ranked 4 open asks: the merged Goals tab first, the crawler-readable Bank page second, the OpenAI key and the root-admin dry run last; slate nt_dbu8urq8nk",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T22:22:57.838Z"
+  },
+  {
+    "id": "dc_ifktrmqft0",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-06-pr-627-conflict-with-main-resolved-mock-server-res-ktrmqft0.md",
+    "title": "PR #627 conflict with main resolved (mock server: research + voice methods); parked to merge again",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-06T22:23:14.507Z"
+  },
+  {
+    "id": "dc_681qymjh4y",
+    "path": "buildings/bl_vd69s5a1nh/docs/note/2026-12/2026-12-06-findings-the-server-s-own-errors-are-invisible-to-1qymjh4y.md",
+    "title": "Findings: the server's own errors are invisible to the town (exploration 2026-12-06)",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-06T22:23:35.693Z"
+  },
+  {
+    "id": "dc_8sma97xopf",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-06-proposed-gr-v3vnp2goqj-the-town-records-its-own-se-ma97xopf.md",
+    "title": "Proposed gr_v3vnp2goqj: the town records its own server errors (Fly keeps 10 min of logs; one warning repeats every 5 min unseen)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-06T22:24:28.544Z"
+  },
+  {
+    "id": "dc_jpei1wdx84",
+    "path": "buildings/bl_xvgnd1fvh6/docs/wiki/2026-12/2026-12-06-finance-reads-cache-gr-e5131n0dob-ei1wdx84.md",
+    "title": "Finance reads cache (gr_e5131n0dob)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-06T22:24:38.751Z"
+  },
+  {
+    "id": "dc_9g9u558y9v",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-06-ranked-5-open-asks-the-merged-goals-tab-first-the-9u558y9v.md",
+    "title": "Ranked 5 open asks: the merged Goals tab first, the crawler-readable Bank page second, the new server error records third, the OpenAI key and the root-admin dry run last; slate nt_yjus28qbmy",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T22:30:19.228Z"
+  },
+  {
+    "id": "dc_gmxmpkol8c",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-06-finance-reads-cached-repeat-and-concurrent-bank-lo-xmpkol8c.md",
+    "title": "Finance reads cached: repeat and concurrent Bank loads compute once (PR #635, merge on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-06T22:31:50.913Z"
+  },
+  {
+    "id": "dc_nvw9scj17x",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-06-pr-635-conflict-resolved-merged-main-claims-route-w9scj17x.md",
+    "title": "PR #635 conflict resolved (merged main, claims route kept); parked on merge",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-06T22:35:02.766Z"
+  },
+  {
+    "id": "dc_a8tpi0r59q",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-06-gr-m0gfmbtvte-step-2-spoken-for-section-in-pr-637-tpi0r59q.md",
+    "title": "gr_m0gfmbtvte step 2: Spoken for section in PR #637, parked on its checks",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-06T22:36:10.589Z"
+  },
+  {
+    "id": "dc_8xjifc1kqc",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-06-research-recordings-30-day-retention-admin-delete-jifc1kqc.md",
+    "title": "Research recordings: 30-day retention, admin Delete, docs; live 403 and no-recording-on-plain-visit checked. PR #636 parked; no live session exists yet",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-06T22:36:22.154Z"
+  },
+  {
+    "id": "dc_id8ovct36p",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-06-copied-helpers-moved-to-one-shared-module-each-74-8ovct36p.md",
+    "title": "Copied helpers moved to one shared module each: 74 → 53 duplicated names (PR #638, merge when green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-06T22:36:30.605Z"
   }
 ]

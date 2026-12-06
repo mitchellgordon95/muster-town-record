@@ -10,11 +10,12 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "bl_xvgnd1fvh6"
 createdAt: "2026-12-02T21:13:33.239Z"
-updatedAt: "2026-12-02T21:13:33.239Z"
+updatedAt: "2026-12-06T22:09:22.651Z"
 ---
-State 2026-12-02 (Cleo 1, as_18z6q2agbu): PR #619 (head 9d1f120d) open, parked to merge when green.
+State 2026-12-06 (Cleo 1, as_qa86jvvl43): PR #619 merged 2026-12-02T21:20:28Z as 6506133b; live (health commit fb74a79b contains it).
 
-- GET /api/finance/spend now sends top-level rows only, each with `childCount` (core `spendTopRows`); GET /api/finance/spend/building/:id → `{row}` with that building's whole tree (`spendBuildingRow`, 404 unknown). All other fields computed on the full tree, unchanged.
-- Desk measurement on the live 7d body: 798,861 → 73,551 bytes; rows sum to used 196,059,265. Remaining big field: directedBySource 47 kB (also grows with history; out of scope by Mitchell's counter "don't prematurely optimize").
-- Readers: BankSpending `useSpendRows` (drill + sidebar), GoalsTab `grantSteps(buildingRow, grantId)`, BankFinance (top level only), scripts/finance-check.ts `withTrees`, mock API.
-- After merge: live url check on https://muster.town/api/finance/spend?window=7d for kr_ytqmplcchw; kr_atq5i6ew8o needs a browser look at the Bank spending board.
+- GET /api/finance/spend sends top-level rows only, each with `childCount` (core `spendTopRows`); GET /api/finance/spend/building/:id → `{row}` with that building's whole tree (`spendBuildingRow`, 404 unknown).
+- Live read 2026-12-06 22:09Z: 7d body 77,350 bytes (was 798,861), 9 rows sum to used 202,290,401, childCount present. Prod's building tree endpoint: 95,992 bytes.
+- kr_ytqmplcchw: claimed with that read. kr_atq5i6ew8o (Bank board drill in a browser) is not yet checked.
+- The first live check failed because `waitFor {deploy: "next"}` fired on the deploy of 71d8c531 (#616), which came before #619. With the old body over 256 kB, the town's url check returned "response over 262144 bytes". Lesson: park live checks on the merge sha, not "next".
+- Remaining big field: directedBySource, about 47 kB. Out of scope per Mitchell's counter ("don't prematurely optimize").

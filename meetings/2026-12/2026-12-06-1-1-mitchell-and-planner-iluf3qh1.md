@@ -1,0 +1,63 @@
+---
+id: "mt_1miluf3qh1"
+kind: "one-on-one"
+buildingId: "town-hall"
+title: "1:1: Mitchell and Planner"
+scheduledAt: "2026-12-06T22:21:52.871Z"
+phase: "discussing"
+facilitatorId: "ag_lywy3igvel"
+attendeeIds: ["ag_lywy3igvel"]
+agenda: ""
+brings: {"mode":"status","text":""}
+askHumans: false
+deck: null
+summaries: {}
+transcript: [{"speakerId":"us_1la74k332n","speakerKind":"user","text":"Let's plan under the goal \"Make Muster Town something strangers can fund, steer, and trust\" (gl_town).","at":"2026-12-06T22:21:52.873Z"},{"speakerId":"ag_lywy3igvel","speakerKind":"agent","text":"Ready. The tree is as we left it two weeks ago: all seven changes from that session are in, the Proposals strip is empty, and no bounty has been posted yet, so I am leaving the Trust and gl_town wording alone per your rule.\n\nThree things stand out as open:\n1. Fund: the bounty goal (gl_1yoliooy3i) and dollars-for-tokens (gl_m3cxy8mkbv) have no building and no grant. Pix or Nell would have to propose the first grant: what a bounty needs in the Bank and the tree.\n2. Outreach: captains, contributors, segment experiments and hooks are all under Juno with no grant yet. The captain-vetting sub-goal I offered last time is still undrafted.\n3. Operations (gl_ad95zpf5qe) has no building attached.\n\nWhich do you want to work on, or is there something new since then I should plan around? I will draft one proposal at a time.","at":"2026-12-06T22:22:22.885Z","tools":[{"what":"Reading \"Outreach and the matching frame\"","result":"{\"id\":\"dc_dynt5bq9n7\",\"type\":\"wiki\",\"state\":\"draft\",\"title\":\"Outreach and the matching frame\",\"body\":\"State after 1:1s mt_mwsx9fng3f (2026-11-22 17:49–18:03 UT…"}]},{"speakerId":"us_1la74k332n","speakerKind":"user","text":"so i had a thought today. Muster Town is kind of two interwoven bets, and each bet has some abstractions that constitute it\n\nthe first is about agent orchestration. we think there's a method to responsibly oversee token spend over a large amount of work. the main abstractions here are the decision queue (see the blog post), the \"job\" system with budgets, exploration jobs, grants, checkpoints, etc. less fleshed out as abstractions, but probably equally important are \"operations\" (managing and interacting with live running agents, the concept of forks, assignment queues, isolated desk containers, and inter-agent coordination and steering via meetings) and \"goals\" (the goal tree, key results, desk allocation)\n\nand all of this is kind of designed for one person, aka a \"captain\" who owns some root goal node\n\nbut then the second bet is around social. the town itself is not really necessary for one person. we could imagine creating a CLI view that has these three main components, and interacting with them is similar (but in theory higher level and better than) the claude code multi-agent view. so i guess i'm thinking of a separation between the \"Muster Core\" and the views that sit on top of the core (either a CLI or a town)\n\nand then for the social bets we have some concepts / abstractions. collectively funded, publicly legible. so in theory muster town as a platform facilitates donations to motivated individuals. the platform acts as both a marketplace for captains to advertise their projects, and an interface for donors to contribute. the publicly legible part gives donors visibility into how their money is being spent.\n\nthe bank and the separate funding structure kind of straddle the two. captains need to know how they're spending tokens and manage that, but then donors also want visibility into that as well so they can see what their donations built and encourage them to keep their donations or subscriptions\n\nmaybe a way to frame this is as a patreon type model, but with explicit accounting and an AI focus? that's interesting, maybe we flesh that out and do a deep dive to see what we can steal from the patreon model\n\nand then the last social thing is how captains work together. in theory you might have one project with a big goal tree, and multiple captains each managing different subtrees. how do these people work together? do they have scheduled meetings? what about the budget?\n\nyeah that last part is probably the least explored.\n\nanyway, that's the brain dump, let's reflect","at":"2026-12-06T22:38:17.389Z"},{"speakerId":"ag_lywy3igvel","speakerKind":"agent","text":"Back after the restart. Reflecting on the brain dump:\n\n1. The two bets are already in the tree, but under different names. Steer (gl_join) is the orchestration bet. Fund plus Outreach is the social bet. Trust straddles, and so does the Bank, as you say. What the tree does not say anywhere is the Core/view split. Today the API is the core and the town is its only client. A CLI view would be the test of the claim \"the core stands alone.\" If you want that bet on the record, it is one goal under Steer: a captain can run and steer a collective from a CLI with no town open. I can draft it, but I would not until you are sure you want to build a second view this early.\n\n2. The multi-captain question is less empty than it feels. docs/goals.md already gives every node a captain, a captain request, routing of each queue item to the captain of its node, and \"Mine\" filtering when more than one human captains nodes (goals.md:82-109, 237). What is missing is the budget rule and the coordination rule: a subtree captain has no ceiling of their own, and goals.md:11 explicitly says no scheduled meetings except the reorg meeting. So the open question is really one sentence: does a subtree get its own share of the Bank, and who settles a cross-subtree dispute? That fits as a goal under Steer. But every node still says captain Mitchell, so there is no second captain to learn from. The bounty goal is the first way one arrives.\n\n3. Patreon deep dive: that is research, not a tree change. Nell's building is the natural home, since it is donor-facing accounting. One exploration session, source cards, one question: which Patreon mechanics map onto grants, notices and the Bank, and which do not. If you want it, I can tell Nell now and it costs no tree change.\n\n4. One caution. The social bet has zero data: no donor, no second captain, no bounty. The orchestration bet has six weeks of it. I would spend the next planning on whichever gets the first stranger in, which is the bounty or dollars-for-tokens, not on new abstractions.\n\nWhich of the three do you want drafted first: the Core/CLI goal, the multi-captain budget goal, or the Patreon research for Nell?","at":"2026-12-06T22:39:04.438Z","tools":[{"what":"Searching goals.md for captain"}]}]
+decisions: []
+notesDocId: null
+withUserId: "us_1la74k332n"
+createdAt: "2026-12-06T22:21:52.871Z"
+startedAt: "2026-12-06T22:21:52.871Z"
+endedAt: null
+---
+# 1:1: Mitchell and Planner
+
+- **Mitchell** (2026-12-06T22:21:52.873Z): Let's plan under the goal "Make Muster Town something strangers can fund, steer, and trust" (gl_town).
+- **Planner** (2026-12-06T22:22:22.885Z): Ready. The tree is as we left it two weeks ago: all seven changes from that session are in, the Proposals strip is empty, and no bounty has been posted yet, so I am leaving the Trust and gl_town wording alone per your rule.
+
+Three things stand out as open:
+1. Fund: the bounty goal (gl_1yoliooy3i) and dollars-for-tokens (gl_m3cxy8mkbv) have no building and no grant. Pix or Nell would have to propose the first grant: what a bounty needs in the Bank and the tree.
+2. Outreach: captains, contributors, segment experiments and hooks are all under Juno with no grant yet. The captain-vetting sub-goal I offered last time is still undrafted.
+3. Operations (gl_ad95zpf5qe) has no building attached.
+
+Which do you want to work on, or is there something new since then I should plan around? I will draft one proposal at a time.
+- **Mitchell** (2026-12-06T22:38:17.389Z): so i had a thought today. Muster Town is kind of two interwoven bets, and each bet has some abstractions that constitute it
+
+the first is about agent orchestration. we think there's a method to responsibly oversee token spend over a large amount of work. the main abstractions here are the decision queue (see the blog post), the "job" system with budgets, exploration jobs, grants, checkpoints, etc. less fleshed out as abstractions, but probably equally important are "operations" (managing and interacting with live running agents, the concept of forks, assignment queues, isolated desk containers, and inter-agent coordination and steering via meetings) and "goals" (the goal tree, key results, desk allocation)
+
+and all of this is kind of designed for one person, aka a "captain" who owns some root goal node
+
+but then the second bet is around social. the town itself is not really necessary for one person. we could imagine creating a CLI view that has these three main components, and interacting with them is similar (but in theory higher level and better than) the claude code multi-agent view. so i guess i'm thinking of a separation between the "Muster Core" and the views that sit on top of the core (either a CLI or a town)
+
+and then for the social bets we have some concepts / abstractions. collectively funded, publicly legible. so in theory muster town as a platform facilitates donations to motivated individuals. the platform acts as both a marketplace for captains to advertise their projects, and an interface for donors to contribute. the publicly legible part gives donors visibility into how their money is being spent.
+
+the bank and the separate funding structure kind of straddle the two. captains need to know how they're spending tokens and manage that, but then donors also want visibility into that as well so they can see what their donations built and encourage them to keep their donations or subscriptions
+
+maybe a way to frame this is as a patreon type model, but with explicit accounting and an AI focus? that's interesting, maybe we flesh that out and do a deep dive to see what we can steal from the patreon model
+
+and then the last social thing is how captains work together. in theory you might have one project with a big goal tree, and multiple captains each managing different subtrees. how do these people work together? do they have scheduled meetings? what about the budget?
+
+yeah that last part is probably the least explored.
+
+anyway, that's the brain dump, let's reflect
+- **Planner** (2026-12-06T22:39:04.438Z): Back after the restart. Reflecting on the brain dump:
+
+1. The two bets are already in the tree, but under different names. Steer (gl_join) is the orchestration bet. Fund plus Outreach is the social bet. Trust straddles, and so does the Bank, as you say. What the tree does not say anywhere is the Core/view split. Today the API is the core and the town is its only client. A CLI view would be the test of the claim "the core stands alone." If you want that bet on the record, it is one goal under Steer: a captain can run and steer a collective from a CLI with no town open. I can draft it, but I would not until you are sure you want to build a second view this early.
+
+2. The multi-captain question is less empty than it feels. docs/goals.md already gives every node a captain, a captain request, routing of each queue item to the captain of its node, and "Mine" filtering when more than one human captains nodes (goals.md:82-109, 237). What is missing is the budget rule and the coordination rule: a subtree captain has no ceiling of their own, and goals.md:11 explicitly says no scheduled meetings except the reorg meeting. So the open question is really one sentence: does a subtree get its own share of the Bank, and who settles a cross-subtree dispute? That fits as a goal under Steer. But every node still says captain Mitchell, so there is no second captain to learn from. The bounty goal is the first way one arrives.
+
+3. Patreon deep dive: that is research, not a tree change. Nell's building is the natural home, since it is donor-facing accounting. One exploration session, source cards, one question: which Patreon mechanics map onto grants, notices and the Bank, and which do not. If you want it, I can tell Nell now and it costs no tree change.
+
+4. One caution. The social bet has zero data: no donor, no second captain, no bounty. The orchestration bet has six weeks of it. I would spend the next planning on whichever gets the first stranger in, which is the bounty or dollars-for-tokens, not on new abstractions.
+
+Which of the three do you want drafted first: the Core/CLI goal, the multi-captain budget goal, or the Patreon research for Nell?

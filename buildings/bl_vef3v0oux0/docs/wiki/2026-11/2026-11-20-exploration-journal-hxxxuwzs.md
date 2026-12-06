@@ -10,10 +10,11 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: ["town-kept"]
 topicOf: "bl_vef3v0oux0"
 createdAt: "2026-11-20T02:42:58.485Z"
-updatedAt: "2026-12-03T00:02:22.959Z"
+updatedAt: "2026-12-06T22:16:30.834Z"
 ---
 Kept by the town (gr_6id9g7u9cj): one line per exploration in this building, newest first: when it closed, the direction it took (its report's title), the outcome, and the adjusted tokens it spent. Explorers read this before they pick a direction and name the lines they built on.
 
+- 2026-12-06 22:16 UTC | "Exploration: proposed a Bank page readers without JavaScript can read (gr_8wozhlzxma)" ([dc_uao588ahci](../../report/2026-12/2026-12-06-exploration-proposed-a-bank-page-readers-without-j-o588ahci.md)) | proposed gr_8wozhlzxma "A Bank page readers without JavaScript can read" | 47,615 tokens
 - 2026-12-03 00:02 UTC | "Exploration: proposed showing which grants hold the committed tokens (gr_m0gfmbtvte)" ([dc_vtcbq4t3rs](../../report/2026-12/2026-12-03-exploration-proposed-showing-which-grants-hold-the-cbq4t3rs.md)) | proposed gr_m0gfmbtvte "Show which grants hold the committed tokens" | 57,233 tokens
 - 2026-12-02 20:40 UTC | "Exploration: proposed showing what the tokens bought (gr_9rd03fus6j)" ([dc_c5496j6uzk](../../report/2026-12/2026-12-02-exploration-proposed-showing-what-the-tokens-bough-496j6uzk.md)) | proposed gr_9rd03fus6j "Show what the tokens bought" | 64,615 tokens
 - 2026-11-25 00:03 UTC | "Exploration: proposed downloading the Bank ledger as CSV (gr_igal9x7xnx)" ([dc_c7gkrzyudx](../../report/2026-11/2026-11-25-exploration-proposed-downloading-the-bank-ledger-a-gkrzyudx.md)) | proposed gr_igal9x7xnx "Download the Bank ledger as CSV" | 65,884 tokens

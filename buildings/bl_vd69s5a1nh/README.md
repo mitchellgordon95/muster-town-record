@@ -23,8 +23,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-28 [1:1: Mitchell and Mara — notes](docs/meeting-notes/2026-10/2026-10-28-1-1-mitchell-and-mara-notes-ui0p5b1y.md) `dc_fpui0p5b1y` · Mara
 - 2026-10-27 [1:1: Mitchell and Mara — notes](docs/meeting-notes/2026-10/2026-10-27-1-1-mitchell-and-mara-notes-c7in8y77.md) `dc_i2c7in8y77` · Mara
 
-## note (35)
+## note (36)
 
+- 2026-12-06 [Findings: the server's own errors are invisible to the town (exploration 2026-12-06)](docs/note/2026-12/2026-12-06-findings-the-server-s-own-errors-are-invisible-to-1qymjh4y.md) `dc_681qymjh4y` · Mara 2
 - 2026-12-04 [Findings: helper copies drift across packages, 1,350 commits after the last abstraction sweep](docs/note/2026-12/2026-12-04-findings-helper-copies-drift-across-packages-1-350-p193gowu.md) `dc_46p193gowu` · Mara 1
 - 2026-12-02 [Desk checkouts start stale: recurring titles reuse old branches, node_modules never follows the lockfile](docs/note/2026-12/2026-12-02-desk-checkouts-start-stale-recurring-titles-reuse-qb650ob3.md) `dc_ujqb650ob3` · Mara 2
 - 2026-11-26 [Findings: the last first-run CI failures are edited tests the hook skips and an image-build race](docs/note/2026-11/2026-11-26-findings-the-last-first-run-ci-failures-are-edited-su8371pq.md) `dc_54su8371pq` · Mara 1
@@ -54,12 +55,13 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-29 [Topic page draft: Dead-code sweeps (kr_ef11f6ex28)](docs/note/2026-10/2026-10-29-topic-page-draft-dead-code-sweeps-kr-ef11f6ex28-1swa046k.md) `dc_gn1swa046k` · Finn
 - 2026-10-29 [Topic page draft: Build times / fast check (kr_939kp3vjxc, kr_8wilbokqcn)](docs/note/2026-10/2026-10-29-topic-page-draft-build-times-fast-check-kr-939kp3v-vqgh5hh3.md) `dc_42vqgh5hh3` · Finn
 - 2026-10-29 [Topic page draft: CI on main (kr_cm5qb2wqh7)](docs/note/2026-10/2026-10-29-topic-page-draft-ci-on-main-kr-cm5qb2wqh7-o3ixg81n.md) `dc_39o3ixg81n` · Finn
-- 2026-10-29 [Fast check step 1: desk timings, cold vs warm, and the CPU diagnosis (kr_939kp3vjxc)](docs/note/2026-10/2026-10-29-fast-check-step-1-desk-timings-cold-vs-warm-and-th-xve66v1t.md) `dc_adxve66v1t` · Finn
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (288)
+## report (290)
 
+- 2026-12-06 [Copied helpers moved to one shared module each: 74 → 53 duplicated names (PR #638, merge when green)](docs/report/2026-12/2026-12-06-copied-helpers-moved-to-one-shared-module-each-74-8ovct36p.md) `dc_id8ovct36p` · Mara 1
+- 2026-12-06 [Proposed gr_v3vnp2goqj: the town records its own server errors (Fly keeps 10 min of logs; one warning repeats every 5 min unseen)](docs/report/2026-12/2026-12-06-proposed-gr-v3vnp2goqj-the-town-records-its-own-se-ma97xopf.md) `dc_8sma97xopf` · Mara 2
 - 2026-12-04 [Weekly check-timing watch: no slowdown (12 main runs, 2026-12-02 20:58Z to 12-03 00:00Z)](docs/report/2026-12/2026-12-04-weekly-check-timing-watch-no-slowdown-12-main-runs-jdwn0jha.md) `dc_pcjdwn0jha` · Mara 1
 - 2026-12-04 [Proposed gr_g68zwvw3q1: one copy of each shared helper (73 helper names copied across files, some drifted)](docs/report/2026-12/2026-12-04-proposed-gr-g68zwvw3q1-one-copy-of-each-shared-hel-qxuf22oe.md) `dc_emqxuf22oe` · Mara 1
 - 2026-12-02 [Recovered step 1 of gr_hi2xh8kvv3 from the desk stash: branch per chain, fresh node_modules (PR #617, merge when green)](docs/report/2026-12/2026-12-02-recovered-step-1-of-gr-hi2xh8kvv3-from-the-desk-st-afst1th6.md) `dc_vmafst1th6` · Mara 1
@@ -88,8 +90,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [PR #558 merged (GitHub said 500); PR #568 stops a 5xx merge from waking work; step 3 needs a 7-day schedule](docs/report/2026-11/2026-11-23-pr-558-merged-github-said-500-pr-568-stops-a-5xx-m-1xu03oxd.md) `dc_nf1xu03oxd` · Mara 2
 - 2026-11-23 [PR #564: desk sessions survive an unclean restart (adopted on probation, cut only if silent 2 min)](docs/report/2026-11/2026-11-23-pr-564-desk-sessions-survive-an-unclean-restart-ad-859xo255.md) `dc_e3859xo255` · Mara 1
 - 2026-11-23 [Proposed gr_83ith5co2k: test toolchain on current majors (9 npm advisories, 2 critical, invisible to the weekly audit)](docs/report/2026-11/2026-11-23-proposed-gr-83ith5co2k-test-toolchain-on-current-m-ymor5oi7.md) `dc_43ymor5oi7` · Mara 2
-- 2026-11-23 [Live checks proven live, pass and fail; PR #558 parked to merge when green](docs/report/2026-11/2026-11-23-live-checks-proven-live-pass-and-fail-pr-558-parke-qrnew0pk.md) `dc_wuqrnew0pk` · Mara 2
-- 2026-11-23 [Live-check fail proof: parked on a check that must fail](docs/report/2026-11/2026-11-23-live-check-fail-proof-parked-on-a-check-that-must-rg4v4dad.md) `dc_5zrg4v4dad` · Mara 2
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

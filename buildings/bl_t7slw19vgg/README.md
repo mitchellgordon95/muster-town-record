@@ -51,8 +51,10 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-31 [Findings: the agents' activity bubbles on the map are cut off at the screen edge and show raw shell commands](docs/note/2026-10/2026-10-31-findings-the-agents-activity-bubbles-on-the-map-ar-vjogelnw.md) `dc_ycvjogelnw` · Teo 1
 - 2026-10-31 [Findings: 61% of recent town docs show ids nobody can click (as_, mt_, kr_, ag_…)](docs/note/2026-10/2026-10-31-findings-61-of-recent-town-docs-show-ids-nobody-ca-69jtwr1i.md) `dc_q669jtwr1i` · Teo 1
 
-## report (285)
+## report (287)
 
+- 2026-12-06 [Research recordings: 30-day retention, admin Delete, docs; live 403 and no-recording-on-plain-visit checked. PR #636 parked; no live session exists yet](docs/report/2026-12/2026-12-06-research-recordings-30-day-retention-admin-delete-jifc1kqc.md) `dc_8xjifc1kqc` · Teo 1
+- 2026-12-06 [PR #627 conflict with main resolved (mock server: research + voice methods); parked to merge again](docs/report/2026-12/2026-12-06-pr-627-conflict-with-main-resolved-mock-server-res-ktrmqft0.md) `dc_ifktrmqft0` · Teo 1
 - 2026-12-06 [Planner's card offers Talk to Planner again; Goal tree's Planner button stands out. PR #630 parked to merge](docs/report/2026-12/2026-12-06-planner-s-card-offers-talk-to-planner-again-goal-t-l7c4lxh1.md) `dc_81l7c4lxh1` · Teo 1
 - 2026-12-03 [Exploration: every building's Goals tab fails the disclosure bar (7 of 7); proposed gr_2ph41ceshe (240k)](docs/report/2026-12/2026-12-03-exploration-every-building-s-goals-tab-fails-the-d-925be47r.md) `dc_mj925be47r` · Teo 1
 - 2026-12-02 [What shipped sheet: the Goal filter caused the sideways scrollbar; fixed in PR #629, parked to merge](docs/report/2026-12/2026-12-02-what-shipped-sheet-the-goal-filter-caused-the-side-5vebwop6.md) `dc_7v5vebwop6` · Teo 1
@@ -81,8 +83,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-23 [Grant, key result and goal ids read as names: PR #569, parked to merge when green](docs/report/2026-11/2026-11-23-grant-key-result-and-goal-ids-read-as-names-pr-569-xd78j6rv.md) `dc_2hxd78j6rv` · Teo 1
 - 2026-11-23 [Closed-grant census live: all three key results hold; fold for pictured shipped blocks in PR #566, parked to merge](docs/report/2026-11/2026-11-23-closed-grant-census-live-all-three-key-results-hol-lpehhel4.md) `dc_07lpehhel4` · Teo 2
 - 2026-11-23 [Bash tool lines name the file or search term: PR #563, parked to merge when green](docs/report/2026-11/2026-11-23-bash-tool-lines-name-the-file-or-search-term-pr-56-h1r9vo1d.md) `dc_28h1r9vo1d` · Teo 1
-- 2026-11-23 [Exploration: one id in six in reports opens nothing and grant ids read raw; proposed gr_4upa0og9zc (350k)](docs/report/2026-11/2026-11-23-exploration-one-id-in-six-in-reports-opens-nothing-mnkz0tlp.md) `dc_clmnkz0tlp` · Teo 2
-- 2026-11-22 [Closed-grant census row merged (PR #551); parked until #549 is live for the five-grant check](docs/report/2026-11/2026-11-22-closed-grant-census-row-merged-pr-551-parked-until-0jjk3yfh.md) `dc_f20jjk3yfh` · Teo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

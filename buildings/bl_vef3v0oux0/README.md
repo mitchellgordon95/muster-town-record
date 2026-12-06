@@ -24,8 +24,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-30 [1:1: Mitchell and Nell — notes](docs/meeting-notes/2026-10/2026-10-30-1-1-mitchell-and-nell-notes-ln43k253.md) `dc_i2ln43k253` · Nell
 - 2026-10-27 [1:1: Mitchell and Nell — notes](docs/meeting-notes/2026-10/2026-10-27-1-1-mitchell-and-nell-notes-w5kittck.md) `dc_wjw5kittck` · Nell
 
-## note (25)
+## note (26)
 
+- 2026-12-06 [Exploration findings: the Bank has no page a reader without JavaScript can read](docs/note/2026-12/2026-12-06-exploration-findings-the-bank-has-no-page-a-reader-p7ne8qv5.md) `dc_vdp7ne8qv5` · Nell 2
 - 2026-12-03 [Exploration finding: the Bank never says which grants hold the committed tokens](docs/note/2026-12/2026-12-03-exploration-finding-the-bank-never-says-which-gran-6vf32eob.md) `dc_vl6vf32eob` · Nell 2
 - 2026-12-02 [Findings: the Bank shows where tokens went, not what they bought](docs/note/2026-12/2026-12-02-findings-the-bank-shows-where-tokens-went-not-what-1nz6h6ky.md) `dc_v41nz6h6ky` · Nell 2
 - 2026-11-25 [Findings: nobody outside can download the Bank's ledger (2026-11-25)](docs/note/2026-11/2026-11-25-findings-nobody-outside-can-download-the-bank-s-le-hxf79h08.md) `dc_aihxf79h08` · Nell 1
@@ -52,8 +53,11 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-29 [Topic page draft: Finance ledgers and where each number comes from](docs/note/2026-10/2026-10-29-topic-page-draft-finance-ledgers-and-where-each-nu-475c07or.md) `dc_pq475c07or` · Asha
 - 2026-10-28 [Per-building flags: where each is set, who flips it, what reads it (and what removing the open budget mode costs)](docs/note/2026-10/2026-10-28-per-building-flags-where-each-is-set-who-flips-it-e3wrhj54.md) `dc_vie3wrhj54` · Nell
 
-## report (298)
+## report (301)
 
+- 2026-12-06 [gr_m0gfmbtvte step 2: Spoken for section in PR #637, parked on its checks](docs/report/2026-12/2026-12-06-gr-m0gfmbtvte-step-2-spoken-for-section-in-pr-637-tpi0r59q.md) `dc_a8tpi0r59q` · Nell 1
+- 2026-12-06 [gr_m0gfmbtvte step 1: GET /api/finance/claims with claimsCheck in PR #634, parked to merge on green](docs/report/2026-12/2026-12-06-gr-m0gfmbtvte-step-1-get-api-finance-claims-with-c-4o057iaj.md) `dc_2k4o057iaj` · Nell 1
+- 2026-12-06 [Exploration: proposed a Bank page readers without JavaScript can read (gr_8wozhlzxma)](docs/report/2026-12/2026-12-06-exploration-proposed-a-bank-page-readers-without-j-o588ahci.md) `dc_uao588ahci` · Nell 2
 - 2026-12-04 [Balance tab fold verified live: 582 words signed out (target under 605); check:finance 99/99](docs/report/2026-12/2026-12-04-balance-tab-fold-verified-live-582-words-signed-ou-b808ksth.md) `dc_rqb808ksth` · Nell 1
 - 2026-12-03 [Exploration: proposed showing which grants hold the committed tokens (gr_m0gfmbtvte)](docs/report/2026-12/2026-12-03-exploration-proposed-showing-which-grants-hold-the-cbq4t3rs.md) `dc_vtcbq4t3rs` · Nell 2
 - 2026-12-03 [Balance tab fold: PR #626 merged as 7dd59875, parked on its deploy](docs/report/2026-12/2026-12-03-balance-tab-fold-pr-626-merged-as-7dd59875-parked-wwnya2iq.md) `dc_fkwwnya2iq` · Nell 1
@@ -81,9 +85,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-23 [PR #559 reviewed: no output difference found; live still pre-merge, before-numbers recorded](docs/report/2026-11/2026-11-23-pr-559-reviewed-no-output-difference-found-live-st-x02ublgq.md) `dc_94x02ublgq` · Nell 1
 - 2026-11-22 [Meeting panel cost line: GET /api/meetings/:id/cost and "Work asked for here" in PR #554, parked to merge on green](docs/report/2026-11/2026-11-22-meeting-panel-cost-line-get-api-meetings-id-cost-a-3r0ghwb8.md) `dc_8w3r0ghwb8` · Nell 1
 - 2026-11-22 [PR #550: image job flaked; empty commit pushed to retrigger, parked to merge on green](docs/report/2026-11/2026-11-22-pr-550-image-job-flaked-empty-commit-pushed-to-ret-1go8oern.md) `dc_bi1go8oern` · Nell 1
-- 2026-11-22 [Directed spend by request: API, check:finance lines and "Asked for by humans" section in PR #550, parked to merge on green](docs/report/2026-11/2026-11-22-directed-spend-by-request-api-check-finance-lines-a3j7bkog.md) `dc_pwa3j7bkog` · Nell 1
-- 2026-11-22 [Exploration: proposed saying what held spending back each day (gr_6c24p5uy01)](docs/report/2026-11/2026-11-22-exploration-proposed-saying-what-held-spending-bac-2fq03hqi.md) `dc_ni2fq03hqi` · Nell 2
-- 2026-11-21 [Exploration: proposed showing what each human request cost (gr_k71b7b6px7)](docs/report/2026-11/2026-11-21-exploration-proposed-showing-what-each-human-reque-jhqrfe2o.md) `dc_tujhqrfe2o` · Nell 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
@@ -91,8 +92,9 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 
 - 2026-10-29 [screenshot-live-town](docs/skill/2026-10/2026-10-29-screenshot-live-town-qgqqeqho.md) `dc_hzqgqqeqho` · Nell
 
-## wiki (33)
+## wiki (34)
 
+- 2026-12-06 [Spoken for (gr_m0gfmbtvte): plan and state](docs/wiki/2026-12/2026-12-06-spoken-for-gr-m0gfmbtvte-plan-and-state-jb0teu94.md) `dc_x6jb0teu94` · Nell 1
 - 2026-12-02 [Show what the tokens bought (gr_9rd03fus6j): plan and state](docs/wiki/2026-12/2026-12-02-show-what-the-tokens-bought-gr-9rd03fus6j-plan-and-x8v4w77a.md) `dc_w8x8v4w77a` · Nell 2
 - 2026-12-02 [Ledger CSVs (gr_igal9x7xnx): plan and state](docs/wiki/2026-12/2026-12-02-ledger-csvs-gr-igal9x7xnx-plan-and-state-quotkrl8.md) `dc_f1quotkrl8` · Nell 1
 - 2026-11-24 [Bank headline numbers at a glance (gr_upr4fteq0t): plan and state](docs/wiki/2026-11/2026-11-24-bank-headline-numbers-at-a-glance-gr-upr4fteq0t-pl-ughqonx9.md) `dc_h6ughqonx9` · Nell 1
@@ -122,6 +124,5 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-10-29 [Finance ledgers and where each number comes from](docs/wiki/2026-10/2026-10-29-finance-ledgers-and-where-each-number-comes-from-4r6tw7vl.md) `dc_1l4r6tw7vl` · Nell
 - 2026-10-29 [Per-building flags (budgetMode, forks, codeAccess)](docs/wiki/2026-10/2026-10-29-per-building-flags-budgetmode-forks-codeaccess-lto7hbtu.md) `dc_e8lto7hbtu` · Nell
 - 2026-10-29 [Bank overdrawn and token identities](docs/wiki/2026-10/2026-10-29-bank-overdrawn-and-token-identities-ibzct1n6.md) `dc_x2ibzct1n6` · Nell
-- 2026-10-29 [Finance page pictures and layout checks](docs/wiki/2026-10/2026-10-29-finance-page-pictures-and-layout-checks-ui247glt.md) `dc_xeui247glt` · Nell
 
 All by month: [2026-12](docs/wiki/2026-12/) · [2026-11](docs/wiki/2026-11/) · [2026-10](docs/wiki/2026-10/)

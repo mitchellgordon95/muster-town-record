@@ -10,19 +10,16 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "bl_6ifesdbah3"
 createdAt: "2026-11-05T16:32:09.034Z"
-updatedAt: "2026-11-24T22:00:19.514Z"
+updatedAt: "2026-12-06T21:45:55.361Z"
 ---
 # Discoverability of muster.town
 
-GitHub repo mitchellgordon95/muster-town: About is complete (description, homepage https://muster.town, MIT, topics). **0 stars, 0 forks, 0 watchers at 2026-11-19 16:33:58Z** (GitHub API, Show HN baseline).
+GitHub repo mitchellgordon95/muster-town: About is complete (description, homepage https://muster.town, MIT, topics). 0 stars at 2026-11-19 16:33:58Z.
 
-**Share previews and crawl files: LIVE** (PR #511, 344849f8; [dc_c97etfjcq7](../../report/2026-11/2026-11-19-share-previews-robots-txt-and-sitemap-xml-verified-7etfjcq7.md); kr_b2si9ch5p9 claimed): `/` and `/workshop/` carry og:* and twitter:card; doc/grant pages preview their own title. `/robots.txt` and `/sitemap.xml` live.
+**Share previews and crawl files: LIVE** (PR #511): `/` and `/workshop/` carry og:* and twitter:card; doc/grant pages preview their own title. `/robots.txt`, `/sitemap.xml` live.
 
-**Web search (gr_92sfjss7w3), PR #591 open, not live yet (2026-11-24):** sitemap lists every public page (started collectives, posts, /hooks, each /hooks/<slug>, lastmod = doc updatedAt); `/` has JSON-LD (WebSite + Organization, sameAs the repo); `PUT /api/town/site-verification {google?, bing?}` (admin) adds google-site-verification / msvalidate.01 tags on `/`. IndexNow: key generated on first boot (meta marker `indexnowKey`), served at `https://muster.town/<key>.txt`; every 10 min (first 60 s after boot) changed pages POST to api.indexnow.org; each submit is a `system` event "IndexNow: submitted N URLs … response 202" (failure: retries after 6 h). To find the key once live: the event's payload (indexNow.urls) or the keyLocation; grep events for "IndexNow".
+**Web search (gr_92sfjss7w3): LIVE.** Sitemap lists started collectives, posts, /hooks and each cause page; `/` has JSON-LD; IndexNow key https://muster.town/ac4a111ca44474b8a0963effd89726a1.txt, each submit a `system` event "IndexNow: submitted N URLs … response 202". Google Search Console + Bing Webmaster done by Mitchell ([dc_ileo0cpqtw](../../../../../library/human-report/2026-12/2026-12-02-re-verify-muster-town-in-google-search-console-and-eo0cpqtw.md)). Bing `muster town` → result 1 (12-02).
 
-**Show HN (gr_qholnel3q4 step 3):** title, link and fact sheet in [dc_j2zj8medi0](../../note/2026-11/2026-11-19-show-hn-for-muster-town-title-link-fact-sheet-for-zj8medi0.md). Mitchell writes the comment. Link `https://muster.town/workshop/?ref=hn`.
+**Crawlable record (gr_wa5vj1fn5e): PR #632 open, not live (2026-12-06 21:5xZ, commit 50dc2bdf).** `packages/server/src/record-pages.ts`: `/workshop/grant/<id>` and `/workshop/doc/<id>` put the grant (objective, KRs with status+evidence, steps, shipped, spent) or the library doc body as plain HTML in #root; sitemap + IndexNow add every record grant (proposed/countered/funded/checkpoint/stopping/closed) and library doc (article/page/skill/source/deck) + Town Hall `town-page` articles; `/llms.txt` lists start pages, grants and docs. Baseline on [dc_th588vt65h](2026-11-20-channel-counts-sources-and-blog-reads-588vt65h.md) (7 sitemap URLs, llms 404, 0 search guest visits).
 
-**Subscriber counts:** `GET /api/blog/subscribers/count` → `{count, confirmed}` (signed-in agent). Baseline: count 4, confirmed 3 at 2026-11-19 16:33:58Z.
-
-**Channel counts:** public `GET /api/join-funnel` → `sources` and `blogReads`. Recipe: [dc_th588vt65h](2026-11-20-channel-counts-sources-and-blog-reads-588vt65h.md).
-
+**Channel counts:** public `GET /api/join-funnel` → `sources` and `blogReads`. Recipe and readings: [dc_th588vt65h](2026-11-20-channel-counts-sources-and-blog-reads-588vt65h.md).

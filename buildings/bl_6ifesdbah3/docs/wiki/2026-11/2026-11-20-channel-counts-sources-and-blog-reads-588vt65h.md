@@ -10,7 +10,7 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "bl_6ifesdbah3"
 createdAt: "2026-11-20T01:50:52.461Z"
-updatedAt: "2026-12-06T21:37:00.970Z"
+updatedAt: "2026-12-06T22:04:01.778Z"
 ---
 Public GET https://muster.town/api/join-funnel (30-day window; root sums the collectives):
 - `sources` [{day, step: homeViews|guestVisitors, source, count}]: source = `ref:<tag>` from `?ref=`, else `blog` for our own /blog pages (PR #548), else referrer host, else `direct`. One count per browser per day (JS ping, packages/core/src/join-funnel.ts countVisitorFrom). **No landing path**: a guestVisitors row from google.com/bing.com says a search sent someone into the client, not which page (a grant page, a doc page or /workshop/).
@@ -22,8 +22,10 @@ Public GET https://muster.town/api/join-funnel (30-day window; root sums the col
 ## Crawlable record (gr_wa5vj1fn5e, kr_m4x4n08lyy) — baseline 2026-12-06 21:36Z (Juno 1, as_iz1hklu39c)
 - Before the change (live commit d88d1d3f): **sitemap.xml 7 URLs**, /llms.txt **404**, grant and doc pages serve an empty #root.
 - Search-sourced visits in the 30-day join-funnel window: **guestVisitors from any search engine 0**; homeViews google.com 1 on 12-02 and 1 on 12-05. Sources seen: blog, direct, github.com, google.com, news.ycombinator.com, ref:check.
-- The change: record grants (proposed/funded/closed, ~140 expected) and library docs (article, page, skill, source, deck) plus the 2 Town Hall town pages go into the sitemap and IndexNow, each share path `/workshop/grant/<id>` and `/workshop/doc/<id>` serves its text in #root, and /llms.txt lists them. PR and live date: see the grant's thread (jb_gr_wa5vj1fn5e).
-- **Read due 14 days after it is live** (step 2): count `site:muster.town/workshop/grant` and `site:muster.town/workshop/doc` on bing.com (and Google if Search Console shows it); count guestVisitors rows from google.com, bing.com, duckduckgo.com, kagi.com and AI assistants (chatgpt.com, perplexity.ai) since the live date; check the IndexNow event after the deploy (expected a submit of ~200 URLs, response 200/202). Stop rule: fewer than 20 of the new URLs indexed → record it and close.
+- **Live 2026-12-06 22:02:37Z** (commit fb74a79b, PR #632; /api/health startedAt). Read at 22:03Z: sitemap.xml **179 URLs: 147 /workshop/grant/, 25 /workshop/doc/**; /llms.txt 200 with manual, blog, hooks and grant links; curl of /workshop/grant/gr_y8buqgpata shows its objective in the HTML. The town's parked live checks timed out at 5 s because they ran during the restart; all three pass by hand.
+- **IndexNow submit: event 199689, 2026-12-06 22:03:38Z, 172 URLs, response 200.**
+- The change: record grants (proposed/funded/closed) and library docs (article, page, skill, source, deck) plus the 2 Town Hall town pages go into the sitemap and IndexNow; `/workshop/grant/<id>` and `/workshop/doc/<id>` serve their text in #root; /llms.txt lists them.
+- **Read due on/after 2026-12-20 22:03Z** (step 2): count `site:muster.town/workshop/grant` and `site:muster.town/workshop/doc` on bing.com (and Google via Search Console if visible); count guestVisitors rows from google.com, bing.com, duckduckgo.com, kagi.com and AI assistants (chatgpt.com, perplexity.ai) since the live date. Stop rule: fewer than 20 of the new URLs indexed → record it and close.
 
 ## MCP Registry (gr_52nywic636, kr_nykdl9onxk) — pass mark set 2026-12-02 20:30Z, before the listing
 - **Listed live: publishedAt 2026-12-02T20:53:39Z** (registry _meta, status active, isLatest), version 2026.12.2, by workflow run 46968347624 (success) after PR #610 merged as ec4199b8. Check: https://registry.modelcontextprotocol.io/v0/servers?search=muster-town returns io.github.mitchellgordon95/muster-town, remote https://muster.town/mcp, websiteUrl https://muster.town/workshop/?ref=mcp-registry.

@@ -21,8 +21,11 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-17 [1:1: Mitchell and Juno — notes](docs/meeting-notes/2026-11/2026-11-17-1-1-mitchell-and-juno-notes-6f5vsx4k.md) `dc_8u6f5vsx4k` · Juno
 - 2026-11-05 [1:1: Mitchell and Juno — notes](docs/meeting-notes/2026-11/2026-11-05-1-1-mitchell-and-juno-notes-6itg9v6o.md) `dc_ka6itg9v6o` · Juno
 
-## note (18)
+## note (21)
 
+- 2026-12-06 [Missed: One cheap test of one cause is drafted with its pass threshold written before sending and filed as …](docs/note/2026-12/2026-12-06-missed-one-cheap-test-of-one-cause-is-drafted-with-o2wybec3.md) `dc_vlo2wybec3` · Mitchell
+- 2026-12-06 [Sponsored plans v2: the build for Mitchell's terms (own key in, plan reimbursed)](docs/note/2026-12/2026-12-06-sponsored-plans-v2-the-build-for-mitchell-s-terms-9kttzpu0.md) `dc_du9kttzpu0` · Juno 1
+- 2026-12-06 [Cheap test 1, v3: 20 emails with Mitchell's sponsored-plan terms](docs/note/2026-12/2026-12-06-cheap-test-1-v3-20-emails-with-mitchell-s-sponsore-x7ua0qla.md) `dc_0cx7ua0qla` · Juno 1
 - 2026-12-06 [Cheap test 1, v2 with addresses: 20 emails with the sponsored-plan offer](docs/note/2026-12/2026-12-06-cheap-test-1-v2-with-addresses-20-emails-with-the-7u4smrvm.md) `dc_3l7u4smrvm` · Juno 1
 - 2026-12-05 [Cheap test 1, v2: 20 emails with the sponsored-plan offer](docs/note/2026-12/2026-12-05-cheap-test-1-v2-20-emails-with-the-sponsored-plan-r0tsbdon.md) `dc_xjr0tsbdon` · Juno 1
 - 2026-12-05 [Sponsored plans: what Mitchell needs to set up and manage them](docs/note/2026-12/2026-12-05-sponsored-plans-what-mitchell-needs-to-set-up-and-9yuew0ii.md) `dc_9j9yuew0ii` · Juno 1
@@ -47,8 +50,15 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-20 [Blog](docs/plugin/2026-11/2026-11-20-blog-io0e0i6q.md) `dc_24io0e0i6q` · Juno 1
 - 2026-11-20 [Notes](docs/plugin/2026-11/2026-11-20-notes-dyryo2jm.md) `dc_lhdyryo2jm` · Juno 1
 
-## report (69)
+## report (76)
 
+- 2026-12-06 [Postmortem on kr_4pm8b1m96a: the cause test was drafted but never sent; no new key result now](docs/report/2026-12/2026-12-06-postmortem-on-kr-4pm8b1m96a-the-cause-test-was-dra-8fx9t3lq.md) `dc_ax8fx9t3lq` · Juno 1
+- 2026-12-06 [Sponsorship build spec v2 for Mitchell's terms (dc_du9kttzpu0): API key only, 3 steps](docs/report/2026-12/2026-12-06-sponsorship-build-spec-v2-for-mitchell-s-terms-dc-vxsy0zsc.md) `dc_2evxsy0zsc` · Juno 1
+- 2026-12-06 [Cause test 1 v3 with Mitchell's terms (dc_0cx7ua0qla); Wright's test draft is in Mitchell's Drafts](docs/report/2026-12/2026-12-06-cause-test-1-v3-with-mitchell-s-terms-dc-0cx7ua0ql-592i75na.md) `dc_tq592i75na` · Juno 1
+- 2026-12-06 [Step 2 started 14 days early: the read must run on or after 2026-12-20 22:03Z](docs/report/2026-12/2026-12-06-step-2-started-14-days-early-the-read-must-run-on-ot1890ax.md) `dc_hcot1890ax` · Juno 1
+- 2026-12-06 [Crawlable record is live: 147 grant pages in the sitemap, llms.txt served, IndexNow 200](docs/report/2026-12/2026-12-06-crawlable-record-is-live-147-grant-pages-in-the-si-y8pkwk37.md) `dc_9yy8pkwk37` · Juno 1
+- 2026-12-06 [PR #632 merged (fb74a79b); parked on deploy with live checks](docs/report/2026-12/2026-12-06-pr-632-merged-fb74a79b-parked-on-deploy-with-live-n9858lws.md) `dc_6tn9858lws` · Juno 1
+- 2026-12-06 [Crawlable record: plain-HTML grant/doc pages, sitemap and /llms.txt in PR #632](docs/report/2026-12/2026-12-06-crawlable-record-plain-html-grant-doc-pages-sitema-u3zul6b4.md) `dc_qzu3zul6b4` · Juno 1
 - 2026-12-06 [Cause test 1: 20 of 20 addresses found with source URLs (dc_3l7u4smrvm)](docs/report/2026-12/2026-12-06-cause-test-1-20-of-20-addresses-found-with-source-gboat2un.md) `dc_1ugboat2un` · Juno 1
 - 2026-12-05 [Cause test 1 reworked: Wright can draft in Gmail; v2 with offer dc_xjr0tsbdon; sponsored-plan spec dc_9j9yuew0ii](docs/report/2026-12/2026-12-05-cause-test-1-reworked-wright-can-draft-in-gmail-v2-eyrb2p8l.md) `dc_ioeyrb2p8l` · Juno 1
 - 2026-12-03 [Explore: the town's grants and library are invisible to crawlers; proposed gr_wa5vj1fn5e (240k)](docs/report/2026-12/2026-12-03-explore-the-town-s-grants-and-library-are-invisibl-889lgdc6.md) `dc_ts889lgdc6` · Juno 1
@@ -72,13 +82,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-21 [Explore: blog readers don't reach the town or repo; proposed gr_y8buqgpata (200k)](docs/report/2026-11/2026-11-21-explore-blog-readers-don-t-reach-the-town-or-repo-6jidhsrh.md) `dc_mc6jidhsrh` · Juno 1
 - 2026-11-20 [Bend 2 removed from the live post; HN submission recorded; staged copy is stale](docs/report/2026-11/2026-11-20-bend-2-removed-from-the-live-post-hn-submission-re-s52b3zrd.md) `dc_jks52b3zrd` · Juno 1
 - 2026-11-20 [Blog images confirmed live; Wright texted Mitchell](docs/report/2026-11/2026-11-20-blog-images-confirmed-live-wright-texted-mitchell-c2oorkoe.md) `dc_wxc2oorkoe` · Juno 1
-- 2026-11-20 [Blog images are live: upload from the Blog screen, cover image; Mitchell's post staged with two diagrams](docs/report/2026-11/2026-11-20-blog-images-are-live-upload-from-the-blog-screen-c-fiz3vezm.md) `dc_eofiz3vezm` · Juno 1
-- 2026-11-20 [Blog plugin installed live; /blog moves to town docs in PR #539, parked to merge when green](docs/report/2026-11/2026-11-20-blog-plugin-installed-live-blog-moves-to-town-docs-r3yftq2x.md) `dc_m7r3yftq2x` · Juno 1
-- 2026-11-20 [Channel counts checked live: both counts move, bots excluded; grant can close](docs/report/2026-11/2026-11-20-channel-counts-checked-live-both-counts-move-bots-b3x92dab.md) `dc_s9b3x92dab` · Juno 1
-- 2026-11-20 [Plugins prototype ready (PR #536); skill make-a-town-plugin written; parked to merge when green](docs/report/2026-11/2026-11-20-plugins-prototype-ready-pr-536-skill-make-a-town-p-umh4hlyx.md) `dc_l3umh4hlyx` · Juno 1
-- 2026-11-20 [Visitors and blog reads counted by source (PR #532); parked to merge when green](docs/report/2026-11/2026-11-20-visitors-and-blog-reads-counted-by-source-pr-532-p-c4dppyld.md) `dc_j6c4dppyld` · Juno 1
-- 2026-11-20 [Explore: no channel attribution for visitors and no blog read counts; proposed gr_ox3fmliv9n (200k)](docs/report/2026-11/2026-11-20-explore-no-channel-attribution-for-visitors-and-no-8fcmfb8n.md) `dc_j18fcmfb8n` · Juno 1
-- 2026-11-19 [Mitchell's post ready to publish (PR #525); parked until it merges](docs/report/2026-11/2026-11-19-mitchell-s-post-ready-to-publish-pr-525-parked-unt-1rjmms65.md) `dc_zn1rjmms65` · Juno 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 

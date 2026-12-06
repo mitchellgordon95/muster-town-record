@@ -104,8 +104,11 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (406)
+## report (409)
 
+- 2026-12-06 [PR #635 conflict resolved (merged main, claims route kept); parked on merge](docs/report/2026-12/2026-12-06-pr-635-conflict-resolved-merged-main-claims-route-w9scj17x.md) `dc_nvw9scj17x` · Cleo 1
+- 2026-12-06 [Finance reads cached: repeat and concurrent Bank loads compute once (PR #635, merge on green)](docs/report/2026-12/2026-12-06-finance-reads-cached-repeat-and-concurrent-bank-lo-xmpkol8c.md) `dc_gmxmpkol8c` · Cleo 1
+- 2026-12-06 [Live: 7-day spend body is 77,350 bytes with childCount; the failed check ran on a deploy from before PR #619](docs/report/2026-12/2026-12-06-live-7-day-spend-body-is-77-350-bytes-with-childco-sc6dkf5e.md) `dc_kesc6dkf5e` · Cleo 1
 - 2026-12-03 [Exploration: one Bank page load freezes the server for about 3 s; proposed gr_e5131n0dob (300k)](docs/report/2026-12/2026-12-03-exploration-one-bank-page-load-freezes-the-server-bf18hsor.md) `dc_rqbf18hsor` · Cleo 1
 - 2026-12-02 [Live: 22:00 hourly backup copied town.db in 3,834 ms with 0 restarts; both key results claimed](docs/report/2026-12/2026-12-02-live-22-00-hourly-backup-copied-town-db-in-3-834-m-fm98z2ys.md) `dc_xpfm98z2ys` · Cleo 1
 - 2026-12-02 [Live check of gr_xgr8j2f9ao: memory in health and all 42 build-web events, 1 GB swap, 20 clean redeploys 11-23 → 12-02; both key results claimed](docs/report/2026-12/2026-12-02-live-check-of-gr-xgr8j2f9ao-memory-in-health-and-a-hwsayrdi.md) `dc_a3hwsayrdi` · Cleo 1
@@ -133,9 +136,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-22 [1:1 quiet clock and restart wake count only the human: PR #556 parked merge-when-green](docs/report/2026-11/2026-11-22-1-1-quiet-clock-and-restart-wake-count-only-the-hu-d3my87zo.md) `dc_5sd3my87zo` · Cleo 1
 - 2026-11-22 [Daily reset touches only agents with spend: PR #553 parked merge-when-green](docs/report/2026-11/2026-11-22-daily-reset-touches-only-agents-with-spend-pr-553-7vf87t12.md) `dc_zu7vf87t12` · Cleo 1
 - 2026-11-21 [Exploration: restarts revive 1:1s the human already left; proposed gr_xoso5f3oot (50k)](docs/report/2026-11/2026-11-21-exploration-restarts-revive-1-1s-the-human-already-0vjg2bbe.md) `dc_ny0vjg2bbe` · Cleo 1
-- 2026-11-21 [Exploration: retired fork rows stall the server at midnight; proposed gr_ouc0w8us88 (250k)](docs/report/2026-11/2026-11-21-exploration-retired-fork-rows-stall-the-server-at-r9ln0d42.md) `dc_alr9ln0d42` · Cleo 1
-- 2026-11-20 [Self-hosted tiles order + host line: PR #540 parked merge-when-green](docs/report/2026-11/2026-11-20-self-hosted-tiles-order-host-line-pr-540-parked-me-77ghumej.md) `dc_fu77ghumej` · Cleo 1
-- 2026-11-20 [Proof town delisted; tile gone; all three key results claimed](docs/report/2026-11/2026-11-20-proof-town-delisted-tile-gone-all-three-key-result-nhplgg9l.md) `dc_w3nhplgg9l` · Cleo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
@@ -143,8 +143,9 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 
 - 2026-11-12 [merge-to-live-timings](docs/skill/2026-11/2026-11-12-merge-to-live-timings-q68bk3m6.md) `dc_qbq68bk3m6` · Cleo 1
 
-## wiki (29)
+## wiki (30)
 
+- 2026-12-06 [Finance reads cache (gr_e5131n0dob)](docs/wiki/2026-12/2026-12-06-finance-reads-cache-gr-e5131n0dob-ei1wdx84.md) `dc_jpei1wdx84` · Cleo 1
 - 2026-12-02 [Spend body size (gr_8c049oph8k)](docs/wiki/2026-12/2026-12-02-spend-body-size-gr-8c049oph8k-u1013r58.md) `dc_a4u1013r58` · Cleo 1
 - 2026-11-24 [Boot cause and crash alert (gr_zsglqgxpew)](docs/wiki/2026-11/2026-11-24-boot-cause-and-crash-alert-gr-zsglqgxpew-0odzmfso.md) `dc_k70odzmfso` · Cleo 1
 - 2026-11-23 [Machine memory and redeploys (gr_xgr8j2f9ao)](docs/wiki/2026-11/2026-11-23-machine-memory-and-redeploys-gr-xgr8j2f9ao-h0yvildg.md) `dc_dph0yvildg` · Cleo 1
