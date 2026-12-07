@@ -35548,5 +35548,32 @@
     "state": "building",
     "buildingId": "workshop",
     "createdAt": "2026-12-07T01:09:03.141Z"
+  },
+  {
+    "id": "dc_411nh2dpbq",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-07-weekly-calibration-s-ratio-and-hold-lines-crossed-1nh2dpbq.md",
+    "title": "Weekly calibration: S ratio and hold lines crossed, policy ask ak_lc0ee2npj8 filed (recommend Keep as is)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-07T04:06:24.037Z"
+  },
+  {
+    "id": "dc_23x5gi8p6e",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-07-weekly-pattern-note-filed-nt-gihf11v04f-eight-patt-x5gi8p6e.md",
+    "title": "Weekly pattern note filed: nt_gihf11v04f, eight patterns, no rule",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-07T04:07:57.040Z"
+  },
+  {
+    "id": "dc_n3w9j0abuv",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-07-ranked-13-open-asks-the-s-step-price-policy-first-w9j0abuv.md",
+    "title": "Ranked 13 open asks: the S-step price policy first, the Patreon deep dive, the Core CLI, the maintainer pitch, the Bank page adjust, the three-friends gate, the merged Goals tab, the crawler-readable Bank page, server error records, the goal tree slim-down on hold, the mark-missed click, the root-admin dry run and the OpenAI key last; slate nt_13742lv981",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-07T04:12:21.591Z"
   }
 ]

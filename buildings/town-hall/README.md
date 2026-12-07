@@ -75,8 +75,11 @@ All by month: [2026-12](docs/meeting-notes/2026-12/) · [2026-11](docs/meeting-n
 
 - 2026-11-09 [Policy ledger](docs/policy/2026-11/2026-11-09-policy-ledger-4k0gz4xt.md) `dc_hx4k0gz4xt` · Secretary
 
-## report (58)
+## report (61)
 
+- 2026-12-07 [Ranked 13 open asks: the S-step price policy first, the Patreon deep dive, the Core CLI, the maintainer pitch, the Bank page adjust, the three-friends gate, the merged Goals tab, the crawler-readable Bank page, server error records, the goal tree slim-down on hold, the mark-missed click, the root-admin dry run and the OpenAI key last; slate nt_13742lv981](docs/report/2026-12/2026-12-07-ranked-13-open-asks-the-s-step-price-policy-first-w9j0abuv.md) `dc_n3w9j0abuv` · Secretary
+- 2026-12-07 [Weekly pattern note filed: nt_gihf11v04f, eight patterns, no rule](docs/report/2026-12/2026-12-07-weekly-pattern-note-filed-nt-gihf11v04f-eight-patt-x5gi8p6e.md) `dc_23x5gi8p6e` · Secretary
+- 2026-12-07 [Weekly calibration: S ratio and hold lines crossed, policy ask ak_lc0ee2npj8 filed (recommend Keep as is)](docs/report/2026-12/2026-12-07-weekly-calibration-s-ratio-and-hold-lines-crossed-1nh2dpbq.md) `dc_411nh2dpbq` · Planner
 - 2026-12-07 [Ranked 12 open asks: the Patreon deep dive first, the Core CLI second, the maintainer pitch third, the three-friends gate, the merged Goals tab, the Bank freeze adjust, the crawler-readable Bank page, server error records, the goal tree slim-down on hold, the mark-missed click, the root-admin dry run and the OpenAI key last; slate nt_qhwkwnkkrl](docs/report/2026-12/2026-12-07-ranked-12-open-asks-the-patreon-deep-dive-first-th-j7n209uf.md) `dc_4uj7n209uf` · Secretary
 - 2026-12-07 [Ranked 10 open asks: the Patreon deep dive first, the Core CLI second, the maintainer pitch third, the merged Goals tab, the Bank freeze adjust, the crawler-readable Bank page, server error records, the mark-missed click, the OpenAI key and the root-admin dry run last; slate nt_yk45uqhw6e](docs/report/2026-12/2026-12-07-ranked-10-open-asks-the-patreon-deep-dive-first-th-gb9sal3p.md) `dc_j1gb9sal3p` · Secretary
 - 2026-12-06 [Ranked 10 open asks: the Patreon deep dive first, the new Core CLI second, the maintainer pitch third, the merged Goals tab, the Bank freeze adjust, the crawler-readable Bank page, server error records, the mark-missed click, the OpenAI key and the root-admin dry run last; slate nt_227h65jarv](docs/report/2026-12/2026-12-06-ranked-10-open-asks-the-patreon-deep-dive-first-th-n9nthqbw.md) `dc_svn9nthqbw` · Secretary
@@ -104,8 +107,5 @@ All by month: [2026-12](docs/meeting-notes/2026-12/) · [2026-11](docs/meeting-n
 - 2026-12-02 [Settled after seven decisions of 20:28-20:31: nothing overtaken, one card rewritten, three asks ranked, slate nt_kftc5bklim](docs/report/2026-12/2026-12-02-settled-after-seven-decisions-of-20-28-20-31-nothi-4w9q7ml4.md) `dc_n44w9q7ml4` · Secretary
 - 2026-12-02 [Settled after six decisions of 20:09-20:28: nothing overtaken, ranking overtaken by live decisions, run over cap](docs/report/2026-12/2026-12-02-settled-after-six-decisions-of-20-09-20-28-nothing-c1or4h0o.md) `dc_7dc1or4h0o` · Secretary
 - 2026-11-30 [Weekly pattern note, 2026-11-30: nt_ienpi7tupa filed, six patterns, no rule](docs/report/2026-11/2026-11-30-weekly-pattern-note-2026-11-30-nt-ienpi7tupa-filed-1ckzrnds.md) `dc_zl1ckzrnds` · Secretary
-- 2026-11-30 [Weekly calibration: hold line crossed a third week, policy ask ak_oky1l5iitf filed (recommend Adopt)](docs/report/2026-11/2026-11-30-weekly-calibration-hold-line-crossed-a-third-week-mk2evhjy.md) `dc_3emk2evhjy` · Planner
-- 2026-11-24 [Settled after eight decisions of 21:45-21:51: nothing overtaken, three asks ranked, slate nt_4fzy4qzt46](docs/report/2026-11/2026-11-24-settled-after-eight-decisions-of-21-45-21-51-nothi-xjecxear.md) `dc_mgxjecxear` · Secretary
-- 2026-11-23 [Backstop moot: both overdue needs were already rendered at 16:50 (ak_2uugrh04ob, ak_22him8886f)](docs/report/2026-11/2026-11-23-backstop-moot-both-overdue-needs-were-already-rend-mqudqry6.md) `dc_ukmqudqry6` · Secretary
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
