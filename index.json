@@ -35539,5 +35539,14 @@
     "state": "building",
     "buildingId": "workshop",
     "createdAt": "2026-12-07T00:40:33.730Z"
+  },
+  {
+    "id": "dc_jlyzg2gavi",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-07-planner-plan-write-side-recovered-and-shipped-pr-6-yzg2gavi.md",
+    "title": "Planner `plan` write side recovered and shipped (PR #645 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-07T01:09:03.141Z"
   }
 ]

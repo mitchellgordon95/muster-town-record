@@ -10,11 +10,13 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "workshop"
 createdAt: "2026-12-07T00:25:22.729Z"
-updatedAt: "2026-12-07T00:25:22.729Z"
+updatedAt: "2026-12-07T01:08:56.647Z"
 ---
-State 2026-12-07 after as_gwpizgx7d9 (Pix 1): PR #643 open, parked merge-on-green. Read side only.
+State 2026-12-07 01:1xZ: the read side is LIVE on main (PR #643, 401de760). The write side is PR #645 (recovered commit 22944a14 from the dead session as_hf6jb7bc8h, rebased on #644; recovery is as_5oxo68b5lk). It is parked to merge on green. All checks were green locally: typecheck, core 1267, server 415, cli 25, web goalTree.
 
-- Verb `plan` (Planner only: mcp.ts ROLE_VERBS `isPlanner`; verbs/index.ts throws forbidden otherwise). Schema `plan: { goalId?: string, limit?: int 1..200 }` (packages/schema/src/index.ts, after `calibrate`). Returns `{ inputs: string }`.
-- Text built by packages/core/src/plan-read.ts: `planTreeText`, `openProposalsText`, `openReorgsText` (shared with `plannerBrief` in goal-changes.ts, now stamped "as of <ISO>"), `planInputsText` for the verb.
-- "Edited and accepted" comes from the goal.proposal decide event payload `edited: true, acceptedFields` (goals.ts decideProposal); decisions before PR #643 read as accepted.
-- Follow-up (write side: withdraw / rewrite / fold): add optional fields to the same `plan` schema object, branch in verbs/index.ts like `rank` (no write fields → planInputsText), describe.ts line for `plan` to extend.
+- Verb `plan` (Planner only: mcp.ts ROLE_VERBS `isPlanner`; verbs/index.ts forbidden otherwise). Its schema is `.strict()`: goalId?, limit?, withdraw?[{proposalId,note}], rewrite?[{proposalId,text?,why}], fold?[{proposalId,into,note}]. With no write field it returns `{inputs}` as a read (plan-read.ts `planInputsText`). Otherwise plan-read.ts `applyPlan` returns `{done, refused, note}` and throws when nothing was done.
+- Core: goals.ts `withdrawProposal`, `rewriteProposal`, `foldProposal`. The proposer or its building's manager may act; the Planner may fold any proposer's proposal. New statuses `withdrawn` and `folded`, plus column `foldedInto` (migration 135). Each one retires the proposal's asks via `retireAsks`, which settles the need with the reason.
+- Rewrite files a new entry `en_<gp>_r<n>` (old words under "Was") and a new need `en_<gp>_need_r<n>` (needs.ts `fileGoalProposal` rewrite arg). The Secretary renders the new card.
+- Fold writes a line on the survivor's thread (moved.kind goal-proposal-folded). `decideProposal` and withdraw write on each folded proposal's thread (goal-proposal-survivor) via `toFolded`.
+- The web strip and DecisionQueue load `goalProposals("open")`, so withdrawn and folded proposals never show. Tests: core/test/plan-write.test.ts.
+- Lesson: as_hf6jb7bc8h died waiting on a background Monitor after committing and before pushing. Run checks in the foreground and push as soon as they pass.

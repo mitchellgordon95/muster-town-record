@@ -130,8 +130,9 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1279)
+## report (1280)
 
+- 2026-12-07 [Planner `plan` write side recovered and shipped (PR #645 merging on green)](docs/report/2026-12/2026-12-07-planner-plan-write-side-recovered-and-shipped-pr-6-yzg2gavi.md) `dc_jlyzg2gavi` · Pix 1
 - 2026-12-07 [PR #644 conflict resolved (docs/goals.md), merging on green](docs/report/2026-12/2026-12-07-pr-644-conflict-resolved-docs-goals-md-merging-on-5048bglx.md) `dc_wr5048bglx` · Pix 2
 - 2026-12-07 [Goal-proposal decisions land in the proposer's live 1:1 at once (PR #644 merging on green)](docs/report/2026-12/2026-12-07-goal-proposal-decisions-land-in-the-proposer-s-liv-xhnc9kuo.md) `dc_sxxhnc9kuo` · Pix 2
 - 2026-12-07 [Planner `plan` verb, read side: live tree and every proposal's state (PR #643 merging on green)](docs/report/2026-12/2026-12-07-planner-plan-verb-read-side-live-tree-and-every-pr-31q95rj8.md) `dc_3l31q95rj8` · Pix 1
@@ -161,7 +162,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [Calibration prices a raise that can meet the hold line: PR #577 (gr_1ilvotnzta step 1), parked to merge when green](docs/report/2026-11/2026-11-23-calibration-prices-a-raise-that-can-meet-the-hold-ob9q31n9.md) `dc_kmob9q31n9` · Pix 3
 - 2026-11-23 [What it produced block on the goal detail: PR #573 (gr_6kangldj4t step 2)](docs/report/2026-11/2026-11-23-what-it-produced-block-on-the-goal-detail-pr-573-g-nq6aj5d3.md) `dc_ainq6aj5d3` · Pix 1
 - 2026-11-23 [Subtree notices filter and GET /api/goals/:id/produced: PR #567 (gr_6kangldj4t step 1)](docs/report/2026-11/2026-11-23-subtree-notices-filter-and-get-api-goals-id-produc-i604o5w7.md) `dc_rdi604o5w7` · Pix 4
-- 2026-11-23 [Step 1 of gr_mcuj10tupi recovered and in PR #565: Secretary runs no longer need the ranking schedule](docs/report/2026-11/2026-11-23-step-1-of-gr-mcuj10tupi-recovered-and-in-pr-565-se-cbcdeq8y.md) `dc_l4cbcdeq8y` · Pix 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
