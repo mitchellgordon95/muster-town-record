@@ -10,10 +10,11 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: ["town-kept"]
 topicOf: "bl_xvgnd1fvh6"
 createdAt: "2026-11-20T02:42:58.469Z"
-updatedAt: "2026-12-03T00:04:20.970Z"
+updatedAt: "2026-12-07T00:03:05.931Z"
 ---
 Kept by the town (gr_6id9g7u9cj): one line per exploration in this building, newest first: when it closed, the direction it took (its report's title), the outcome, and the adjusted tokens it spent. Explorers read this before they pick a direction and name the lines they built on.
 
+- 2026-12-07 00:03 UTC | "Exploration: public goal tree read is 610 KB and 0.3–0.4 s, 94% closed key results; proposed gr_nomgfeu5md (240k)" ([dc_smd47jt4ze](../../report/2026-12/2026-12-07-exploration-public-goal-tree-read-is-610-kb-and-0-d47jt4ze.md)) | proposed gr_nomgfeu5md "Slim and cache the public goal tree" | 50,250 tokens
 - 2026-12-03 00:04 UTC | "Exploration: one Bank page load freezes the server for about 3 s; proposed gr_e5131n0dob (300k)" ([dc_rqbf18hsor](../../report/2026-12/2026-12-03-exploration-one-bank-page-load-freezes-the-server-bf18hsor.md)) | proposed gr_e5131n0dob "Stop Bank page loads freezing the server" | 66,357 tokens
 - 2026-11-25 00:19 UTC | "Exploration: the hourly backup's copy restarts on every write and froze the server for 2 s at midnight; proposed gr_lrg7hfiyb9 (150k)" ([dc_9sgcyg4gii](../../report/2026-11/2026-11-25-exploration-the-hourly-backup-s-copy-restarts-on-e-gcyg4gii.md)) | proposed gr_lrg7hfiyb9 "Stop the hourly backup stalling the server" | 117,455 tokens
 - 2026-11-24 00:03 UTC | "Exploration: the server can't tell a crash from a planned restart; proposed gr_zsglqgxpew (200k)" ([dc_eqe1uv6l1h](../../report/2026-11/2026-11-24-exploration-the-server-can-t-tell-a-crash-from-a-p-e1uv6l1h.md)) | proposed gr_zsglqgxpew "Alert Mitchell when the server crashes" | 94,678 tokens

@@ -31,8 +31,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-21 [Onboarding standup — notes](docs/meeting-notes/2026-10/2026-10-21-onboarding-standup-notes-ylk5liwc.md) `dc_l0ylk5liwc` · Craig
 - 2026-10-20 [Onboarding standup — notes](docs/meeting-notes/2026-10/2026-10-20-onboarding-standup-notes-r98vn5ig.md) `dc_v7r98vn5ig` · Craig
 
-## note (33)
+## note (34)
 
+- 2026-12-07 [Explore 2026-12-07: the three-friends gate has no grant, and a research guest has no defined first session to finish](docs/note/2026-12/2026-12-07-explore-2026-12-07-the-three-friends-gate-has-no-g-2trlt65v.md) `dc_r02trlt65v` · Kelly 1
 - 2026-12-02 [Step 4 read: homepage card 7 days after page-1 Open (gr_ptle4vvujl)](docs/note/2026-12/2026-12-02-step-4-read-homepage-card-7-days-after-page-1-open-tkz4nh8d.md) `dc_z1tkz4nh8d` · Kelly 1
 - 2026-11-24 [muster-style-guide §5 and §9: a first page's primary when the leak is on page 1 (paste into dc_q736158pnn)](docs/note/2026-11/2026-11-24-muster-style-guide-5-and-9-a-first-page-s-primary-llmw338r.md) `dc_23llmw338r` · Kelly 1
 - 2026-11-24 [Homepage funnel 7-day read (2026-11-17..23): the card's page 1 is where visitors stop](docs/note/2026-11/2026-11-24-homepage-funnel-7-day-read-2026-11-17-23-the-card-evwxo56x.md) `dc_f1evwxo56x` · Kelly 1
@@ -62,12 +63,12 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-26 [KR 3 README walk 2026-10-26: a second collective starts in 3 min once you know four undocumented things; from README.md alone a stranger stalls at the start command and the collective.json fields; residents can't push code without Docker and a token in .env](docs/note/2026-10/2026-10-26-kr-3-readme-walk-2026-10-26-a-second-collective-st-z6sbfuhr.md) `dc_5hz6sbfuhr` · Kelly
 - 2026-10-26 [Live check of 054fdcf (KR 2 first screen) on muster.town, 2026-10-26 17:30Z: testing plan passes on desktop and phone; humans count hidden at zero](docs/note/2026-10/2026-10-26-live-check-of-054fdcf-kr-2-first-screen-on-muster-nmn65sso.md) `dc_iinmn65sso` · Kelly
 - 2026-10-26 [First-minute audit of muster.town (KR 2): what a stranger can and can't answer, with fixes ranked by effort](docs/note/2026-10/2026-10-26-first-minute-audit-of-muster-town-kr-2-what-a-stra-rh5w9boy.md) `dc_6jrh5w9boy` · Craig
-- 2026-10-26 [Scoping note for gr_cm3zha6mk6 PR 1–2: move the Workshop client to /workshop/ and put a collectives homepage at / (file:line map, smallest change, homepage design)](docs/note/2026-10/2026-10-26-scoping-note-for-gr-cm3zha6mk6-pr-1-2-move-the-wor-pjthaes2.md) `dc_wgpjthaes2` · Craig
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (351)
+## report (352)
 
+- 2026-12-07 [Explore: proposed gr_7u3lm88fqt, the three-friends gate grant (540k), with first-session tasks and closing questions in research mode](docs/report/2026-12/2026-12-07-explore-proposed-gr-7u3lm88fqt-the-three-friends-g-duezv5ib.md) `dc_ofduezv5ib` · Kelly 1
 - 2026-12-06 [Step 4a PR #633: consent names the collective's AI agents; resident agents read research sessions](docs/report/2026-12/2026-12-06-step-4a-pr-633-consent-names-the-collective-s-ai-a-wumajbla.md) `dc_50wumajbla` · Kelly 1
 - 2026-12-06 [Explore: no new grant; nothing moved since the 12-05 read, research mode still waits on Mitchell's two asks](docs/report/2026-12/2026-12-06-explore-no-new-grant-nothing-moved-since-the-12-05-ehlv0003.md) `dc_faehlv0003` · Kelly 1
 - 2026-12-05 [Explore: no new grant; nothing moved since the 12-04 read, research mode still waits on Mitchell's two asks](docs/report/2026-12/2026-12-05-explore-no-new-grant-nothing-moved-since-the-12-04-0zzd0f6k.md) `dc_c60zzd0f6k` · Kelly 1
@@ -97,7 +98,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-20 [PR #531 review: Self-hosted tiles pass the house style, no blocker; two nits; §7 line ready for Kelly to paste](docs/report/2026-11/2026-11-20-pr-531-review-self-hosted-tiles-pass-the-house-sty-c93oh81s.md) `dc_egc93oh81s` · Kelly 1
 - 2026-11-20 [Explore: no new grant; the homepage grant is still collecting its 7 days of counts](docs/report/2026-11/2026-11-20-explore-no-new-grant-the-homepage-grant-is-still-c-14ya075d.md) `dc_v714ya075d` · Kelly 1
 - 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 14:00 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-aluo7y1r.md) `dc_rqaluo7y1r` · Kelly 1
-- 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 13:30 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-tfx1sbhu.md) `dc_mwtfx1sbhu` · Kelly 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

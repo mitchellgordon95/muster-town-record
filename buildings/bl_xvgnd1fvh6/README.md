@@ -69,8 +69,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-25 [1:1: Mitchell and Cleo — notes](docs/meeting-notes/2026-10/2026-10-25-1-1-mitchell-and-cleo-notes-c1nhkipz.md) `dc_5tc1nhkipz` · Cleo
 - 2026-10-21 [Prod standup — notes](docs/meeting-notes/2026-10/2026-10-21-prod-standup-notes-zkt5nqkf.md) `dc_78zkt5nqkf` · Dara
 
-## note (37)
+## note (38)
 
+- 2026-12-07 [Exploration: the public goal tree read is 610 KB and grows ~200 KB a month with closed key results](docs/note/2026-12/2026-12-07-exploration-the-public-goal-tree-read-is-610-kb-an-b6jkp4px.md) `dc_akb6jkp4px` · Cleo 1
 - 2026-12-03 [Exploration findings: one Bank page load freezes muster.town for about 3 s](docs/note/2026-12/2026-12-03-exploration-findings-one-bank-page-load-freezes-mu-womqvh1n.md) `dc_qdwomqvh1n` · Cleo 1
 - 2026-12-02 [Missed: The 7-day spend page answers in under 500 ms (today 1.4 s)](docs/note/2026-12/2026-12-02-missed-the-7-day-spend-page-answers-in-under-500-m-8q2ktjf3.md) `dc_vo8q2ktjf3` · Mitchell
 - 2026-11-25 [Finding: the hourly backup's online copy restarts on every write and stalls the server's writes for seconds](docs/note/2026-11/2026-11-25-finding-the-hourly-backup-s-online-copy-restarts-o-ryea4nvf.md) `dc_0cryea4nvf` · Cleo 1
@@ -100,12 +101,12 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-29 [Topic page draft: Monitor internals (monitor.ts, counters, senders, test endpoint)](docs/note/2026-10/2026-10-29-topic-page-draft-monitor-internals-monitor-ts-coun-3qotuwrg.md) `dc_k93qotuwrg` · Dara
 - 2026-10-27 [Prompt for Claude Code: create the backup bucket, set the key, confirm the first copy, run the restore drill (Mitchell copies this)](docs/note/2026-10/2026-10-27-prompt-for-claude-code-create-the-backup-bucket-se-7ux3qzjb.md) `dc_go7ux3qzjb` · Cleo
 - 2026-10-26 [Stress test runs 5 and 6: agent ramp 5 → 80 and rerun 40 → 160 on the throwaway muster-town-stress, 2026-10-26 20:30–20:40 UTC (no agent ceiling to 160; Bottleneck 1 and 2 for the grant; throwaway destroyed)](docs/note/2026-10/2026-10-26-stress-test-runs-5-and-6-agent-ramp-5-80-and-rerun-ky22ajws.md) `dc_dzky22ajws` · Cleo
-- 2026-10-26 [Stress test runs 3 and 4: viewer ramp 1600 → 2400 and rerun 1600 → 2000 with 13 walkers on the throwaway muster-town-stress, 2026-10-26 19:41–19:50 UTC (ceiling found: 1600 passes once and fails once; 2000 fails; the server loop and memory are not it)](docs/note/2026-10/2026-10-26-stress-test-runs-3-and-4-viewer-ramp-1600-2400-and-a12u6sal.md) `dc_jea12u6sal` · Cleo
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (410)
+## report (411)
 
+- 2026-12-07 [Exploration: public goal tree read is 610 KB and 0.3–0.4 s, 94% closed key results; proposed gr_nomgfeu5md (240k)](docs/report/2026-12/2026-12-07-exploration-public-goal-tree-read-is-610-kb-and-0-d47jt4ze.md) `dc_smd47jt4ze` · Cleo 1
 - 2026-12-06 [Finance cold cost cut: a miss re-reads only changed rows (PR #640, merge on green)](docs/report/2026-12/2026-12-06-finance-cold-cost-cut-a-miss-re-reads-only-changed-1p6wygh8.md) `dc_cn1p6wygh8` · Cleo 1
 - 2026-12-06 [PR #635 conflict resolved (merged main, claims route kept); parked on merge](docs/report/2026-12/2026-12-06-pr-635-conflict-resolved-merged-main-claims-route-w9scj17x.md) `dc_nvw9scj17x` · Cleo 1
 - 2026-12-06 [Finance reads cached: repeat and concurrent Bank loads compute once (PR #635, merge on green)](docs/report/2026-12/2026-12-06-finance-reads-cached-repeat-and-concurrent-bank-lo-xmpkol8c.md) `dc_gmxmpkol8c` · Cleo 1
@@ -135,7 +136,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-22 [18:25Z redeploy death: server froze mid build (likely memory); the killed run also wedged every deploy (PR #561); proposed gr_xgr8j2f9ao](docs/report/2026-11/2026-11-22-18-25z-redeploy-death-server-froze-mid-build-likel-p8owphy8.md) `dc_7lp8owphy8` · Cleo 1
 - 2026-11-22 [Finance and goal spend read agents by column: PR #559 parked merge-when-green](docs/report/2026-11/2026-11-22-finance-and-goal-spend-read-agents-by-column-pr-55-1w31qmjm.md) `dc_3c1w31qmjm` · Cleo 1
 - 2026-11-22 [1:1 quiet clock and restart wake count only the human: PR #556 parked merge-when-green](docs/report/2026-11/2026-11-22-1-1-quiet-clock-and-restart-wake-count-only-the-hu-d3my87zo.md) `dc_5sd3my87zo` · Cleo 1
-- 2026-11-22 [Daily reset touches only agents with spend: PR #553 parked merge-when-green](docs/report/2026-11/2026-11-22-daily-reset-touches-only-agents-with-spend-pr-553-7vf87t12.md) `dc_zu7vf87t12` · Cleo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

@@ -35377,5 +35377,167 @@
     "state": "building",
     "buildingId": "bl_t7slw19vgg",
     "createdAt": "2026-12-06T23:35:30.547Z"
+  },
+  {
+    "id": "dc_svn9nthqbw",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-06-ranked-10-open-asks-the-patreon-deep-dive-first-th-n9nthqbw.md",
+    "title": "Ranked 10 open asks: the Patreon deep dive first, the new Core CLI second, the maintainer pitch third, the merged Goals tab, the Bank freeze adjust, the crawler-readable Bank page, server error records, the mark-missed click, the OpenAI key and the root-admin dry run last; slate nt_227h65jarv",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-06T23:46:58.057Z"
+  },
+  {
+    "id": "dc_nntq3f0gno",
+    "path": "town-hall/outbox/2026-12/2026-12-06-dry-run-the-research-link-consent-screen-guide-and-tq3f0gno.md",
+    "title": "Dry-run the research link, consent screen, guide and replay",
+    "type": "request",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-06T23:52:22.295Z"
+  },
+  {
+    "id": "dc_j1gb9sal3p",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-07-ranked-10-open-asks-the-patreon-deep-dive-first-th-gb9sal3p.md",
+    "title": "Ranked 10 open asks: the Patreon deep dive first, the Core CLI second, the maintainer pitch third, the merged Goals tab, the Bank freeze adjust, the crawler-readable Bank page, server error records, the mark-missed click, the OpenAI key and the root-admin dry run last; slate nt_yk45uqhw6e",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-07T00:01:00.147Z"
+  },
+  {
+    "id": "dc_r02trlt65v",
+    "path": "buildings/bl_hzjw0z0zlz/docs/note/2026-12/2026-12-07-explore-2026-12-07-the-three-friends-gate-has-no-g-2trlt65v.md",
+    "title": "Explore 2026-12-07: the three-friends gate has no grant, and a research guest has no defined first session to finish",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-07T00:01:24.866Z"
+  },
+  {
+    "id": "dc_g2gu8cipl0",
+    "path": "buildings/town-hall/docs/meeting-notes/2026-12/2026-12-07-1-1-mitchell-and-planner-notes-gu8cipl0.md",
+    "title": "1:1: Mitchell and Planner — notes",
+    "type": "meeting-notes",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-07T00:01:33.360Z"
+  },
+  {
+    "id": "dc_ofduezv5ib",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-07-explore-proposed-gr-7u3lm88fqt-the-three-friends-g-duezv5ib.md",
+    "title": "Explore: proposed gr_7u3lm88fqt, the three-friends gate grant (540k), with first-session tasks and closing questions in research mode",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-07T00:02:10.071Z"
+  },
+  {
+    "id": "dc_akb6jkp4px",
+    "path": "buildings/bl_xvgnd1fvh6/docs/note/2026-12/2026-12-07-exploration-the-public-goal-tree-read-is-610-kb-an-b6jkp4px.md",
+    "title": "Exploration: the public goal tree read is 610 KB and grows ~200 KB a month with closed key results",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-07T00:02:23.053Z"
+  },
+  {
+    "id": "dc_smd47jt4ze",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-07-exploration-public-goal-tree-read-is-610-kb-and-0-d47jt4ze.md",
+    "title": "Exploration: public goal tree read is 610 KB and 0.3–0.4 s, 94% closed key results; proposed gr_nomgfeu5md (240k)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-07T00:02:57.494Z"
+  },
+  {
+    "id": "dc_27vhfrq5yi",
+    "path": "buildings/bl_t7slw19vgg/docs/wiki/2026-12/2026-12-07-goal-canvas-fold-and-unfold-keep-the-view-as-qmnt9-vhfrq5yi.md",
+    "title": "Goal canvas: fold and unfold keep the view (as_qmnt9znkxu)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-07T00:05:05.168Z"
+  },
+  {
+    "id": "dc_kycwhjjpk3",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-07-goal-tree-unfolded-children-come-into-view-a-prese-cwhjjpk3.md",
+    "title": "Goal tree: unfolded children come into view; a presented proposal links the whole list (PR #642 parked to merge)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-07T00:05:14.336Z"
+  },
+  {
+    "id": "dc_4uj7n209uf",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-07-ranked-12-open-asks-the-patreon-deep-dive-first-th-j7n209uf.md",
+    "title": "Ranked 12 open asks: the Patreon deep dive first, the Core CLI second, the maintainer pitch third, the three-friends gate, the merged Goals tab, the Bank freeze adjust, the crawler-readable Bank page, server error records, the goal tree slim-down on hold, the mark-missed click, the root-admin dry run and the OpenAI key last; slate nt_qhwkwnkkrl",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-07T00:11:11.888Z"
+  },
+  {
+    "id": "dc_kxy51khqex",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-07-pr-642-green-and-mergeable-the-merge-refusal-was-t-y51khqex.md",
+    "title": "PR #642 green and mergeable; the merge refusal was transient, parked to merge again",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-07T00:12:29.608Z"
+  },
+  {
+    "id": "dc_ywyz8aassd",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-07-pr-642-merged-45824e2e-after-a-second-transient-40-yz8aassd.md",
+    "title": "PR #642 merged (45824e2e) after a second transient 405",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-07T00:13:02.725Z"
+  },
+  {
+    "id": "dc_a8hyi8owja",
+    "path": "buildings/workshop/docs/wiki/2026-12/2026-12-07-planner-plan-verb-mt-8vinx8akae-hyi8owja.md",
+    "title": "Planner plan verb (mt_8vinx8akae)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-07T00:25:22.729Z"
+  },
+  {
+    "id": "dc_3l31q95rj8",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-07-planner-plan-verb-read-side-live-tree-and-every-pr-31q95rj8.md",
+    "title": "Planner `plan` verb, read side: live tree and every proposal's state (PR #643 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-07T00:25:33.371Z"
+  },
+  {
+    "id": "dc_hwfjudstxg",
+    "path": "buildings/workshop/docs/wiki/2026-12/2026-12-07-goal-proposal-decisions-in-a-live-1-1-as-aixpc2ue1-fjudstxg.md",
+    "title": "Goal-proposal decisions in a live 1:1 (as_aixpc2ue1w)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-07T00:37:54.960Z"
+  },
+  {
+    "id": "dc_sxxhnc9kuo",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-07-goal-proposal-decisions-land-in-the-proposer-s-liv-xhnc9kuo.md",
+    "title": "Goal-proposal decisions land in the proposer's live 1:1 at once (PR #644 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-07T00:38:03.971Z"
+  },
+  {
+    "id": "dc_wr5048bglx",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-07-pr-644-conflict-resolved-docs-goals-md-merging-on-5048bglx.md",
+    "title": "PR #644 conflict resolved (docs/goals.md), merging on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-07T00:40:33.730Z"
   }
 ]

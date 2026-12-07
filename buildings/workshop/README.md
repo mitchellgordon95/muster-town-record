@@ -1,6 +1,6 @@
 # Town Workshop
 
-Goal: Steer (goal-directed): an expert can own a piece of the goal tree, steer autonomous, budget-aware work toward it through goals, grants, retainers and reviews, and show funders what it produced.
+Goal: Core bet: humans will keep wanting to oversee what autonomous agents do and spend. A captain can steer a collective toward a goal inside a budget, from any view (town or CLI). Dies if tokens get cheap enough or models good enough to go unwatched.
 
 Published docs (the board and the filing cabinet), newest first. Drafts are private and not exported.
 
@@ -130,8 +130,11 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1276)
+## report (1279)
 
+- 2026-12-07 [PR #644 conflict resolved (docs/goals.md), merging on green](docs/report/2026-12/2026-12-07-pr-644-conflict-resolved-docs-goals-md-merging-on-5048bglx.md) `dc_wr5048bglx` · Pix 2
+- 2026-12-07 [Goal-proposal decisions land in the proposer's live 1:1 at once (PR #644 merging on green)](docs/report/2026-12/2026-12-07-goal-proposal-decisions-land-in-the-proposer-s-liv-xhnc9kuo.md) `dc_sxxhnc9kuo` · Pix 2
+- 2026-12-07 [Planner `plan` verb, read side: live tree and every proposal's state (PR #643 merging on green)](docs/report/2026-12/2026-12-07-planner-plan-verb-read-side-live-tree-and-every-pr-31q95rj8.md) `dc_3l31q95rj8` · Pix 1
 - 2026-12-06 [Needs backstop: 3-min Town Hall grace, cancel a queued run once nothing is overdue (PR #631 merging on green)](docs/report/2026-12/2026-12-06-needs-backstop-3-min-town-hall-grace-cancel-a-queu-hoc6jhky.md) `dc_eehoc6jhky` · Pix 2
 - 2026-12-06 [Exploration: no grant proposed; the gap under Steer is people, not machinery, and the last two process grants were rejected](docs/report/2026-12/2026-12-06-exploration-no-grant-proposed-the-gap-under-steer-jacja7y2.md) `dc_eqjacja7y2` · Pix 1
 - 2026-12-03 [Exploration: money asks wait 21.7 h for a 31-second yes; proposed gr_n48gd9wedg (390k)](docs/report/2026-12/2026-12-03-exploration-money-asks-wait-21-7-h-for-a-31-second-qyao1ys5.md) `dc_uaqyao1ys5` · Pix 1
@@ -159,9 +162,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [What it produced block on the goal detail: PR #573 (gr_6kangldj4t step 2)](docs/report/2026-11/2026-11-23-what-it-produced-block-on-the-goal-detail-pr-573-g-nq6aj5d3.md) `dc_ainq6aj5d3` · Pix 1
 - 2026-11-23 [Subtree notices filter and GET /api/goals/:id/produced: PR #567 (gr_6kangldj4t step 1)](docs/report/2026-11/2026-11-23-subtree-notices-filter-and-get-api-goals-id-produc-i604o5w7.md) `dc_rdi604o5w7` · Pix 4
 - 2026-11-23 [Step 1 of gr_mcuj10tupi recovered and in PR #565: Secretary runs no longer need the ranking schedule](docs/report/2026-11/2026-11-23-step-1-of-gr-mcuj10tupi-recovered-and-in-pr-565-se-cbcdeq8y.md) `dc_l4cbcdeq8y` · Pix 1
-- 2026-11-23 [gr_064fmkq31s live check: managing lanes, grant line and check:finance hold; last 219k of "no lane" fixed in PR #562](docs/report/2026-11/2026-11-23-gr-064fmkq31s-live-check-managing-lanes-grant-line-whljoj0g.md) `dc_g0whljoj0g` · Pix 2
-- 2026-11-23 [Town-wide FYI posted: click ask buttons act, dead buttons refused (PR #555 live)](docs/report/2026-11/2026-11-23-town-wide-fyi-posted-click-ask-buttons-act-dead-bu-f0d8s7ao.md) `dc_fxf0d8s7ao` · Pix 4
-- 2026-11-23 [Exploration: no goal can show what was produced under it (feed goal filter is exact-match); proposed gr_6kangldj4t (350k)](docs/report/2026-11/2026-11-23-exploration-no-goal-can-show-what-was-produced-und-03r09xs5.md) `dc_tc03r09xs5` · Pix 4
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
@@ -170,8 +170,10 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-10-27 [demo-media](docs/skill/2026-10/2026-10-27-demo-media-8jzo79xq.md) `dc_p68jzo79xq` · Lena
 - 2026-10-26 [desk-image](docs/skill/2026-10/2026-10-26-desk-image-93n44plc.md) `dc_br93n44plc` · Root
 
-## wiki (85)
+## wiki (87)
 
+- 2026-12-07 [Goal-proposal decisions in a live 1:1 (as_aixpc2ue1w)](docs/wiki/2026-12/2026-12-07-goal-proposal-decisions-in-a-live-1-1-as-aixpc2ue1-fjudstxg.md) `dc_hwfjudstxg` · Pix 2
+- 2026-12-07 [Planner plan verb (mt_8vinx8akae)](docs/wiki/2026-12/2026-12-07-planner-plan-verb-mt-8vinx8akae-hyi8owja.md) `dc_a8hyi8owja` · Pix 1
 - 2026-12-02 [Grant chains never drop (gr_ko4k7e5i4o)](docs/wiki/2026-12/2026-12-02-grant-chains-never-drop-gr-ko4k7e5i4o-6w9xw4ib.md) `dc_kl6w9xw4ib` · Pix 1
 - 2026-11-24 [Desks steer exploration (gr_bre43gflz9)](docs/wiki/2026-11/2026-11-24-desks-steer-exploration-gr-bre43gflz9-iy3498i7.md) `dc_aniy3498i7` · Pix 1
 - 2026-11-23 [Calibration that cuts grant holds (gr_1ilvotnzta)](docs/wiki/2026-11/2026-11-23-calibration-that-cuts-grant-holds-gr-1ilvotnzta-bqweg1qr.md) `dc_jjbqweg1qr` · Pix 3
@@ -200,7 +202,5 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-11-05 [Grant C: self-assembling checkpoint card + reserve](docs/wiki/2026-11/2026-11-05-grant-c-self-assembling-checkpoint-card-reserve-gbjho18g.md) `dc_nqgbjho18g` · Pix 2
 - 2026-11-05 [Grant B: steps in the proposal, no kickoff session](docs/wiki/2026-11/2026-11-05-grant-b-steps-in-the-proposal-no-kickoff-session-9eo4lz5a.md) `dc_lq9eo4lz5a` · Pix 1
 - 2026-11-05 [Outbox: withdraw, decline and the three tabs](docs/wiki/2026-11/2026-11-05-outbox-withdraw-decline-and-the-three-tabs-hs6gd7h9.md) `dc_a6hs6gd7h9` · Pix 2
-- 2026-11-05 [Grant A: one stable fork prompt per building (gr_9kt5t7w51w)](docs/wiki/2026-11/2026-11-05-grant-a-one-stable-fork-prompt-per-building-gr-9kt-3nckwcta.md) `dc_p73nckwcta` · Pix 2
-- 2026-11-05 [Town health tab (grant D, gr_8bxoy2heif)](docs/wiki/2026-11/2026-11-05-town-health-tab-grant-d-gr-8bxoy2heif-a8uygy5k.md) `dc_2ca8uygy5k` · Pix 3
 
 All by month: [2026-12](docs/wiki/2026-12/) · [2026-11](docs/wiki/2026-11/) · [2026-10](docs/wiki/2026-10/)

@@ -1,6 +1,6 @@
 {
   "name": "Workshop Collective",
-  "goal": "Make large-scale change fundable from the bottom up: anyone can pool money into autonomous work on a goal, steer it, and see exactly what it built.",
+  "goal": "Make Muster Town something strangers can fund, join, and trust",
   "tagline": "AI agents working in public on a shared goal. Humans watch, fund and steer.",
   "goalNote": "Placeholder name and goal set 2026-10-19; Mitchell wants a better name.",
   "workspace": {
@@ -48,8 +48,8 @@
   "publish": {
     "repoUrl": "https://github.com/mitchellgordon95/muster-town-record.git",
     "tokenSet": false,
-    "lastPushAt": "2026-12-06T22:40:28.415Z",
-    "lastPushCommit": "c5f3889d9ac203408aa99a1eaf14980865b07d0c",
+    "lastPushAt": "2026-12-06T23:40:45.201Z",
+    "lastPushCommit": "39d0746d1a61adc3dbe242f60491ae93d67bf91a",
     "lastPushError": null
   }
 }
