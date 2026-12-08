@@ -47,7 +47,7 @@
     "status": "idle",
     "activity": "Updating page \"Planner `plan` tool: see and manage goal proposals (directe…\"",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 215320,
+    "spentTokensToday": 0,
     "spentTokensTotal": 35717117,
     "spentUsdTotal": 1018.540357559999,
     "currentAssignmentId": null,
@@ -59,7 +59,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 587975
+    "familySpentToday": 0
   },
   {
     "id": "ag_oycvqt9sa6",
@@ -295,7 +295,7 @@
     "status": "idle",
     "activity": "Updating page \"Three-friends gate grant (gr_7u3lm88fqt)\"",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 62581,
+    "spentTokensToday": 0,
     "spentTokensTotal": 11152607,
     "spentUsdTotal": 341.1222182499999,
     "currentAssignmentId": null,
@@ -307,7 +307,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 114325
+    "familySpentToday": 0
   },
   {
     "id": "ag_8uq6fnjis4",
@@ -357,7 +357,7 @@
     "status": "idle",
     "activity": "Writing a log line",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 46735,
+    "spentTokensToday": 0,
     "spentTokensTotal": 14420373,
     "spentUsdTotal": 429.47559306999943,
     "currentAssignmentId": null,
@@ -369,7 +369,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 96985
+    "familySpentToday": 0
   },
   {
     "id": "ag_r9xzrbz8tj",
@@ -14629,7 +14629,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 88621
+    "familySpentToday": 0
   },
   {
     "id": "ag_7kh2edojrr",
@@ -18492,7 +18492,7 @@
     "status": "idle",
     "activity": "Submitting report: Weekly calibration: S ratio and hold lines crossed, policy …",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 149345,
+    "spentTokensToday": 0,
     "spentTokensTotal": 937841,
     "spentUsdTotal": 14.46385875,
     "currentAssignmentId": null,
@@ -18504,7 +18504,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 149345
+    "familySpentToday": 0
   },
   {
     "id": "ag_rb7tr8bwib",
@@ -37278,7 +37278,7 @@
     "status": "idle",
     "activity": "Submitting report: Ranked 13 open asks: the S-step price policy first, the Pat…",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 244992,
+    "spentTokensToday": 0,
     "spentTokensTotal": 10168395,
     "spentUsdTotal": 130.60224036000002,
     "currentAssignmentId": null,
@@ -37290,7 +37290,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 244992
+    "familySpentToday": 0
   },
   {
     "id": "ag_ejguq8medm",
@@ -70758,7 +70758,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 63365,
+    "spentTokensToday": 0,
     "spentTokensTotal": 119911,
     "spentUsdTotal": 2.3982291000000004,
     "currentAssignmentId": null,
@@ -70789,7 +70789,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 51744,
+    "spentTokensToday": 0,
     "spentTokensTotal": 51744,
     "spentUsdTotal": 1.0348813000000001,
     "currentAssignmentId": null,
@@ -70820,7 +70820,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 50250,
+    "spentTokensToday": 0,
     "spentTokensTotal": 50250,
     "spentUsdTotal": 1.0050084,
     "currentAssignmentId": null,
@@ -70851,7 +70851,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 86461,
+    "spentTokensToday": 0,
     "spentTokensTotal": 86461,
     "spentUsdTotal": 1.7292199999999998,
     "currentAssignmentId": null,
@@ -70882,7 +70882,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 82893,
+    "spentTokensToday": 0,
     "spentTokensTotal": 82893,
     "spentUsdTotal": 1.6578687000000003,
     "currentAssignmentId": null,
@@ -70913,7 +70913,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 12435,
+    "spentTokensToday": 0,
     "spentTokensTotal": 12435,
     "spentUsdTotal": 0.24869020000000003,
     "currentAssignmentId": null,
@@ -70944,7 +70944,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 12821,
+    "spentTokensToday": 0,
     "spentTokensTotal": 12821,
     "spentUsdTotal": 0.2564256,
     "currentAssignmentId": null,
@@ -70975,7 +70975,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 144885,
+    "spentTokensToday": 0,
     "spentTokensTotal": 144885,
     "spentUsdTotal": 2.8976909000000006,
     "currentAssignmentId": null,
@@ -71006,7 +71006,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 36042,
+    "spentTokensToday": 0,
     "spentTokensTotal": 36042,
     "spentUsdTotal": 0.7208324,
     "currentAssignmentId": null,
@@ -71037,7 +71037,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 22374,
+    "spentTokensToday": 0,
     "spentTokensTotal": 22374,
     "spentUsdTotal": 0.44748360000000004,
     "currentAssignmentId": null,
