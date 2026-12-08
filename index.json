@@ -35575,5 +35575,23 @@
     "state": "building",
     "buildingId": "town-hall",
     "createdAt": "2026-12-07T04:12:21.591Z"
+  },
+  {
+    "id": "dc_pwtye6sboz",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-08-onboarding-sweep-week-4-lag-164-7-h-0-h-streak-4-4-tye6sboz.md",
+    "title": "Onboarding sweep week 4: lag 164.7 h → 0 h, streak 4/4 (PR #646 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-08T16:02:30.792Z"
+  },
+  {
+    "id": "dc_k00tal2t0p",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-08-pr-646-red-on-a-flaky-web-test-hardened-merging-on-0tal2t0p.md",
+    "title": "PR #646 red on a flaky web test, hardened, merging on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-08T16:07:15.224Z"
   }
 ]

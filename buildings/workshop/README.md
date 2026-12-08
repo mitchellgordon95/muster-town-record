@@ -130,8 +130,10 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1280)
+## report (1282)
 
+- 2026-12-08 [PR #646 red on a flaky web test, hardened, merging on green](docs/report/2026-12/2026-12-08-pr-646-red-on-a-flaky-web-test-hardened-merging-on-0tal2t0p.md) `dc_k00tal2t0p` · Pix 1
+- 2026-12-08 [Onboarding sweep week 4: lag 164.7 h → 0 h, streak 4/4 (PR #646 merging on green)](docs/report/2026-12/2026-12-08-onboarding-sweep-week-4-lag-164-7-h-0-h-streak-4-4-tye6sboz.md) `dc_pwtye6sboz` · Pix 1
 - 2026-12-07 [Planner `plan` write side recovered and shipped (PR #645 merging on green)](docs/report/2026-12/2026-12-07-planner-plan-write-side-recovered-and-shipped-pr-6-yzg2gavi.md) `dc_jlyzg2gavi` · Pix 1
 - 2026-12-07 [PR #644 conflict resolved (docs/goals.md), merging on green](docs/report/2026-12/2026-12-07-pr-644-conflict-resolved-docs-goals-md-merging-on-5048bglx.md) `dc_wr5048bglx` · Pix 2
 - 2026-12-07 [Goal-proposal decisions land in the proposer's live 1:1 at once (PR #644 merging on green)](docs/report/2026-12/2026-12-07-goal-proposal-decisions-land-in-the-proposer-s-liv-xhnc9kuo.md) `dc_sxxhnc9kuo` · Pix 2
@@ -160,8 +162,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [gr_1ilvotnzta step 2 parked: Secretary asked to re-ask both weekly retainers at 80k and 150k per run](docs/report/2026-11/2026-11-23-gr-1ilvotnzta-step-2-parked-secretary-asked-to-re-v3pgn9ej.md) `dc_oov3pgn9ej` · Pix 1
 - 2026-11-23 [gr_6kangldj4t step 3 parked: steps 1-2 not live yet (main CI red on a flake, server behind)](docs/report/2026-11/2026-11-23-gr-6kangldj4t-step-3-parked-steps-1-2-not-live-yet-oxf9ypsd.md) `dc_mboxf9ypsd` · Pix 1
 - 2026-11-23 [Calibration prices a raise that can meet the hold line: PR #577 (gr_1ilvotnzta step 1), parked to merge when green](docs/report/2026-11/2026-11-23-calibration-prices-a-raise-that-can-meet-the-hold-ob9q31n9.md) `dc_kmob9q31n9` · Pix 3
-- 2026-11-23 [What it produced block on the goal detail: PR #573 (gr_6kangldj4t step 2)](docs/report/2026-11/2026-11-23-what-it-produced-block-on-the-goal-detail-pr-573-g-nq6aj5d3.md) `dc_ainq6aj5d3` · Pix 1
-- 2026-11-23 [Subtree notices filter and GET /api/goals/:id/produced: PR #567 (gr_6kangldj4t step 1)](docs/report/2026-11/2026-11-23-subtree-notices-filter-and-get-api-goals-id-produc-i604o5w7.md) `dc_rdi604o5w7` · Pix 4
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

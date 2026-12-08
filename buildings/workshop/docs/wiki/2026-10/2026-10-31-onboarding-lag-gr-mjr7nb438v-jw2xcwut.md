@@ -10,23 +10,18 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "workshop"
 createdAt: "2026-10-31T20:53:15.936Z"
-updatedAt: "2026-12-01T19:10:43.671Z"
+updatedAt: "2026-12-08T16:02:22.931Z"
 ---
-State on 2026-12-01 after as_lsy5ckqx45 (Pix 1), weekly sweep **week 3 of 4 done** (streak 3: week 1 lag 124.1 h, week 2 167.8 h, week 3 167.7 h, all under the 168 h line). Grant **gr_mjr7nb438v**, key result kr_c2989de971. Rule **weekly** (Mitchell, town hall mt_dm14dgejml decision 13).
+State on 2026-12-08 after as_wecrjo8was (Pix 1), weekly sweep **week 4 of 4 done** (streak 4: week 1 lag 124.1 h, week 2 167.8 h, week 3 167.7 h, week 4 164.7 h, all under the 168 h line). Grant **gr_mjr7nb438v**, key result kr_c2989de971. Rule **weekly** (Mitchell, town hall mt_dm14dgejml decision 13). The 4-sweep streak is complete once PR #646 merges.
 
-## Week 3 (2026-12-01)
-- Swept 14 commits 0c51d5a3..f3fb2918 (main has not moved since 11-25; live /api/health commit f3fb2918). Lag at start **167.7 h** (oldest unswept e6b53093, 2026-11-24T19:18:58Z): 0.3 h under the line again.
-- Fixes in PR **#602** (branch agent/pix-1/onboarding-sweep-week-3, commit de3f67bd, parked merge-when-green): the Town Hall has the meeting table, and the town map board is now in the square (#593, #597); a goal's **Desks** size the exploration chunk and bound forks, town on/off is the planning desk's **Step sizes** tab (#598, #600); AGENTS.md explore line follows. Manual **1895/1900 words**: trim before adding.
-- Not stale: #588/#595/#596/#599/#589/#592 (health, thoughts, crash, errors: no onboarding claim); #591 sitemap; #601 CI.
-- `bash scripts/onboarding-lag.sh f3fb2918` → **Lag: 0 h**. **Checked-through sha: f3fb2918**. Next sweep starts since.sh from here.
-
-## Rule wording
-- Intended KR: "swept weekly, lag never over 7 days, 4 consecutive sweeps." Weekly re-proposal gp_zyrbxacvpt (ask ak_gptdlq4ksj) status not re-checked.
+## Week 4 (2026-12-08)
+- Swept 43 commits e05145dd..1c02141f (live /api/health commit 1c02141f at 16:00Z). Lag at start **164.7 h** (oldest unswept e05145dd = week 3's own sweep PR, 2026-12-01T19:16:39Z).
+- Fixes in PR **#646** (commit b38a90c9, parked merge-when-green): Missed on a key result needs a note (#604); goal tree header "N proposals waiting" with Accept / Edit and accept / Cut (#641); Bank Spending "What the tokens bought", Balance ledger CSV (#622, #614). Trimmed Donate, Say, Getting a key, Getting help lines. Manual **1890/1900 words**.
+- Not stale: README/AGENTS already updated by authors (#610 MCP Registry, #639 check:helpers, #617); research mode (admin-only), Planner `plan` (#643/#645, Planner-only), finance caches, quiet grants, CI.
+- `bash scripts/onboarding-lag.sh 1c02141f` → **Lag: 0 h**. **Checked-through sha: 1c02141f**. Next sweep starts here.
 
 ## Schedule
-- **sc_fcj3l0szia**: every 168 h from 2026-11-17 19:00Z, ends 2027-02-13, 80,000 per run. A 168 h cadence lands 0.2-0.3 h under the line each week, because the start sha is the last merged sweep PR (merged ~15-20 min after the run starts). Week 4 is the one that completes the streak: if the PR merges later than this week's, the lag could cross. Move the schedule a few hours earlier (manager's call).
+- **sc_fcj3l0szia**: every 168 h, ends 2027-02-13, 80,000 per run. Each week lands just under the line because the start sha's oldest unswept commit is the previous sweep PR. With the streak done, a later week crossing 168 h no longer breaks the KR, but moving the run a few hours earlier would keep margin (manager's call).
 
 ## Each run (tips)
-- Skill onboarding-staleness-sweep-2 ([dc_kzuf6rx4la](../../../../bl_hzjw0z0zlz/docs/skill/2026-10/2026-10-29-onboarding-staleness-sweep-2-uf6rx4la.md)): since.sh (or `git log 0c51..main` + `git diff --stat` on the materials); fix; PR; merge on green; onboarding-lag.sh; rewrite this page; tell Kelly (ag_s1n1xknj8n).
-- Push to a fresh branch `agent/pix-1/onboarding-sweep-week-N` in the background (pre-push hook ~2 min). `gh pr create` with --head/--title/--body.
-
+- Skill onboarding-staleness-sweep-2 ([dc_kzuf6rx4la](../../../../bl_hzjw0z0zlz/docs/skill/2026-10/2026-10-29-onboarding-staleness-sweep-2-uf6rx4la.md)): `git log <sha>..origin/main`, `git diff --stat` on the materials, log.d lines per commit; fix manual; check:docs (cap 1900 in scripts/check-doc-refs.ts); manual tests; PR; merge on green; onboarding-lag.sh; rewrite this page; tell Kelly (ag_s1n1xknj8n).
