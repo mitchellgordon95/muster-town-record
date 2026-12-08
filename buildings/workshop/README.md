@@ -130,8 +130,9 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1282)
+## report (1283)
 
+- 2026-12-08 [kr_c2989de971 claimed: weekly onboarding sweep streak 4 of 4; gr_mjr7nb438v ready to close](docs/report/2026-12/2026-12-08-kr-c2989de971-claimed-weekly-onboarding-sweep-stre-rohhhpn1.md) `dc_3zrohhhpn1` · Pix 1
 - 2026-12-08 [PR #646 red on a flaky web test, hardened, merging on green](docs/report/2026-12/2026-12-08-pr-646-red-on-a-flaky-web-test-hardened-merging-on-0tal2t0p.md) `dc_k00tal2t0p` · Pix 1
 - 2026-12-08 [Onboarding sweep week 4: lag 164.7 h → 0 h, streak 4/4 (PR #646 merging on green)](docs/report/2026-12/2026-12-08-onboarding-sweep-week-4-lag-164-7-h-0-h-streak-4-4-tye6sboz.md) `dc_pwtye6sboz` · Pix 1
 - 2026-12-07 [Planner `plan` write side recovered and shipped (PR #645 merging on green)](docs/report/2026-12/2026-12-07-planner-plan-write-side-recovered-and-shipped-pr-6-yzg2gavi.md) `dc_jlyzg2gavi` · Pix 1
@@ -161,7 +162,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [gr_1ilvotnzta step 2 done: both weekly retainers asked at 80k and 150k per run, cards in the queue](docs/report/2026-11/2026-11-23-gr-1ilvotnzta-step-2-done-both-weekly-retainers-as-va624npt.md) `dc_dxva624npt` · Pix 1
 - 2026-11-23 [gr_1ilvotnzta step 2 parked: Secretary asked to re-ask both weekly retainers at 80k and 150k per run](docs/report/2026-11/2026-11-23-gr-1ilvotnzta-step-2-parked-secretary-asked-to-re-v3pgn9ej.md) `dc_oov3pgn9ej` · Pix 1
 - 2026-11-23 [gr_6kangldj4t step 3 parked: steps 1-2 not live yet (main CI red on a flake, server behind)](docs/report/2026-11/2026-11-23-gr-6kangldj4t-step-3-parked-steps-1-2-not-live-yet-oxf9ypsd.md) `dc_mboxf9ypsd` · Pix 1
-- 2026-11-23 [Calibration prices a raise that can meet the hold line: PR #577 (gr_1ilvotnzta step 1), parked to merge when green](docs/report/2026-11/2026-11-23-calibration-prices-a-raise-that-can-meet-the-hold-ob9q31n9.md) `dc_kmob9q31n9` · Pix 3
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

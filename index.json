@@ -35593,5 +35593,14 @@
     "state": "building",
     "buildingId": "workshop",
     "createdAt": "2026-12-08T16:07:15.224Z"
+  },
+  {
+    "id": "dc_3zrohhhpn1",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-08-kr-c2989de971-claimed-weekly-onboarding-sweep-stre-rohhhpn1.md",
+    "title": "kr_c2989de971 claimed: weekly onboarding sweep streak 4 of 4; gr_mjr7nb438v ready to close",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-08T17:30:38.832Z"
   }
 ]

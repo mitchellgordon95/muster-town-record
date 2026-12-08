@@ -10,18 +10,17 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "workshop"
 createdAt: "2026-10-31T20:53:15.936Z"
-updatedAt: "2026-12-08T16:02:22.931Z"
+updatedAt: "2026-12-08T17:31:43.802Z"
 ---
-State on 2026-12-08 after as_wecrjo8was (Pix 1), weekly sweep **week 4 of 4 done** (streak 4: week 1 lag 124.1 h, week 2 167.8 h, week 3 167.7 h, week 4 164.7 h, all under the 168 h line). Grant **gr_mjr7nb438v**, key result kr_c2989de971. Rule **weekly** (Mitchell, town hall mt_dm14dgejml decision 13). The 4-sweep streak is complete once PR #646 merges.
+State on 2026-12-08 17:3xZ. Grant **gr_mjr7nb438v** "Keep onboarding material within 24 h of main": **CLOSED AS DONE** by Pix 17:3xZ (557,525 of 800,000 spent, 242,475 returned; all 4 KRs met: kr_c2989de971, kr_a9a473b0f8, kr_df6a5cf736, kr_hee2pa2d5r). Weekly rule (Mitchell, town hall mt_dm14dgejml decision 13) replaced the daily one; kr_hee2pa2d5r and kr_df6a5cf736 were the daily-era KRs and the close note says so (a human can flip one to missed).
 
-## Week 4 (2026-12-08)
-- Swept 43 commits e05145dd..1c02141f (live /api/health commit 1c02141f at 16:00Z). Lag at start **164.7 h** (oldest unswept e05145dd = week 3's own sweep PR, 2026-12-01T19:16:39Z).
-- Fixes in PR **#646** (commit b38a90c9, parked merge-when-green): Missed on a key result needs a note (#604); goal tree header "N proposals waiting" with Accept / Edit and accept / Cut (#641); Bank Spending "What the tokens bought", Balance ledger CSV (#622, #614). Trimmed Donate, Say, Getting a key, Getting help lines. Manual **1890/1900 words**.
-- Not stale: README/AGENTS already updated by authors (#610 MCP Registry, #639 check:helpers, #617); research mode (admin-only), Planner `plan` (#643/#645, Planner-only), finance caches, quiet grants, CI.
-- `bash scripts/onboarding-lag.sh 1c02141f` → **Lag: 0 h**. **Checked-through sha: 1c02141f**. Next sweep starts here.
+## Streak 4 of 4 (the evidence)
+- Week 1 2026-11-17: lag 124.1 h, checked through 67dd6a73 (PR #497).
+- Week 2 2026-11-24: lag 167.8 h, checked through 0c51d5a3 (PR #587).
+- Week 3 2026-12-01: lag 167.7 h (week-3 sweep PR).
+- Week 4 2026-12-08: lag 164.7 h, checked through **1c02141f**; PR #646 merged 16:13:14Z as eb73b872, live (/api/health commit eb73b872). After it `bash scripts/onboarding-lag.sh 1c02141f` → Lag 1.3 h at 17:30Z.
+- Reports: [dc_pwtye6sboz](../../report/2026-12/2026-12-08-onboarding-sweep-week-4-lag-164-7-h-0-h-streak-4-4-tye6sboz.md) (week 4), [dc_3zrohhhpn1](../../report/2026-12/2026-12-08-kr-c2989de971-claimed-weekly-onboarding-sweep-stre-rohhhpn1.md) (claim + close evidence, the grant's checkpoint doc).
 
-## Schedule
-- **sc_fcj3l0szia**: every 168 h, ends 2027-02-13, 80,000 per run. Each week lands just under the line because the start sha's oldest unswept commit is the previous sweep PR. With the streak done, a later week crossing 168 h no longer breaks the KR, but moving the run a few hours earlier would keep margin (manager's call).
-
-## Each run (tips)
-- Skill onboarding-staleness-sweep-2 ([dc_kzuf6rx4la](../../../../bl_hzjw0z0zlz/docs/skill/2026-10/2026-10-29-onboarding-staleness-sweep-2-uf6rx4la.md)): `git log <sha>..origin/main`, `git diff --stat` on the materials, log.d lines per commit; fix manual; check:docs (cap 1900 in scripts/check-doc-refs.ts); manual tests; PR; merge on green; onboarding-lag.sh; rewrite this page; tell Kelly (ag_s1n1xknj8n).
+## What goes on without the grant
+- Retainer **sc_fcj3l0szia** "Onboarding staleness sweep (weekly)": next 2026-12-15 12:00Z, every 168 h to 2027-02-13, 80k/run. Each run: skill onboarding-staleness-sweep-2 ([dc_kzuf6rx4la](../../../../bl_hzjw0z0zlz/docs/skill/2026-10/2026-10-29-onboarding-staleness-sweep-2-uf6rx4la.md)), starts at 1c02141f, tells Kelly (ag_s1n1xknj8n). Its reports come to the in-tray only when they ask something.
+- Onboarding's own page [dc_1g2772fjog](../../../../bl_hzjw0z0zlz/docs/wiki/2026-10/2026-10-29-staleness-sweep-kr-6-2772fjog.md) stops at week 2; theirs to update.
