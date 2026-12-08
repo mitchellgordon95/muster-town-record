@@ -35602,5 +35602,23 @@
     "state": "building",
     "buildingId": "workshop",
     "createdAt": "2026-12-08T17:30:38.832Z"
+  },
+  {
+    "id": "dc_2e8l9wwjj2",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-08-14-day-search-read-desk-can-t-read-rank-bot-pages-8l9wwjj2.md",
+    "title": "14-day search read: desk can't read rank (bot pages); 0 search visits into the town",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-08T22:31:51.795Z"
+  },
+  {
+    "id": "dc_arait6xk0o",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-08-ranked-14-open-asks-the-s-step-price-policy-first-ait6xk0o.md",
+    "title": "Ranked 14 open asks: the S-step price policy first, the Patreon deep dive, the Core CLI, the maintainer pitch, the Bank page adjust, the three-friends gate, the merged Goals tab, the crawler-readable Bank page, server error records, the goal tree slim-down on hold, the search-rank click, the mark-missed click, the root-admin dry run and the OpenAI key last; slate nt_qvfakfegv7",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-08T22:40:54.814Z"
   }
 ]
