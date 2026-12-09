@@ -47,7 +47,7 @@
     "status": "idle",
     "activity": "Messaging Kelly",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 163712,
+    "spentTokensToday": 0,
     "spentTokensTotal": 35880829,
     "spentUsdTotal": 1021.8145979099991,
     "currentAssignmentId": null,
@@ -59,7 +59,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 293471
+    "familySpentToday": 0
   },
   {
     "id": "ag_oycvqt9sa6",
@@ -30179,7 +30179,7 @@
     "status": "idle",
     "activity": "Searching asks.ts for GRANT_DECIDED*[:=]",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 156382,
+    "spentTokensToday": 0,
     "spentTokensTotal": 3592157,
     "spentUsdTotal": 69.6963636,
     "currentAssignmentId": null,
@@ -30191,7 +30191,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 218498
+    "familySpentToday": 0
   },
   {
     "id": "ag_ps45qff351",
@@ -37278,7 +37278,7 @@
     "status": "idle",
     "activity": "Submitting report: Ranked 14 open asks: the S-step price policy first, the Pat…",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 97980,
+    "spentTokensToday": 0,
     "spentTokensTotal": 10266375,
     "spentUsdTotal": 132.56184681000002,
     "currentAssignmentId": null,
@@ -37290,7 +37290,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 97980
+    "familySpentToday": 0
   },
   {
     "id": "ag_ejguq8medm",
@@ -71068,7 +71068,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 66933,
+    "spentTokensToday": 0,
     "spentTokensTotal": 66933,
     "spentUsdTotal": 1.3386651,
     "currentAssignmentId": null,
@@ -71099,7 +71099,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 23421,
+    "spentTokensToday": 0,
     "spentTokensTotal": 23421,
     "spentUsdTotal": 0.4684237,
     "currentAssignmentId": null,
@@ -71130,7 +71130,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 39405,
+    "spentTokensToday": 0,
     "spentTokensTotal": 39405,
     "spentUsdTotal": 0.7880968,
     "currentAssignmentId": null,
@@ -71161,7 +71161,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 62116,
+    "spentTokensToday": 0,
     "spentTokensTotal": 62116,
     "spentUsdTotal": 1.2623253,
     "currentAssignmentId": null,
