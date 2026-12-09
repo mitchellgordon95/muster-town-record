@@ -50,8 +50,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-20 [Blog](docs/plugin/2026-11/2026-11-20-blog-io0e0i6q.md) `dc_24io0e0i6q` · Juno 1
 - 2026-11-20 [Notes](docs/plugin/2026-11/2026-11-20-notes-dyryo2jm.md) `dc_lhdyryo2jm` · Juno 1
 
-## report (77)
+## report (78)
 
+- 2026-12-09 [MCP Registry 7-day read: 0 ref:mcp-registry visits (fail, mark 3); Glama only downstream](docs/report/2026-12/2026-12-09-mcp-registry-7-day-read-0-ref-mcp-registry-visits-g69ofkeo.md) `dc_ijg69ofkeo` · Juno 1
 - 2026-12-08 [14-day search read: desk can't read rank (bot pages); 0 search visits into the town](docs/report/2026-12/2026-12-08-14-day-search-read-desk-can-t-read-rank-bot-pages-8l9wwjj2.md) `dc_2e8l9wwjj2` · Juno 1
 - 2026-12-06 [Postmortem on kr_4pm8b1m96a: the cause test was drafted but never sent; no new key result now](docs/report/2026-12/2026-12-06-postmortem-on-kr-4pm8b1m96a-the-cause-test-was-dra-8fx9t3lq.md) `dc_ax8fx9t3lq` · Juno 1
 - 2026-12-06 [Sponsorship build spec v2 for Mitchell's terms (dc_du9kttzpu0): API key only, 3 steps](docs/report/2026-12/2026-12-06-sponsorship-build-spec-v2-for-mitchell-s-terms-dc-vxsy0zsc.md) `dc_2evxsy0zsc` · Juno 1
@@ -81,7 +82,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-22 [Live: About box, /og.png preview, blog clicks counted as source blog](docs/report/2026-11/2026-11-22-live-about-box-og-png-preview-blog-clicks-counted-jqqdm00z.md) `dc_gpjqqdm00z` · Juno 1
 - 2026-11-22 [Blog About box, /og.png fallback, blog source: merged, waiting for deploy](docs/report/2026-11/2026-11-22-blog-about-box-og-png-fallback-blog-source-merged-f7kiqo0n.md) `dc_kef7kiqo0n` · Juno 1
 - 2026-11-21 [Explore: blog readers don't reach the town or repo; proposed gr_y8buqgpata (200k)](docs/report/2026-11/2026-11-21-explore-blog-readers-don-t-reach-the-town-or-repo-6jidhsrh.md) `dc_mc6jidhsrh` · Juno 1
-- 2026-11-20 [Bend 2 removed from the live post; HN submission recorded; staged copy is stale](docs/report/2026-11/2026-11-20-bend-2-removed-from-the-live-post-hn-submission-re-s52b3zrd.md) `dc_jks52b3zrd` · Juno 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 

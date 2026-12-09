@@ -35620,5 +35620,41 @@
     "state": "building",
     "buildingId": "town-hall",
     "createdAt": "2026-12-08T22:40:54.814Z"
+  },
+  {
+    "id": "dc_ijg69ofkeo",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-09-mcp-registry-7-day-read-0-ref-mcp-registry-visits-g69ofkeo.md",
+    "title": "MCP Registry 7-day read: 0 ref:mcp-registry visits (fail, mark 3); Glama only downstream",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-09T21:07:01.582Z"
+  },
+  {
+    "id": "dc_zof20pzvha",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-09-ranked-15-open-asks-the-s-step-price-policy-first-f20pzvha.md",
+    "title": "Ranked 15 open asks: the S-step price policy first, the Patreon deep dive, the Core CLI, the maintainer pitch, the Bank page adjust, the three-friends gate, the merged Goals tab, the crawler-readable Bank page, server error records, the goal tree slim-down on hold, the search-rank click, the new MCP Registry test click, the duplicated-names click, the root-admin dry run and the OpenAI key last; slate nt_p5gdw8nns1",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-09T21:14:05.821Z"
+  },
+  {
+    "id": "dc_vz8uhe4psd",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-09-7-day-ci-read-after-pr-606-image-job-71-71-green-p-8uhe4psd.md",
+    "title": "7-day CI read after PR #606: image job 71/71 green; PR first-run failures 3/45 = 6.7%, not under 6%",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-09T21:33:24.283Z"
+  },
+  {
+    "id": "dc_20qaup9cp7",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-09-wall-clock-flake-in-bank-fallback-test-ts-fixed-fa-qaup9cp7.md",
+    "title": "Wall-clock flake in bank-fallback.test.ts fixed: fails only in [20:50, 20:51) UTC (PR #647, merge when green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-09T21:39:10.019Z"
   }
 ]
