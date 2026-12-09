@@ -35656,5 +35656,14 @@
     "state": "building",
     "buildingId": "bl_vd69s5a1nh",
     "createdAt": "2026-12-09T21:39:10.019Z"
+  },
+  {
+    "id": "dc_3c4t8920qx",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-09-ranked-16-open-asks-the-s-step-price-policy-first-4t8920qx.md",
+    "title": "Ranked 16 open asks: the S-step price policy first, the Patreon deep dive, the Core CLI, the maintainer pitch, the Bank page adjust, the three-friends gate, the merged Goals tab, the crawler-readable Bank page, server error records, the goal tree slim-down on hold, the search-rank click, the MCP Registry test click, the new push-hook failure-rate click, the duplicated-names click, the root-admin dry run and the OpenAI key last; slate nt_yydqt40tm5",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-09T21:42:24.093Z"
   }
 ]
