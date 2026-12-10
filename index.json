@@ -35665,5 +35665,23 @@
     "state": "building",
     "buildingId": "town-hall",
     "createdAt": "2026-12-09T21:42:24.093Z"
+  },
+  {
+    "id": "dc_5ccjjnf2cg",
+    "path": "buildings/bl_vd69s5a1nh/docs/wiki/2026-12/2026-12-10-desk-freshness-branch-per-chain-stale-node-modules-cjjnf2cg.md",
+    "title": "Desk freshness (branch per chain, stale node_modules)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-10T00:32:17.241Z"
+  },
+  {
+    "id": "dc_gd6cc0uzvh",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-10-7-day-desk-freshness-read-after-pr-617-0-of-79-ses-6cc0uzvh.md",
+    "title": "7-day desk-freshness read after PR #617: 0 of 79 sessions reused a branch; check.ts reinstalls a stale vitest",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-10T00:32:30.849Z"
   }
 ]

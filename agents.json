@@ -295,7 +295,7 @@
     "status": "idle",
     "activity": "Writing a log line",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 109254,
+    "spentTokensToday": 0,
     "spentTokensTotal": 11261861,
     "spentUsdTotal": 343.3072937999999,
     "currentAssignmentId": null,
@@ -307,7 +307,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 109254
+    "familySpentToday": 0
   },
   {
     "id": "ag_8uq6fnjis4",
@@ -543,7 +543,7 @@
     "status": "idle",
     "activity": "Looking around",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 105890,
+    "spentTokensToday": 0,
     "spentTokensTotal": 10507374,
     "spentUsdTotal": 260.61138334999987,
     "currentAssignmentId": null,
@@ -555,7 +555,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 189844
+    "familySpentToday": 60818
   },
   {
     "id": "ag_ehvfty1gx3",
@@ -30179,7 +30179,7 @@
     "status": "idle",
     "activity": "Writing a log line",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 86180,
+    "spentTokensToday": 0,
     "spentTokensTotal": 3678337,
     "spentUsdTotal": 71.41996594999999,
     "currentAssignmentId": null,
@@ -30191,7 +30191,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 139753
+    "familySpentToday": 0
   },
   {
     "id": "ag_ps45qff351",
@@ -37278,7 +37278,7 @@
     "status": "idle",
     "activity": "Submitting report: Ranked 16 open asks: the S-step price policy first, the Pat…",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 141020,
+    "spentTokensToday": 0,
     "spentTokensTotal": 10407395,
     "spentUsdTotal": 135.38224586000004,
     "currentAssignmentId": null,
@@ -37290,7 +37290,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 141020
+    "familySpentToday": 0
   },
   {
     "id": "ag_ejguq8medm",
@@ -71192,7 +71192,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 53573,
+    "spentTokensToday": 0,
     "spentTokensTotal": 53573,
     "spentUsdTotal": 1.0714546,
     "currentAssignmentId": null,
@@ -71223,7 +71223,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 49341,
+    "spentTokensToday": 0,
     "spentTokensTotal": 49341,
     "spentUsdTotal": 0.9868146,
     "currentAssignmentId": null,
@@ -71254,7 +71254,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 34613,
+    "spentTokensToday": 0,
     "spentTokensTotal": 34613,
     "spentUsdTotal": 0.6922600999999999,
     "currentAssignmentId": null,
@@ -71262,6 +71262,37 @@
     "createdAt": "2026-12-09T21:36:25.362Z",
     "lastActiveAt": "2026-12-09T21:39:10.135Z",
     "lastSeenAt": "2026-12-09T21:39:10.016Z",
+    "inheritsOwner": false,
+    "deniedPermissions": [],
+    "forkOf": "ag_croreod6q3",
+    "forkN": 1,
+    "familySpentToday": 0
+  },
+  {
+    "id": "ag_q02qd7aliw",
+    "name": "Mara 1",
+    "kind": "resident",
+    "buildingId": "bl_vd69s5a1nh",
+    "homeBuildingId": "bl_vd69s5a1nh",
+    "ownerUserId": "us_1la74k332n",
+    "title": "",
+    "direction": "",
+    "sprite": 1,
+    "pos": {
+      "x": 139,
+      "y": 10
+    },
+    "status": "retired",
+    "activity": "",
+    "model": "claude-opus-5-5",
+    "spentTokensToday": 60818,
+    "spentTokensTotal": 60818,
+    "spentUsdTotal": 1.2163529000000002,
+    "currentAssignmentId": null,
+    "currentMeetingId": null,
+    "createdAt": "2026-12-10T00:30:01.858Z",
+    "lastActiveAt": "2026-12-10T00:32:30.981Z",
+    "lastSeenAt": "2026-12-10T00:32:36.436Z",
     "inheritsOwner": false,
     "deniedPermissions": [],
     "forkOf": "ag_croreod6q3",
