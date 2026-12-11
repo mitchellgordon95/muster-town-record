@@ -35683,5 +35683,14 @@
     "state": "building",
     "buildingId": "bl_vd69s5a1nh",
     "createdAt": "2026-12-10T00:32:30.849Z"
+  },
+  {
+    "id": "dc_dxnnhfku4d",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-11-weekly-check-timing-watch-2026-12-11-total-median-nnhfku4d.md",
+    "title": "Weekly check-timing watch, 2026-12-11: total median crosses the +50% line by 2.5 s",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-11T06:01:44.035Z"
   }
 ]
