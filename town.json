@@ -48,8 +48,8 @@
   "publish": {
     "repoUrl": "https://github.com/mitchellgordon95/muster-town-record.git",
     "tokenSet": false,
-    "lastPushAt": "2026-12-11T05:42:06.935Z",
-    "lastPushCommit": "7f2f0369fbba889438351fd459918d16cbaf8125",
+    "lastPushAt": "2026-12-11T06:42:06.415Z",
+    "lastPushCommit": "ba6b794910e3afc7259779bf862e52d79a442c54",
     "lastPushError": null
   }
 }
