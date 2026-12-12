@@ -35692,5 +35692,14 @@
     "state": "building",
     "buildingId": "bl_vd69s5a1nh",
     "createdAt": "2026-12-11T06:01:44.035Z"
+  },
+  {
+    "id": "dc_0f3at40k03",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-12-nothing-rendered-kelly-rendered-the-dry-run-need-h-3at40k03.md",
+    "title": "Nothing rendered: Kelly rendered the dry-run need herself as ak_w535bofpsh one minute into the run",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-12T22:42:00.743Z"
   }
 ]
