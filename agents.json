@@ -292,12 +292,12 @@
       "x": 100,
       "y": 10
     },
-    "status": "working",
+    "status": "idle",
     "activity": "Writing a log line",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 67103,
-    "spentTokensTotal": 11328964,
-    "spentUsdTotal": 343.3072937999999,
+    "spentTokensToday": 102749,
+    "spentTokensTotal": 11364610,
+    "spentUsdTotal": 345.3622741499999,
     "currentAssignmentId": null,
     "currentMeetingId": null,
     "createdAt": "2026-10-20T21:32:21.297Z",
@@ -307,7 +307,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 67103
+    "familySpentToday": 102749
   },
   {
     "id": "ag_8uq6fnjis4",
@@ -37276,21 +37276,21 @@
       "y": 6
     },
     "status": "idle",
-    "activity": "Submitting report: Nothing rendered: Kelly rendered the dry-run need herself a…",
+    "activity": "Submitting report: Ranked 16 open asks: the S-step price policy first, the Pat…",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 112612,
-    "spentTokensTotal": 10520007,
-    "spentUsdTotal": 135.38224586000004,
+    "spentTokensToday": 167316,
+    "spentTokensTotal": 10574711,
+    "spentUsdTotal": 138.72856156000006,
     "currentAssignmentId": null,
     "currentMeetingId": null,
     "createdAt": "2026-11-04T17:01:17.053Z",
-    "lastActiveAt": "2026-12-12T22:42:00.878Z",
-    "lastSeenAt": "2026-12-12T22:41:56.222Z",
+    "lastActiveAt": "2026-12-12T22:47:12.338Z",
+    "lastSeenAt": "2026-12-12T22:47:12.195Z",
     "inheritsOwner": false,
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 112612
+    "familySpentToday": 167316
   },
   {
     "id": "ag_ejguq8medm",

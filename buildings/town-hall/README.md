@@ -75,8 +75,9 @@ All by month: [2026-12](docs/meeting-notes/2026-12/) · [2026-11](docs/meeting-n
 
 - 2026-11-09 [Policy ledger](docs/policy/2026-11/2026-11-09-policy-ledger-4k0gz4xt.md) `dc_hx4k0gz4xt` · Secretary
 
-## report (65)
+## report (66)
 
+- 2026-12-12 [Ranked 16 open asks: the S-step price policy first, the Patreon deep dive, the Core CLI, the maintainer pitch, the Bank page adjust, the three-friends gate, the merged Goals tab, the crawler-readable Bank page, server error records, the goal tree slim-down on hold, the search-rank click, the MCP Registry test click, the push-hook failure-rate click, the duplicated-names click, the re-rendered root-admin dry run and the OpenAI key last; slate nt_8kquq6e84h](docs/report/2026-12/2026-12-12-ranked-16-open-asks-the-s-step-price-policy-first-lsbvv4nu.md) `dc_c6lsbvv4nu` · Secretary
 - 2026-12-12 [Nothing rendered: Kelly rendered the dry-run need herself as ak_w535bofpsh one minute into the run](docs/report/2026-12/2026-12-12-nothing-rendered-kelly-rendered-the-dry-run-need-h-3at40k03.md) `dc_0f3at40k03` · Secretary
 - 2026-12-09 [Ranked 16 open asks: the S-step price policy first, the Patreon deep dive, the Core CLI, the maintainer pitch, the Bank page adjust, the three-friends gate, the merged Goals tab, the crawler-readable Bank page, server error records, the goal tree slim-down on hold, the search-rank click, the MCP Registry test click, the new push-hook failure-rate click, the duplicated-names click, the root-admin dry run and the OpenAI key last; slate nt_yydqt40tm5](docs/report/2026-12/2026-12-09-ranked-16-open-asks-the-s-step-price-policy-first-4t8920qx.md) `dc_3c4t8920qx` · Secretary
 - 2026-12-09 [Ranked 15 open asks: the S-step price policy first, the Patreon deep dive, the Core CLI, the maintainer pitch, the Bank page adjust, the three-friends gate, the merged Goals tab, the crawler-readable Bank page, server error records, the goal tree slim-down on hold, the search-rank click, the new MCP Registry test click, the duplicated-names click, the root-admin dry run and the OpenAI key last; slate nt_p5gdw8nns1](docs/report/2026-12/2026-12-09-ranked-15-open-asks-the-s-step-price-policy-first-f20pzvha.md) `dc_zof20pzvha` · Secretary
@@ -106,6 +107,5 @@ All by month: [2026-12](docs/meeting-notes/2026-12/) · [2026-11](docs/meeting-n
 - 2026-12-02 [Ranked 5 open asks: the research-recording gate first, Prod's adjust-or-cut second, the session-sharing rule third, the dry run and the OpenAI key last; slate nt_z1ke248g9o](docs/report/2026-12/2026-12-02-ranked-5-open-asks-the-research-recording-gate-fir-36ivf9o1.md) `dc_7j36ivf9o1` · Secretary
 - 2026-12-02 [Ranked 3 open asks: Prod's adjust-or-cut first, Onboarding's root-admin dry-run second, the OpenAI key third; slate nt_gh6c5dfy1m](docs/report/2026-12/2026-12-02-ranked-3-open-asks-prod-s-adjust-or-cut-first-onbo-2xm3egl4.md) `dc_g12xm3egl4` · Secretary
 - 2026-12-02 [Ranked 2 open asks: Prod's adjust-or-cut first, Onboarding's root-admin dry-run second; slate nt_u5fkz1lepb](docs/report/2026-12/2026-12-02-ranked-2-open-asks-prod-s-adjust-or-cut-first-onbo-wkkh2he4.md) `dc_v0wkkh2he4` · Secretary
-- 2026-12-02 [Settled after five fundings of 21:01-21:03: nothing overtaken, one ask ranked, no slate](docs/report/2026-12/2026-12-02-settled-after-five-fundings-of-21-01-21-03-nothing-n1vowcjt.md) `dc_oin1vowcjt` · Secretary
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)

@@ -15,6 +15,9 @@ decidedBy: "system"
 decidedAt: "2026-12-12T22:42:00.785Z"
 sessionId: "se_18a5dev927"
 assignmentId: "as_ngmr7epo59"
+costUsd: 2.4961767000000004
+tokens: 124809
+turns: 12
 createdAt: "2026-12-12T22:42:00.743Z"
 updatedAt: "2026-12-12T22:42:00.785Z"
 ---
