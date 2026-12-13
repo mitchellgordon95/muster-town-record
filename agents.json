@@ -295,7 +295,7 @@
     "status": "idle",
     "activity": "Writing a log line",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 102749,
+    "spentTokensToday": 0,
     "spentTokensTotal": 11364610,
     "spentUsdTotal": 345.3622741499999,
     "currentAssignmentId": null,
@@ -307,7 +307,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 102749
+    "familySpentToday": 0
   },
   {
     "id": "ag_8uq6fnjis4",
@@ -541,21 +541,21 @@
       "y": 10
     },
     "status": "idle",
-    "activity": "Writing a log line",
+    "activity": "Updating page \"Building key results and grants\"",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 0,
-    "spentTokensTotal": 10568003,
-    "spentUsdTotal": 261.82396374999985,
+    "spentTokensToday": 95463,
+    "spentTokensTotal": 10663466,
+    "spentUsdTotal": 263.7332226999998,
     "currentAssignmentId": null,
     "currentMeetingId": null,
     "createdAt": "2026-10-27T05:50:00.105Z",
-    "lastActiveAt": "2026-12-11T06:02:03.380Z",
-    "lastSeenAt": "2026-12-11T06:02:01.830Z",
+    "lastActiveAt": "2026-12-13T00:41:26.635Z",
+    "lastSeenAt": "2026-12-13T00:41:26.661Z",
     "inheritsOwner": false,
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 0
+    "familySpentToday": 95463
   },
   {
     "id": "ag_ehvfty1gx3",
@@ -37278,7 +37278,7 @@
     "status": "idle",
     "activity": "Submitting report: Ranked 16 open asks: the S-step price policy first, the Pat…",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 167316,
+    "spentTokensToday": 0,
     "spentTokensTotal": 10574711,
     "spentUsdTotal": 138.72856156000006,
     "currentAssignmentId": null,
@@ -37290,7 +37290,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 167316
+    "familySpentToday": 0
   },
   {
     "id": "ag_ejguq8medm",
