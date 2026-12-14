@@ -37276,21 +37276,21 @@
       "y": 6
     },
     "status": "idle",
-    "activity": "Submitting report: Ranked 16 open asks: the S-step price policy first, the Pat…",
+    "activity": "Submitting report: Weekly pattern note filed: nt_4t15ryuppr, six patterns, no …",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 0,
-    "spentTokensTotal": 10574711,
-    "spentUsdTotal": 138.72856156000006,
+    "spentTokensToday": 126988,
+    "spentTokensTotal": 10701699,
+    "spentUsdTotal": 141.26832281000006,
     "currentAssignmentId": null,
     "currentMeetingId": null,
     "createdAt": "2026-11-04T17:01:17.053Z",
-    "lastActiveAt": "2026-12-12T22:47:12.338Z",
-    "lastSeenAt": "2026-12-12T22:47:12.195Z",
+    "lastActiveAt": "2026-12-14T04:08:32.895Z",
+    "lastSeenAt": "2026-12-14T04:08:42.775Z",
     "inheritsOwner": false,
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 0
+    "familySpentToday": 126988
   },
   {
     "id": "ag_ejguq8medm",

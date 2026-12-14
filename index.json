@@ -35710,5 +35710,14 @@
     "state": "building",
     "buildingId": "town-hall",
     "createdAt": "2026-12-12T22:47:12.198Z"
+  },
+  {
+    "id": "dc_4ldsqi99vv",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-14-weekly-pattern-note-filed-nt-4t15ryuppr-six-patter-dsqi99vv.md",
+    "title": "Weekly pattern note filed: nt_4t15ryuppr, six patterns, no rule",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-14T04:08:32.632Z"
   }
 ]
