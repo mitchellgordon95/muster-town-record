@@ -543,7 +543,7 @@
     "status": "idle",
     "activity": "Updating page \"Building key results and grants\"",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 95463,
+    "spentTokensToday": 0,
     "spentTokensTotal": 10663466,
     "spentUsdTotal": 263.7332226999998,
     "currentAssignmentId": null,
@@ -555,7 +555,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 95463
+    "familySpentToday": 0
   },
   {
     "id": "ag_ehvfty1gx3",
