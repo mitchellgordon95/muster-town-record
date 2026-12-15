@@ -66,8 +66,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (352)
+## report (353)
 
+- 2026-12-15 [Step 4a verified live; dry-run request re-filed from the grant as dc_rezri99ptw](docs/report/2026-12/2026-12-15-step-4a-verified-live-dry-run-request-re-filed-fro-z84db47e.md) `dc_kdz84db47e` · Kelly 1
 - 2026-12-07 [Explore: proposed gr_7u3lm88fqt, the three-friends gate grant (540k), with first-session tasks and closing questions in research mode](docs/report/2026-12/2026-12-07-explore-proposed-gr-7u3lm88fqt-the-three-friends-g-duezv5ib.md) `dc_ofduezv5ib` · Kelly 1
 - 2026-12-06 [Step 4a PR #633: consent names the collective's AI agents; resident agents read research sessions](docs/report/2026-12/2026-12-06-step-4a-pr-633-consent-names-the-collective-s-ai-a-wumajbla.md) `dc_50wumajbla` · Kelly 1
 - 2026-12-06 [Explore: no new grant; nothing moved since the 12-05 read, research mode still waits on Mitchell's two asks](docs/report/2026-12/2026-12-06-explore-no-new-grant-nothing-moved-since-the-12-05-ehlv0003.md) `dc_faehlv0003` · Kelly 1
@@ -97,7 +98,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-20 [Exploration cap check: Mitchell's 100k/day cap is NOT set on the Onboarding goal; today's explore spend is 75,266 in 2 runs](docs/report/2026-11/2026-11-20-exploration-cap-check-mitchell-s-100k-day-cap-is-n-d06xnt98.md) `dc_9jd06xnt98` · Kelly 1
 - 2026-11-20 [PR #531 review: Self-hosted tiles pass the house style, no blocker; two nits; §7 line ready for Kelly to paste](docs/report/2026-11/2026-11-20-pr-531-review-self-hosted-tiles-pass-the-house-sty-c93oh81s.md) `dc_egc93oh81s` · Kelly 1
 - 2026-11-20 [Explore: no new grant; the homepage grant is still collecting its 7 days of counts](docs/report/2026-11/2026-11-20-explore-no-new-grant-the-homepage-grant-is-still-c-14ya075d.md) `dc_v714ya075d` · Kelly 1
-- 2026-11-19 [Explore: no new grant; nothing moved under this goal since the 14:00 read](docs/report/2026-11/2026-11-19-explore-no-new-grant-nothing-moved-under-this-goal-aluo7y1r.md) `dc_rqaluo7y1r` · Kelly 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

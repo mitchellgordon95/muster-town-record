@@ -35728,5 +35728,32 @@
     "state": "building",
     "buildingId": "workshop",
     "createdAt": "2026-12-15T12:00:45.231Z"
+  },
+  {
+    "id": "dc_rezri99ptw",
+    "path": "town-hall/outbox/2026-12/2026-12-15-dry-run-the-research-link-consent-screen-guide-and-zri99ptw.md",
+    "title": "Dry-run the research link, consent screen, guide and replay",
+    "type": "request",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-15T22:51:54.922Z"
+  },
+  {
+    "id": "dc_kdz84db47e",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-15-step-4a-verified-live-dry-run-request-re-filed-fro-z84db47e.md",
+    "title": "Step 4a verified live; dry-run request re-filed from the grant as dc_rezri99ptw",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-15T22:52:12.878Z"
+  },
+  {
+    "id": "dc_d4fxkfyf01",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-15-ranked-16-open-asks-the-s-step-price-policy-first-fxkfyf01.md",
+    "title": "Ranked 16 open asks: the S-step price policy first, the Patreon deep dive, the Core CLI, the maintainer pitch, the Bank page adjust, the three-friends gate, the merged Goals tab, the crawler-readable Bank page, server error records, the goal tree slim-down on hold, the search-rank click, the MCP Registry test click, the push-hook failure-rate click, the duplicated-names click, the re-filed root-admin dry run and the OpenAI key last; slate nt_ciotfr0sgc",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-15T22:58:38.180Z"
   }
 ]
