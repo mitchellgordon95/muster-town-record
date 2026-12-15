@@ -37278,7 +37278,7 @@
     "status": "idle",
     "activity": "Submitting report: Weekly pattern note filed: nt_4t15ryuppr, six patterns, no …",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 126988,
+    "spentTokensToday": 0,
     "spentTokensTotal": 10701699,
     "spentUsdTotal": 141.26832281000006,
     "currentAssignmentId": null,
@@ -37290,7 +37290,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 126988
+    "familySpentToday": 0
   },
   {
     "id": "ag_ejguq8medm",
