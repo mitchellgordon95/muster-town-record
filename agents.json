@@ -59,7 +59,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 39766
+    "familySpentToday": 0
   },
   {
     "id": "ag_oycvqt9sa6",
@@ -295,7 +295,7 @@
     "status": "idle",
     "activity": "Updating page \"UX research mode (Mitchell, 2026-11-24)\"",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 158745,
+    "spentTokensToday": 0,
     "spentTokensTotal": 11523355,
     "spentUsdTotal": 348.5371673499999,
     "currentAssignmentId": null,
@@ -307,7 +307,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 198608
+    "familySpentToday": 0
   },
   {
     "id": "ag_8uq6fnjis4",
@@ -37278,7 +37278,7 @@
     "status": "idle",
     "activity": "Submitting report: Ranked 16 open asks: the S-step price policy first, the Pat…",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 97893,
+    "spentTokensToday": 0,
     "spentTokensTotal": 10799592,
     "spentUsdTotal": 143.22619141000007,
     "currentAssignmentId": null,
@@ -37290,7 +37290,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 97893
+    "familySpentToday": 0
   },
   {
     "id": "ag_ejguq8medm",
@@ -71347,7 +71347,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 39766,
+    "spentTokensToday": 0,
     "spentTokensTotal": 39766,
     "spentUsdTotal": 0.7953287,
     "currentAssignmentId": null,
@@ -71378,7 +71378,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 39863,
+    "spentTokensToday": 0,
     "spentTokensTotal": 39863,
     "spentUsdTotal": 0.7972623000000002,
     "currentAssignmentId": null,
