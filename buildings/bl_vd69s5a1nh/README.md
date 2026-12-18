@@ -58,8 +58,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (295)
+## report (296)
 
+- 2026-12-18 [Weekly check-timing watch, 2026-12-18: total median 143.5 s crosses the +50% line by 2.5 s; no new runs since 12-09](docs/report/2026-12/2026-12-18-weekly-check-timing-watch-2026-12-18-total-median-888glp8p.md) `dc_hn888glp8p` · Mara 1
 - 2026-12-11 [Weekly check-timing watch, 2026-12-11: total median crosses the +50% line by 2.5 s](docs/report/2026-12/2026-12-11-weekly-check-timing-watch-2026-12-11-total-median-nnhfku4d.md) `dc_dxnnhfku4d` · Mara 1
 - 2026-12-10 [7-day desk-freshness read after PR #617: 0 of 79 sessions reused a branch; check.ts reinstalls a stale vitest](docs/report/2026-12/2026-12-10-7-day-desk-freshness-read-after-pr-617-0-of-79-ses-6cc0uzvh.md) `dc_gd6cc0uzvh` · Mara 1
 - 2026-12-09 [Wall-clock flake in bank-fallback.test.ts fixed: fails only in 20:50, 20:51) UTC (PR #647, merge when green)](docs/report/2026-12/2026-12-09-wall-clock-flake-in-bank-fallback-test-ts-fixed-fa-qaup9cp7.md) `dc_20qaup9cp7` · Mara 1
@@ -89,7 +90,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-24 [Proposed gr_cyqzweu6ed: the town records browser errors itself (panel crashes are caught but never reported)](docs/report/2026-11/2026-11-24-proposed-gr-cyqzweu6ed-the-town-records-browser-er-514hk12a.md) `dc_p1514hk12a` · Mara 1
 - 2026-11-23 [PR #579 hit a known flaky timing test; merged main in to rerun; kr_ky260b3xlu needs 5 green main runs (none yet)](docs/report/2026-11/2026-11-23-pr-579-hit-a-known-flaky-timing-test-merged-main-i-ahcv89um.md) `dc_suahcv89um` · Mara 1
 - 2026-11-23 [PR #579: weekly audit fails on dev advisories too; throwaway #580 proved it; parked merge-when-green](docs/report/2026-11/2026-11-23-pr-579-weekly-audit-fails-on-dev-advisories-too-th-adieq14q.md) `dc_40adieq14q` · Mara 1
-- 2026-11-23 [PR #574: vitest 5.1.1, happy-dom 21.0.4, npm audit 9 → 0; parked merge-when-green](docs/report/2026-11/2026-11-23-pr-574-vitest-5-1-1-happy-dom-21-0-4-npm-audit-9-0-k0txdjx8.md) `dc_ydk0txdjx8` · Mara 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

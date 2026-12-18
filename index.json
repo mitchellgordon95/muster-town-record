@@ -35755,5 +35755,14 @@
     "state": "building",
     "buildingId": "town-hall",
     "createdAt": "2026-12-15T22:58:38.180Z"
+  },
+  {
+    "id": "dc_hn888glp8p",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-18-weekly-check-timing-watch-2026-12-18-total-median-888glp8p.md",
+    "title": "Weekly check-timing watch, 2026-12-18: total median 143.5 s crosses the +50% line by 2.5 s; no new runs since 12-09",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-18T06:01:29.082Z"
   }
 ]
