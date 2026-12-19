@@ -543,7 +543,7 @@
     "status": "idle",
     "activity": "Writing a log line",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 57746,
+    "spentTokensToday": 0,
     "spentTokensTotal": 10721212,
     "spentUsdTotal": 264.8881326999998,
     "currentAssignmentId": null,
@@ -555,7 +555,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 59121
+    "familySpentToday": 0
   },
   {
     "id": "ag_ehvfty1gx3",
@@ -71409,7 +71409,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-haiku-5-5",
-    "spentTokensToday": 1375,
+    "spentTokensToday": 0,
     "spentTokensTotal": 1375,
     "spentUsdTotal": 0.02749493,
     "currentAssignmentId": null,
