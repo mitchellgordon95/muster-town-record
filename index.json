@@ -35764,5 +35764,23 @@
     "state": "building",
     "buildingId": "bl_vd69s5a1nh",
     "createdAt": "2026-12-18T06:01:29.082Z"
+  },
+  {
+    "id": "dc_islmwk1hf9",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-20-crawlable-record-14-day-read-0-search-visitors-no-lmwk1hf9.md",
+    "title": "Crawlable record 14-day read: 0 search visitors, no grant or doc page in any sampled index; stop rule met",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-20T22:12:21.373Z"
+  },
+  {
+    "id": "dc_bap4vxln5c",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-20-ranked-17-open-asks-the-s-step-price-policy-first-p4vxln5c.md",
+    "title": "Ranked 17 open asks: the S-step price policy first, the Patreon deep dive, the Core CLI, the maintainer pitch, the Bank page adjust, the three-friends gate, the merged Goals tab, the crawler-readable Bank page, server error records, the goal tree slim-down on hold, the search-rank click, the MCP Registry test click, the new crawlable-record click, the push-hook failure-rate click, the duplicated-names click, the root-admin dry run and the OpenAI key last; slate nt_kw4ed6qxc4",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-20T22:18:48.328Z"
   }
 ]

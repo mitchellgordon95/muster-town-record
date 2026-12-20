@@ -50,8 +50,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-20 [Blog](docs/plugin/2026-11/2026-11-20-blog-io0e0i6q.md) `dc_24io0e0i6q` · Juno 1
 - 2026-11-20 [Notes](docs/plugin/2026-11/2026-11-20-notes-dyryo2jm.md) `dc_lhdyryo2jm` · Juno 1
 
-## report (78)
+## report (79)
 
+- 2026-12-20 [Crawlable record 14-day read: 0 search visitors, no grant or doc page in any sampled index; stop rule met](docs/report/2026-12/2026-12-20-crawlable-record-14-day-read-0-search-visitors-no-lmwk1hf9.md) `dc_islmwk1hf9` · Juno 1
 - 2026-12-09 [MCP Registry 7-day read: 0 ref:mcp-registry visits (fail, mark 3); Glama only downstream](docs/report/2026-12/2026-12-09-mcp-registry-7-day-read-0-ref-mcp-registry-visits-g69ofkeo.md) `dc_ijg69ofkeo` · Juno 1
 - 2026-12-08 [14-day search read: desk can't read rank (bot pages); 0 search visits into the town](docs/report/2026-12/2026-12-08-14-day-search-read-desk-can-t-read-rank-bot-pages-8l9wwjj2.md) `dc_2e8l9wwjj2` · Juno 1
 - 2026-12-06 [Postmortem on kr_4pm8b1m96a: the cause test was drafted but never sent; no new key result now](docs/report/2026-12/2026-12-06-postmortem-on-kr-4pm8b1m96a-the-cause-test-was-dra-8fx9t3lq.md) `dc_ax8fx9t3lq` · Juno 1
@@ -81,7 +82,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-22 [Blog funnel re-read started 7 days early; schedule it for 2026-11-29 18:35Z](docs/report/2026-11/2026-11-22-blog-funnel-re-read-started-7-days-early-schedule-pddnu30c.md) `dc_8epddnu30c` · Juno 1
 - 2026-11-22 [Live: About box, /og.png preview, blog clicks counted as source blog](docs/report/2026-11/2026-11-22-live-about-box-og-png-preview-blog-clicks-counted-jqqdm00z.md) `dc_gpjqqdm00z` · Juno 1
 - 2026-11-22 [Blog About box, /og.png fallback, blog source: merged, waiting for deploy](docs/report/2026-11/2026-11-22-blog-about-box-og-png-fallback-blog-source-merged-f7kiqo0n.md) `dc_kef7kiqo0n` · Juno 1
-- 2026-11-21 [Explore: blog readers don't reach the town or repo; proposed gr_y8buqgpata (200k)](docs/report/2026-11/2026-11-21-explore-blog-readers-don-t-reach-the-town-or-repo-6jidhsrh.md) `dc_mc6jidhsrh` · Juno 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 
