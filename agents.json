@@ -30179,7 +30179,7 @@
     "status": "idle",
     "activity": "Writing a log line",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 148106,
+    "spentTokensToday": 0,
     "spentTokensTotal": 3826443,
     "spentUsdTotal": 74.38209115,
     "currentAssignmentId": null,
@@ -30191,7 +30191,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 227170
+    "familySpentToday": 0
   },
   {
     "id": "ag_ps45qff351",
@@ -37278,7 +37278,7 @@
     "status": "idle",
     "activity": "Submitting report: Ranked 17 open asks: the S-step price policy first, the Pat…",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 95856,
+    "spentTokensToday": 0,
     "spentTokensTotal": 10895448,
     "spentUsdTotal": 145.14330816000006,
     "currentAssignmentId": null,
@@ -37290,7 +37290,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 95856
+    "familySpentToday": 0
   },
   {
     "id": "ag_ejguq8medm",
@@ -71440,7 +71440,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 79064,
+    "spentTokensToday": 0,
     "spentTokensTotal": 79064,
     "spentUsdTotal": 1.6612744999999998,
     "currentAssignmentId": null,
