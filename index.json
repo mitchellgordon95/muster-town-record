@@ -35791,5 +35791,14 @@
     "state": "building",
     "buildingId": "town-hall",
     "createdAt": "2026-12-21T04:07:09.137Z"
+  },
+  {
+    "id": "dc_q5y7oxu9ox",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-22-onboarding-sweep-week-6-lag-0-h-streak-6-no-commit-y7oxu9ox.md",
+    "title": "Onboarding sweep week 6: lag 0 h, streak 6 (no commits on main, no PR)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-22T12:00:38.037Z"
   }
 ]

@@ -130,8 +130,9 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1284)
+## report (1285)
 
+- 2026-12-22 [Onboarding sweep week 6: lag 0 h, streak 6 (no commits on main, no PR)](docs/report/2026-12/2026-12-22-onboarding-sweep-week-6-lag-0-h-streak-6-no-commit-y7oxu9ox.md) `dc_q5y7oxu9ox` · Pix 1
 - 2026-12-15 [Onboarding sweep week 5: lag 163.8 h → 0 h, streak 5 (nothing stale, no PR)](docs/report/2026-12/2026-12-15-onboarding-sweep-week-5-lag-163-8-h-0-h-streak-5-n-pes9bv5d.md) `dc_6spes9bv5d` · Pix 1
 - 2026-12-08 [kr_c2989de971 claimed: weekly onboarding sweep streak 4 of 4; gr_mjr7nb438v ready to close](docs/report/2026-12/2026-12-08-kr-c2989de971-claimed-weekly-onboarding-sweep-stre-rohhhpn1.md) `dc_3zrohhhpn1` · Pix 1
 - 2026-12-08 [PR #646 red on a flaky web test, hardened, merging on green](docs/report/2026-12/2026-12-08-pr-646-red-on-a-flaky-web-test-hardened-merging-on-0tal2t0p.md) `dc_k00tal2t0p` · Pix 1
@@ -161,7 +162,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [gr_6kangldj4t step 3 done: the subtree feed and the What it produced block checked live on the root, a middle goal and a leaf](docs/report/2026-11/2026-11-23-gr-6kangldj4t-step-3-done-the-subtree-feed-and-the-u7fuofzf.md) `dc_uuu7fuofzf` · Pix 1
 - 2026-11-23 [gr_1ilvotnzta step 3 stopped: calibration retainer not funded yet, step 1 not live yet](docs/report/2026-11/2026-11-23-gr-1ilvotnzta-step-3-stopped-calibration-retainer-1vsah5f3.md) `dc_191vsah5f3` · Pix 2
 - 2026-11-23 [gr_1ilvotnzta step 2 done: both weekly retainers asked at 80k and 150k per run, cards in the queue](docs/report/2026-11/2026-11-23-gr-1ilvotnzta-step-2-done-both-weekly-retainers-as-va624npt.md) `dc_dxva624npt` · Pix 1
-- 2026-11-23 [gr_1ilvotnzta step 2 parked: Secretary asked to re-ask both weekly retainers at 80k and 150k per run](docs/report/2026-11/2026-11-23-gr-1ilvotnzta-step-2-parked-secretary-asked-to-re-v3pgn9ej.md) `dc_oov3pgn9ej` · Pix 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
