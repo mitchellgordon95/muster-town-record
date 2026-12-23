@@ -36862,5 +36862,14 @@
     "state": "building",
     "buildingId": "bl_t7slw19vgg",
     "createdAt": "2026-12-23T22:40:05.636Z"
+  },
+  {
+    "id": "dc_rgawme85vy",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-23-live-check-of-gr-3puhm1vleo-census-14-14-pass-no-r-awme85vy.md",
+    "title": "Live check of gr_3puhm1vleo: census 14/14 pass; no running step to see; PR #675 merged, not yet live",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-23T22:50:24.294Z"
   }
 ]
