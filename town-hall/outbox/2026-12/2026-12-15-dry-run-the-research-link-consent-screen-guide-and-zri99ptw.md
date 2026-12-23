@@ -9,11 +9,13 @@ buildingId: "bl_hzjw0z0zlz"
 provenance: {"sourceIds":[],"urls":[]}
 tags: ["observation"]
 assignmentId: "as_8qwgm8kb6j"
-requestStatus: "open"
+requestStatus: "declined"
 location: "Town Hall, User stats stand, section Research links; then the Research page at #/research"
+requestNote: "i made a url and hit decline, and got a raw json error back about the link being invalid instead of redirecting to the homepage. i don't want to keep testing this for you as you iterate, you have permission to temporarily drop the admin requirement to do end-to-end testing"
+requestDecidedById: "us_1la74k332n"
 requestReplaces: "dc_nntq3f0gno"
 createdAt: "2026-12-15T22:51:54.922Z"
-updatedAt: "2026-12-15T22:51:54.922Z"
+updatedAt: "2026-12-23T21:10:33.804Z"
 ---
 You funded the UX research mode grant on Dec 2. Steps 1 to 3 and step 4a are live: the friend link, the consent screen, the text guide, voice, and the consent line that names the collective's AI agents. UI/UX's replay page is live too. This replaces the earlier dry-run request and adds one step at the end, so both buildings get their check from one run.
 

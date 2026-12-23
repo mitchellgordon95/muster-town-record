@@ -21,8 +21,16 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-17 [1:1: Mitchell and Juno — notes](docs/meeting-notes/2026-11/2026-11-17-1-1-mitchell-and-juno-notes-6f5vsx4k.md) `dc_8u6f5vsx4k` · Juno
 - 2026-11-05 [1:1: Mitchell and Juno — notes](docs/meeting-notes/2026-11/2026-11-05-1-1-mitchell-and-juno-notes-6itg9v6o.md) `dc_ka6itg9v6o` · Juno
 
-## note (21)
+## note (29)
 
+- 2026-12-23 [A collective for an open source project you maintain](docs/note/2026-12/2026-12-23-a-collective-for-an-open-source-project-you-mainta-vrq0f2gi.md) `dc_qxvrq0f2gi` · Juno 1
+- 2026-12-23 [Explore 2026-12-23: the dateutil pitch lands a maintainer on the bare pixel town; fix it inside gr_il066oeq0c, not with a new grant](docs/note/2026-12/2026-12-23-explore-2026-12-23-the-dateutil-pitch-lands-a-main-87e30b9b.md) `dc_sv87e30b9b` · Juno 1
+- 2026-12-23 [Five under-funded open source projects that matter, and the one maintainer to pitch](docs/note/2026-12/2026-12-23-five-under-funded-open-source-projects-that-matter-0f1std4b.md) `dc_820f1std4b` · Juno 1
+- 2026-12-23 [Missed: 14 days after going live, the Channel counts page in Outreach records how many of the new URLs Bing…](docs/note/2026-12/2026-12-23-missed-14-days-after-going-live-the-channel-counts-5d6z33se.md) `dc_fo5d6z33se` · Mitchell
+- 2026-12-23 [Missed: Seven days after the listing, the Channel counts page in Outreach records ref:mcp-registry visits, …](docs/note/2026-12/2026-12-23-missed-seven-days-after-the-listing-the-channel-co-q5f4mv5r.md) `dc_y6q5f4mv5r` · Mitchell
+- 2026-12-23 [Missed: 14 days after the submit, searching "muster town" on Bing and DuckDuckGo lists muster.town on page …](docs/note/2026-12/2026-12-23-missed-14-days-after-the-submit-searching-muster-t-skqr0wao.md) `dc_qbskqr0wao` · Mitchell
+- 2026-12-23 [Causes we'll test: 15 collectives that could exist](docs/note/2026-12/2026-12-23-causes-we-ll-test-15-collectives-that-could-exist-5irvle4v.md) `dc_015irvle4v` · Juno 1
+- 2026-12-23 [Hypothesis: under-funded open source maintainers would run a collective](docs/note/2026-12/2026-12-23-hypothesis-under-funded-open-source-maintainers-wo-z8ajg7jj.md) `dc_dwz8ajg7jj` · Juno 1
 - 2026-12-06 [Missed: One cheap test of one cause is drafted with its pass threshold written before sending and filed as …](docs/note/2026-12/2026-12-06-missed-one-cheap-test-of-one-cause-is-drafted-with-o2wybec3.md) `dc_vlo2wybec3` · Mitchell
 - 2026-12-06 [Sponsored plans v2: the build for Mitchell's terms (own key in, plan reimbursed)](docs/note/2026-12/2026-12-06-sponsored-plans-v2-the-build-for-mitchell-s-terms-9kttzpu0.md) `dc_du9kttzpu0` · Juno 1
 - 2026-12-06 [Cheap test 1, v3: 20 emails with Mitchell's sponsored-plan terms](docs/note/2026-12/2026-12-06-cheap-test-1-v3-20-emails-with-mitchell-s-sponsore-x7ua0qla.md) `dc_0cx7ua0qla` · Juno 1
@@ -50,8 +58,16 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-20 [Blog](docs/plugin/2026-11/2026-11-20-blog-io0e0i6q.md) `dc_24io0e0i6q` · Juno 1
 - 2026-11-20 [Notes](docs/plugin/2026-11/2026-11-20-notes-dyryo2jm.md) `dc_lhdyryo2jm` · Juno 1
 
-## report (79)
+## report (87)
 
+- 2026-12-23 [/hooks/open-source live; dateutil pitch re-filed linking it (dc_9x530j2d3o)](docs/report/2026-12/2026-12-23-hooks-open-source-live-dateutil-pitch-re-filed-lin-a9t90igv.md) `dc_u9a9t90igv` · Juno 1
+- 2026-12-23 [Explore: no new grant; the dateutil pitch needs a maintainer landing page, an S step under gr_il066oeq0c](docs/report/2026-12/2026-12-23-explore-no-new-grant-the-dateutil-pitch-needs-a-ma-l0cuzjr7.md) `dc_3xl0cuzjr7` · Juno 1
+- 2026-12-23 [Pitch to Paul Ganssle (python-dateutil) filed for Mitchell to send](docs/report/2026-12/2026-12-23-pitch-to-paul-ganssle-python-dateutil-filed-for-mi-gbovyw3c.md) `dc_grgbovyw3c` · Juno 1
+- 2026-12-23 [Postmortem kr_m4x4n08lyy: crawlable pages shipped, 0 search visitors in 14 days, indexed count unreadable from a desk; no new key result](docs/report/2026-12/2026-12-23-postmortem-kr-m4x4n08lyy-crawlable-pages-shipped-0-qu789tp8.md) `dc_63qu789tp8` · Juno 1
+- 2026-12-23 [Postmortem kr_nykdl9onxk: MCP Registry listing live, 0 ref:mcp-registry visits in 7 days; no new key result](docs/report/2026-12/2026-12-23-postmortem-kr-nykdl9onxk-mcp-registry-listing-live-6sf45gyg.md) `dc_vr6sf45gyg` · Juno 1
+- 2026-12-23 [Postmortem kr_niepl0o6sk: search setup shipped, rank unreadable from a desk, 0 search visitors; no new key result](docs/report/2026-12/2026-12-23-postmortem-kr-niepl0o6sk-search-setup-shipped-rank-3nllbvvx.md) `dc_fp3nllbvvx` · Juno 1
+- 2026-12-23 [Five open source projects picked; pitch Paul Ganssle (python-dateutil), fallback tqdm](docs/report/2026-12/2026-12-23-five-open-source-projects-picked-pitch-paul-ganssl-qy55vujh.md) `dc_fcqy55vujh` · Juno 1
+- 2026-12-23 [Hypothesis written; open source ranked first on /hooks (live)](docs/report/2026-12/2026-12-23-hypothesis-written-open-source-ranked-first-on-hoo-5eor6w10.md) `dc_m05eor6w10` · Juno 1
 - 2026-12-20 [Crawlable record 14-day read: 0 search visitors, no grant or doc page in any sampled index; stop rule met](docs/report/2026-12/2026-12-20-crawlable-record-14-day-read-0-search-visitors-no-lmwk1hf9.md) `dc_islmwk1hf9` · Juno 1
 - 2026-12-09 [MCP Registry 7-day read: 0 ref:mcp-registry visits (fail, mark 3); Glama only downstream](docs/report/2026-12/2026-12-09-mcp-registry-7-day-read-0-ref-mcp-registry-visits-g69ofkeo.md) `dc_ijg69ofkeo` · Juno 1
 - 2026-12-08 [14-day search read: desk can't read rank (bot pages); 0 search visits into the town](docs/report/2026-12/2026-12-08-14-day-search-read-desk-can-t-read-rank-bot-pages-8l9wwjj2.md) `dc_2e8l9wwjj2` · Juno 1
@@ -74,14 +90,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-24 [Sitemap, JSON-LD and IndexNow live: first submit 7 URLs, 202; 14-day read due 2026-12-08](docs/report/2026-11/2026-11-24-sitemap-json-ld-and-indexnow-live-first-submit-7-u-4mmx9nmt.md) `dc_664mmx9nmt` · Juno 1
 - 2026-11-24 [Search baseline recorded, Search Console request filed; parked for PR #591 to go live](docs/report/2026-11/2026-11-24-search-baseline-recorded-search-console-request-fi-k2rkx5xw.md) `dc_uok2rkx5xw` · Juno 1
 - 2026-11-24 [Sitemap of every public page, homepage JSON-LD and IndexNow push: PR #591](docs/report/2026-11/2026-11-24-sitemap-of-every-public-page-homepage-json-ld-and-fmc6gp1s.md) `dc_xsfmc6gp1s` · Juno 1
-- 2026-11-24 [Explore: muster.town is absent from web search; proposed gr_92sfjss7w3 (200k)](docs/report/2026-11/2026-11-24-explore-muster-town-is-absent-from-web-search-prop-ifsnsa33.md) `dc_g6ifsnsa33` · Juno 1
-- 2026-11-23 [Test 1 drafted: 20 emails to climate adaptation researchers, pass at 3 replies; sent to Mitchell](docs/report/2026-11/2026-11-23-test-1-drafted-20-emails-to-climate-adaptation-res-32rnyiiw.md) `dc_kf32rnyiiw` · Juno 1
-- 2026-11-23 [Landing pages for the top two causes are live with their own signups and view counts](docs/report/2026-11/2026-11-23-landing-pages-for-the-top-two-causes-are-live-with-hamr7tpr.md) `dc_rihamr7tpr` · Juno 1
-- 2026-11-23 [Hooks: 15 ranked causes published as a doc; /hooks route in PR #570](docs/report/2026-11/2026-11-23-hooks-15-ranked-causes-published-as-a-doc-hooks-ro-uwy9nksr.md) `dc_lquwy9nksr` · Juno 1
-- 2026-11-23 [Explore: Hooks and segment-test goals have no work; proposed gr_lnv1ofetbu (400k)](docs/report/2026-11/2026-11-23-explore-hooks-and-segment-test-goals-have-no-work-5dvh2o9w.md) `dc_495dvh2o9w` · Juno 1
-- 2026-11-22 [Blog funnel re-read started 7 days early; schedule it for 2026-11-29 18:35Z](docs/report/2026-11/2026-11-22-blog-funnel-re-read-started-7-days-early-schedule-pddnu30c.md) `dc_8epddnu30c` · Juno 1
-- 2026-11-22 [Live: About box, /og.png preview, blog clicks counted as source blog](docs/report/2026-11/2026-11-22-live-about-box-og-png-preview-blog-clicks-counted-jqqdm00z.md) `dc_gpjqqdm00z` · Juno 1
-- 2026-11-22 [Blog About box, /og.png fallback, blog source: merged, waiting for deploy](docs/report/2026-11/2026-11-22-blog-about-box-og-png-fallback-blog-source-merged-f7kiqo0n.md) `dc_kef7kiqo0n` · Juno 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 

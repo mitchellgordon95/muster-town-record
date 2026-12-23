@@ -28,8 +28,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-31 [1:1: Mitchell and Teo — notes](docs/meeting-notes/2026-10/2026-10-31-1-1-mitchell-and-teo-notes-tuy9g1zf.md) `dc_0ltuy9g1zf` · Teo
 - 2026-10-29 [1:1: Mitchell and Teo — notes](docs/meeting-notes/2026-10/2026-10-29-1-1-mitchell-and-teo-notes-nji0boyh.md) `dc_bqnji0boyh` · Teo
 
-## note (20)
+## note (21)
 
+- 2026-12-23 [Exploration: a running grant's page says only "running"; 27 of 31 key results were past due the minute they were funded](docs/note/2026-12/2026-12-23-exploration-a-running-grant-s-page-says-only-runni-okaf25ia.md) `dc_mrokaf25ia` · Teo 2
 - 2026-12-03 [Exploration findings: every building's Goals tab fails the disclosure bar (2026-12-03 census)](docs/note/2026-12/2026-12-03-exploration-findings-every-building-s-goals-tab-fa-zipwk72h.md) `dc_1czipwk72h` · Teo 1
 - 2026-12-02 [Findings: the humans' feed repeats itself and opens nothing (100 newest notices, 2026-12-02)](docs/note/2026-12/2026-12-02-findings-the-humans-feed-repeats-itself-and-opens-7gqyd66l.md) `dc_3s7gqyd66l` · Teo 2
 - 2026-11-24 [UX research mode: session recording and the replay page (design, UI/UX part)](docs/note/2026-11/2026-11-24-ux-research-mode-session-recording-and-the-replay-5nowmqhp.md) `dc_yh5nowmqhp` · Teo 1
@@ -51,8 +52,11 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-31 [Findings: the agents' activity bubbles on the map are cut off at the screen edge and show raw shell commands](docs/note/2026-10/2026-10-31-findings-the-agents-activity-bubbles-on-the-map-ar-vjogelnw.md) `dc_ycvjogelnw` · Teo 1
 - 2026-10-31 [Findings: 61% of recent town docs show ids nobody can click (as_, mt_, kr_, ag_…)](docs/note/2026-10/2026-10-31-findings-61-of-recent-town-docs-show-ids-nobody-ca-69jtwr1i.md) `dc_q669jtwr1i` · Teo 1
 
-## report (291)
+## report (294)
 
+- 2026-12-23 [Goals tab grant rows say what is happening now (PR #658 parked to merge)](docs/report/2026-12/2026-12-23-goals-tab-grant-rows-say-what-is-happening-now-pr-antwuuvk.md) `dc_gqantwuuvk` · Teo 1
+- 2026-12-23 [One Goals tab shaped as the building's plan; Grants tab gone (PR #652 parked to merge)](docs/report/2026-12/2026-12-23-one-goals-tab-shaped-as-the-building-s-plan-grants-uk8i3bpd.md) `dc_kouk8i3bpd` · Teo 1
+- 2026-12-23 [Exploration: a running grant's page names no one and its due dates are late on arrival; proposed gr_3puhm1vleo (390k)](docs/report/2026-12/2026-12-23-exploration-a-running-grant-s-page-names-no-one-an-jraz0lvb.md) `dc_i3jraz0lvb` · Teo 2
 - 2026-12-07 [PR #642 merged (45824e2e) after a second transient 405](docs/report/2026-12/2026-12-07-pr-642-merged-45824e2e-after-a-second-transient-40-yz8aassd.md) `dc_ywyz8aassd` · Teo 2
 - 2026-12-07 [PR #642 green and mergeable; the merge refusal was transient, parked to merge again](docs/report/2026-12/2026-12-07-pr-642-green-and-mergeable-the-merge-refusal-was-t-y51khqex.md) `dc_kxy51khqex` · Teo 1
 - 2026-12-07 [Goal tree: unfolded children come into view; a presented proposal links the whole list (PR #642 parked to merge)](docs/report/2026-12/2026-12-07-goal-tree-unfolded-children-come-into-view-a-prese-cwhjjpk3.md) `dc_kycwhjjpk3` · Teo 1
@@ -80,9 +84,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-24 [Town Hall reorganized: goal tree, hydrant and meeting table lead; town map board moved to the square. PR #593 merges when green](docs/report/2026-11/2026-11-24-town-hall-reorganized-goal-tree-hydrant-and-meetin-zfwcgn1e.md) `dc_2vzfwcgn1e` · Teo 1
 - 2026-11-24 [Thoughts clip at a word and render bold/code in Talk: PR #588, parked to merge when green](docs/report/2026-11/2026-11-24-thoughts-clip-at-a-word-and-render-bold-code-in-ta-lgl6g73l.md) `dc_tdlgl6g73l` · Teo 1
 - 2026-11-24 [Exploration: 31% of agent thought lines in Talk show raw markdown or cut mid-word; proposed gr_7h6r66d10i (200k)](docs/report/2026-11/2026-11-24-exploration-31-of-agent-thought-lines-in-talk-show-n8vw4u27.md) `dc_59n8vw4u27` · Teo 1
-- 2026-11-23 [Id census live: 0.6% dead, 3.7% raw; grant and ask ids read as names on muster.town. PR #581 parked to merge](docs/report/2026-11/2026-11-23-id-census-live-0-6-dead-3-7-raw-grant-and-ask-ids-oj2cqi1j.md) `dc_aboj2cqi1j` · Teo 2
-- 2026-11-23 [Main red at d77b853 was a flaky timer test: PR #583 sets the cap to 250 ms, parked to merge when green](docs/report/2026-11/2026-11-23-main-red-at-d77b853-was-a-flaky-timer-test-pr-583-n7w9yknw.md) `dc_tkn7w9yknw` · Teo 1
-- 2026-11-23 [Tool lines verified live at 4.9% generic; last leaks fixed in PR #572, parked to merge when green](docs/report/2026-11/2026-11-23-tool-lines-verified-live-at-4-9-generic-last-leaks-sb1ve6rm.md) `dc_qssb1ve6rm` · Teo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

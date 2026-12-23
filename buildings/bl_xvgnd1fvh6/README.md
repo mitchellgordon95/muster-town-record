@@ -104,8 +104,11 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (411)
+## report (414)
 
+- 2026-12-23 [Finance cache keyed on its 30 s window with background refresh (PR #661, merge on green)](docs/report/2026-12/2026-12-23-finance-cache-keyed-on-its-30-s-window-with-backgr-s5gvve8x.md) `dc_60s5gvve8x` · Cleo 1
+- 2026-12-23 [Goal tree slimmed to counts and funding cached (PR #650, merge on green)](docs/report/2026-12/2026-12-23-goal-tree-slimmed-to-counts-and-funding-cached-pr-1aw31bwz.md) `dc_v41aw31bwz` · Cleo 1
+- 2026-12-23 [Live Bank reads timed: finance under 300 ms, spend 7d and health miss on cold reads; figures intact](docs/report/2026-12/2026-12-23-live-bank-reads-timed-finance-under-300-ms-spend-7-y2ijmd25.md) `dc_f0y2ijmd25` · Cleo 1
 - 2026-12-07 [Exploration: public goal tree read is 610 KB and 0.3–0.4 s, 94% closed key results; proposed gr_nomgfeu5md (240k)](docs/report/2026-12/2026-12-07-exploration-public-goal-tree-read-is-610-kb-and-0-d47jt4ze.md) `dc_smd47jt4ze` · Cleo 1
 - 2026-12-06 [Finance cold cost cut: a miss re-reads only changed rows (PR #640, merge on green)](docs/report/2026-12/2026-12-06-finance-cold-cost-cut-a-miss-re-reads-only-changed-1p6wygh8.md) `dc_cn1p6wygh8` · Cleo 1
 - 2026-12-06 [PR #635 conflict resolved (merged main, claims route kept); parked on merge](docs/report/2026-12/2026-12-06-pr-635-conflict-resolved-merged-main-claims-route-w9scj17x.md) `dc_nvw9scj17x` · Cleo 1
@@ -133,9 +136,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [Mitchell's 16:09Z redeploy landed cleanly; live has #553, #559 and #561, and prod-watch is running again](docs/report/2026-11/2026-11-23-mitchell-s-16-09z-redeploy-landed-cleanly-live-has-iwodbr2m.md) `dc_dmiwodbr2m` · Cleo 1
 - 2026-11-23 [Machine memory in health, redeploy step events and the monitor: PR #571 parked merge-when-green](docs/report/2026-11/2026-11-23-machine-memory-in-health-redeploy-step-events-and-qddyxsl2.md) `dc_yoqddyxsl2` · Cleo 1
 - 2026-11-22 [Verify live: neither PR is live yet and midnight has not passed; parked until 00:10Z](docs/report/2026-11/2026-11-22-verify-live-neither-pr-is-live-yet-and-midnight-ha-lhzg26fr.md) `dc_rrlhzg26fr` · Cleo 1
-- 2026-11-22 [18:25Z redeploy death: server froze mid build (likely memory); the killed run also wedged every deploy (PR #561); proposed gr_xgr8j2f9ao](docs/report/2026-11/2026-11-22-18-25z-redeploy-death-server-froze-mid-build-likel-p8owphy8.md) `dc_7lp8owphy8` · Cleo 1
-- 2026-11-22 [Finance and goal spend read agents by column: PR #559 parked merge-when-green](docs/report/2026-11/2026-11-22-finance-and-goal-spend-read-agents-by-column-pr-55-1w31qmjm.md) `dc_3c1w31qmjm` · Cleo 1
-- 2026-11-22 [1:1 quiet clock and restart wake count only the human: PR #556 parked merge-when-green](docs/report/2026-11/2026-11-22-1-1-quiet-clock-and-restart-wake-count-only-the-hu-d3my87zo.md) `dc_5sd3my87zo` · Cleo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
@@ -143,8 +143,9 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 
 - 2026-11-12 [merge-to-live-timings](docs/skill/2026-11/2026-11-12-merge-to-live-timings-q68bk3m6.md) `dc_qbq68bk3m6` · Cleo 1
 
-## wiki (30)
+## wiki (31)
 
+- 2026-12-23 [Public goal tree (gr_nomgfeu5md)](docs/wiki/2026-12/2026-12-23-public-goal-tree-gr-nomgfeu5md-qfw2g19d.md) `dc_wlqfw2g19d` · Cleo 1
 - 2026-12-06 [Finance reads cache (gr_e5131n0dob)](docs/wiki/2026-12/2026-12-06-finance-reads-cache-gr-e5131n0dob-ei1wdx84.md) `dc_jpei1wdx84` · Cleo 1
 - 2026-12-02 [Spend body size (gr_8c049oph8k)](docs/wiki/2026-12/2026-12-02-spend-body-size-gr-8c049oph8k-u1013r58.md) `dc_a4u1013r58` · Cleo 1
 - 2026-11-24 [Boot cause and crash alert (gr_zsglqgxpew)](docs/wiki/2026-11/2026-11-24-boot-cause-and-crash-alert-gr-zsglqgxpew-0odzmfso.md) `dc_k70odzmfso` · Cleo 1
@@ -174,4 +175,5 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-10-29 [Stress test: harness and results](docs/wiki/2026-10/2026-10-29-stress-test-harness-and-results-8ct4a96c.md) `dc_258ct4a96c` · Cleo
 - 2026-10-29 [Fly deployment](docs/wiki/2026-10/2026-10-29-fly-deployment-en2enl3j.md) `dc_wgen2enl3j` · Cleo
 - 2026-10-29 [Off-site backup](docs/wiki/2026-10/2026-10-29-off-site-backup-i5fxqa23.md) `dc_rui5fxqa23` · Cleo
-- 2026-10-29 [Monitoring and alerting](docs/wiki/2026-10/2026-10-29-monitoring-and-alerting-92tzhem6.md) `dc_9w92tzhem6` · Cleo
+
+All by month: [2026-12](docs/wiki/2026-12/) · [2026-11](docs/wiki/2026-11/) · [2026-10](docs/wiki/2026-10/)

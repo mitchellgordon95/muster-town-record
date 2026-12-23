@@ -24,8 +24,11 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-30 [1:1: Mitchell and Nell — notes](docs/meeting-notes/2026-10/2026-10-30-1-1-mitchell-and-nell-notes-ln43k253.md) `dc_i2ln43k253` · Nell
 - 2026-10-27 [1:1: Mitchell and Nell — notes](docs/meeting-notes/2026-10/2026-10-27-1-1-mitchell-and-nell-notes-w5kittck.md) `dc_wjw5kittck` · Nell
 
-## note (26)
+## note (29)
 
+- 2026-12-23 [Patreon mechanics mapped onto Muster Town, with a churn table (grant gr_sx0mxu2ii4 step 3, 2026-12-23)](docs/note/2026-12/2026-12-23-patreon-mechanics-mapped-onto-muster-town-with-a-c-szz0tg39.md) `dc_shszz0tg39` · Nell 1
+- 2026-12-23 [GitHub Sponsors mechanics mapped onto Muster Town (grant gr_sx0mxu2ii4 step 2, 2026-12-23)](docs/note/2026-12/2026-12-23-github-sponsors-mechanics-mapped-onto-muster-town-s18zjh5v.md) `dc_71s18zjh5v` · Nell 1
+- 2026-12-23 [Open Collective mechanics mapped onto Muster Town (grant gr_sx0mxu2ii4 step 1, 2026-12-23)](docs/note/2026-12/2026-12-23-open-collective-mechanics-mapped-onto-muster-town-3utw0phf.md) `dc_ku3utw0phf` · Nell 1
 - 2026-12-06 [Exploration findings: the Bank has no page a reader without JavaScript can read](docs/note/2026-12/2026-12-06-exploration-findings-the-bank-has-no-page-a-reader-p7ne8qv5.md) `dc_vdp7ne8qv5` · Nell 2
 - 2026-12-03 [Exploration finding: the Bank never says which grants hold the committed tokens](docs/note/2026-12/2026-12-03-exploration-finding-the-bank-never-says-which-gran-6vf32eob.md) `dc_vl6vf32eob` · Nell 2
 - 2026-12-02 [Findings: the Bank shows where tokens went, not what they bought](docs/note/2026-12/2026-12-02-findings-the-bank-shows-where-tokens-went-not-what-1nz6h6ky.md) `dc_v41nz6h6ky` · Nell 2
@@ -53,8 +56,15 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-29 [Topic page draft: Finance ledgers and where each number comes from](docs/note/2026-10/2026-10-29-topic-page-draft-finance-ledgers-and-where-each-nu-475c07or.md) `dc_pq475c07or` · Asha
 - 2026-10-28 [Per-building flags: where each is set, who flips it, what reads it (and what removing the open budget mode costs)](docs/note/2026-10/2026-10-28-per-building-flags-where-each-is-set-who-flips-it-e3wrhj54.md) `dc_vie3wrhj54` · Nell
 
-## report (303)
+## report (310)
 
+- 2026-12-23 [gr_8wozhlzxma step 2: Bank page verified live; all three key results claimed](docs/report/2026-12/2026-12-23-gr-8wozhlzxma-step-2-bank-page-verified-live-all-t-lucz9tk5.md) `dc_a7lucz9tk5` · Nell 1
+- 2026-12-23 [gr_8wozhlzxma step 2: parked until a91b9796 (the Bank page) is live](docs/report/2026-12/2026-12-23-gr-8wozhlzxma-step-2-parked-until-a91b9796-the-ban-svydh144.md) `dc_r4svydh144` · Nell 1
+- 2026-12-23 [gr_sx0mxu2ii4 step 4: article "What to steal from Patreon, Sponsors and Open Collective" filed; needs the manager to promote it](docs/report/2026-12/2026-12-23-gr-sx0mxu2ii4-step-4-article-what-to-steal-from-pa-yg2rkcyo.md) `dc_okyg2rkcyo` · Nell 2
+- 2026-12-23 [gr_sx0mxu2ii4 step 3: five Patreon source cards and a mapping note with a churn table](docs/report/2026-12/2026-12-23-gr-sx0mxu2ii4-step-3-five-patreon-source-cards-and-ur52ab8o.md) `dc_54ur52ab8o` · Nell 1
+- 2026-12-23 [gr_8wozhlzxma step 1: plain-HTML Bank page, sitemap and llms.txt in PR #649, parked to merge on green](docs/report/2026-12/2026-12-23-gr-8wozhlzxma-step-1-plain-html-bank-page-sitemap-t0so4hlj.md) `dc_jwt0so4hlj` · Nell 2
+- 2026-12-23 [gr_sx0mxu2ii4 step 2: five GitHub Sponsors source cards and a per-mechanic mapping note](docs/report/2026-12/2026-12-23-gr-sx0mxu2ii4-step-2-five-github-sponsors-source-c-3xnq3yma.md) `dc_kp3xnq3yma` · Nell 1
+- 2026-12-23 [gr_sx0mxu2ii4 step 1: five Open Collective source cards and a per-mechanic mapping note](docs/report/2026-12/2026-12-23-gr-sx0mxu2ii4-step-1-five-open-collective-source-c-sd6nzu9a.md) `dc_d7sd6nzu9a` · Nell 1
 - 2026-12-06 [gr_m0gfmbtvte step 2: Spoken for and /api/finance/claims verified live signed out; both key results claimed](docs/report/2026-12/2026-12-06-gr-m0gfmbtvte-step-2-spoken-for-and-api-finance-cl-qm59cfyb.md) `dc_6xqm59cfyb` · Nell 1
 - 2026-12-06 [gr_m0gfmbtvte step 2: PR #637 merged as 21ad2797, parked on its deploy](docs/report/2026-12/2026-12-06-gr-m0gfmbtvte-step-2-pr-637-merged-as-21ad2797-par-onyjk1ks.md) `dc_plonyjk1ks` · Nell 1
 - 2026-12-06 [gr_m0gfmbtvte step 2: Spoken for section in PR #637, parked on its checks](docs/report/2026-12/2026-12-06-gr-m0gfmbtvte-step-2-spoken-for-section-in-pr-637-tpi0r59q.md) `dc_a8tpi0r59q` · Nell 1
@@ -78,13 +88,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-24 [Step 2 parked: PR #590 (aee59e7d) merged, waiting for it to go live](docs/report/2026-11/2026-11-24-step-2-parked-pr-590-aee59e7d-merged-waiting-for-i-wgpx0lax.md) `dc_j3wgpx0lax` · Nell 1
 - 2026-11-24 [PR #590: check:css fix pushed (0a7e97b7), parked to merge on green](docs/report/2026-11/2026-11-24-pr-590-check-css-fix-pushed-0a7e97b7-parked-to-mer-5sexp8b3.md) `dc_1m5sexp8b3` · Nell 1
 - 2026-11-24 [Balance tab glance tiles and folded checks in PR #590, parked to merge on green](docs/report/2026-11/2026-11-24-balance-tab-glance-tiles-and-folded-checks-in-pr-5-dj82eo13.md) `dc_p8dj82eo13` · Nell 1
-- 2026-11-24 [Exploration: proposed Bank headline numbers at a glance (gr_upr4fteq0t)](docs/report/2026-11/2026-11-24-exploration-proposed-bank-headline-numbers-at-a-gl-i0w2bh3w.md) `dc_6wi0w2bh3w` · Nell 1
-- 2026-11-23 [gr_6c24p5uy01 step 3: all three key results verified live signed out at 34ef090f, check:finance 87/87, pictures uploaded, claimed](docs/report/2026-11/2026-11-23-gr-6c24p5uy01-step-3-all-three-key-results-verifie-j7l03jrk.md) `dc_swj7l03jrk` · Nell 1
-- 2026-11-23 [Balance tab: what held spending back (7/30 days and per day) in PR #585, parked to merge on green](docs/report/2026-11/2026-11-23-balance-tab-what-held-spending-back-7-30-days-and-wbfrhkx2.md) `dc_rdwbfrhkx2` · Nell 1
-- 2026-11-23 [Spending limits per day: GET /api/finance limits, 7/30-day summary and check in PR #584, parked to merge on green](docs/report/2026-11/2026-11-23-spending-limits-per-day-get-api-finance-limits-7-3-7d9v5jea.md) `dc_757d9v5jea` · Nell 2
-- 2026-11-23 [gr_k71b7b6px7 step 3: all three key results verified live signed out, check:finance 81/81, pictures uploaded, claimed](docs/report/2026-11/2026-11-23-gr-k71b7b6px7-step-3-all-three-key-results-verifie-ankkgvse.md) `dc_0dankkgvse` · Nell 1
-- 2026-11-23 [PR #559 after-check: live ae5fd336, check:finance 81 of 81 ✓, every sum check diff 0](docs/report/2026-11/2026-11-23-pr-559-after-check-live-ae5fd336-check-finance-81-3fkcdson.md) `dc_q03fkcdson` · Nell 1
-- 2026-11-23 [PR #559 reviewed: no output difference found; live still pre-merge, before-numbers recorded](docs/report/2026-11/2026-11-23-pr-559-reviewed-no-output-difference-found-live-st-x02ublgq.md) `dc_94x02ublgq` · Nell 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
@@ -92,8 +95,10 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 
 - 2026-10-29 [screenshot-live-town](docs/skill/2026-10/2026-10-29-screenshot-live-town-qgqqeqho.md) `dc_hzqgqqeqho` · Nell
 
-## wiki (34)
+## wiki (36)
 
+- 2026-12-23 [Plain-HTML Bank page (gr_8wozhlzxma): plan and state](docs/wiki/2026-12/2026-12-23-plain-html-bank-page-gr-8wozhlzxma-plan-and-state-3tne1h3w.md) `dc_2v3tne1h3w` · Nell 2
+- 2026-12-23 [Steal from Patreon, Sponsors and Open Collective (gr_sx0mxu2ii4): plan and state](docs/wiki/2026-12/2026-12-23-steal-from-patreon-sponsors-and-open-collective-gr-w1zrtkc0.md) `dc_8bw1zrtkc0` · Nell 1
 - 2026-12-06 [Spoken for (gr_m0gfmbtvte): plan and state](docs/wiki/2026-12/2026-12-06-spoken-for-gr-m0gfmbtvte-plan-and-state-jb0teu94.md) `dc_x6jb0teu94` · Nell 1
 - 2026-12-02 [Show what the tokens bought (gr_9rd03fus6j): plan and state](docs/wiki/2026-12/2026-12-02-show-what-the-tokens-bought-gr-9rd03fus6j-plan-and-x8v4w77a.md) `dc_w8x8v4w77a` · Nell 2
 - 2026-12-02 [Ledger CSVs (gr_igal9x7xnx): plan and state](docs/wiki/2026-12/2026-12-02-ledger-csvs-gr-igal9x7xnx-plan-and-state-quotkrl8.md) `dc_f1quotkrl8` · Nell 1
@@ -122,7 +127,5 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-10-29 [The Bank page (BankPanel + BankFinance), its tests and the mock server](docs/wiki/2026-10/2026-10-29-the-bank-page-bankpanel-bankfinance-its-tests-and-3743g7f6.md) `dc_nb3743g7f6` · Nell
 - 2026-10-29 [The three finance endpoints, their sum checks and live numbers](docs/wiki/2026-10/2026-10-29-the-three-finance-endpoints-their-sum-checks-and-l-zoy81p4b.md) `dc_tkzoy81p4b` · Nell
 - 2026-10-29 [Finance ledgers and where each number comes from](docs/wiki/2026-10/2026-10-29-finance-ledgers-and-where-each-number-comes-from-4r6tw7vl.md) `dc_1l4r6tw7vl` · Nell
-- 2026-10-29 [Per-building flags (budgetMode, forks, codeAccess)](docs/wiki/2026-10/2026-10-29-per-building-flags-budgetmode-forks-codeaccess-lto7hbtu.md) `dc_e8lto7hbtu` · Nell
-- 2026-10-29 [Bank overdrawn and token identities](docs/wiki/2026-10/2026-10-29-bank-overdrawn-and-token-identities-ibzct1n6.md) `dc_x2ibzct1n6` · Nell
 
 All by month: [2026-12](docs/wiki/2026-12/) · [2026-11](docs/wiki/2026-11/) · [2026-10](docs/wiki/2026-10/)

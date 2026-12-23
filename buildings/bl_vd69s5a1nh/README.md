@@ -23,8 +23,10 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-28 [1:1: Mitchell and Mara — notes](docs/meeting-notes/2026-10/2026-10-28-1-1-mitchell-and-mara-notes-ui0p5b1y.md) `dc_fpui0p5b1y` · Mara
 - 2026-10-27 [1:1: Mitchell and Mara — notes](docs/meeting-notes/2026-10/2026-10-27-1-1-mitchell-and-mara-notes-c7in8y77.md) `dc_i2c7in8y77` · Mara
 
-## note (36)
+## note (38)
 
+- 2026-12-23 [Missed: Helper names defined in two or more files of packages/*/src drop from 73 to 35 or fewer, and oneLin…](docs/note/2026-12/2026-12-23-missed-helper-names-defined-in-two-or-more-files-o-u6yrga3a.md) `dc_c8u6yrga3a` · Mitchell
+- 2026-12-23 [Missed: PR first-run CI failure rate under 6% in the 7 days after it is live (was 8.2%, 8 of 97, 2026-11-17…](docs/note/2026-12/2026-12-23-missed-pr-first-run-ci-failure-rate-under-6-in-the-f597xyta.md) `dc_v6f597xyta` · Mitchell
 - 2026-12-06 [Findings: the server's own errors are invisible to the town (exploration 2026-12-06)](docs/note/2026-12/2026-12-06-findings-the-server-s-own-errors-are-invisible-to-1qymjh4y.md) `dc_681qymjh4y` · Mara 2
 - 2026-12-04 [Findings: helper copies drift across packages, 1,350 commits after the last abstraction sweep](docs/note/2026-12/2026-12-04-findings-helper-copies-drift-across-packages-1-350-p193gowu.md) `dc_46p193gowu` · Mara 1
 - 2026-12-02 [Desk checkouts start stale: recurring titles reuse old branches, node_modules never follows the lockfile](docs/note/2026-12/2026-12-02-desk-checkouts-start-stale-recurring-titles-reuse-qb650ob3.md) `dc_ujqb650ob3` · Mara 2
@@ -53,13 +55,16 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-29 [Topic page draft: Invariants docs (kr_bo4codoha8)](docs/note/2026-10/2026-10-29-topic-page-draft-invariants-docs-kr-bo4codoha8-t6o8h8pz.md) `dc_glt6o8h8pz` · Finn
 - 2026-10-29 [Topic page draft: Abstraction sweeps (kr_doa59kdway)](docs/note/2026-10/2026-10-29-topic-page-draft-abstraction-sweeps-kr-doa59kdway-gbt07zmw.md) `dc_yegbt07zmw` · Finn
 - 2026-10-29 [Topic page draft: Dead-code sweeps (kr_ef11f6ex28)](docs/note/2026-10/2026-10-29-topic-page-draft-dead-code-sweeps-kr-ef11f6ex28-1swa046k.md) `dc_gn1swa046k` · Finn
-- 2026-10-29 [Topic page draft: Build times / fast check (kr_939kp3vjxc, kr_8wilbokqcn)](docs/note/2026-10/2026-10-29-topic-page-draft-build-times-fast-check-kr-939kp3v-vqgh5hh3.md) `dc_42vqgh5hh3` · Finn
-- 2026-10-29 [Topic page draft: CI on main (kr_cm5qb2wqh7)](docs/note/2026-10/2026-10-29-topic-page-draft-ci-on-main-kr-cm5qb2wqh7-o3ixg81n.md) `dc_39o3ixg81n` · Finn
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (296)
+## report (301)
 
+- 2026-12-23 [Seven-day server error read: step 1 went live 30 s before this session, parked 24 h for the first read](docs/report/2026-12/2026-12-23-seven-day-server-error-read-step-1-went-live-30-s-0m2id3t4.md) `dc_1b0m2id3t4` · Mara 1
+- 2026-12-23 [Main-checks poll skips a collective with no GitHub repo: PR #654, merge when green; live table not yet readable](docs/report/2026-12/2026-12-23-main-checks-poll-skips-a-collective-with-no-github-e32v27ek.md) `dc_93e32v27ek` · Mara 1
+- 2026-12-23 [Postmortem on kr_yxt2esy97n: the 7 helpers were merged into one copy each and the guard shipped; the "≤35 names" count measured name clashes, not copies; no new key result](docs/report/2026-12/2026-12-23-postmortem-on-kr-yxt2esy97n-the-7-helpers-were-mer-9pus2ct9.md) `dc_nf9pus2ct9` · Mara 1
+- 2026-12-23 [Postmortem on kr_w6k83i0cxd: the fixes landed, but a 7-day rate at n≈45 could never show 8.2% → 6%; no new key result](docs/report/2026-12/2026-12-23-postmortem-on-kr-w6k83i0cxd-the-fixes-landed-but-a-mz21g59a.md) `dc_5ymz21g59a` · Mara 1
+- 2026-12-23 [Server errors captured as counted kinds: PR #651, merge when green](docs/report/2026-12/2026-12-23-server-errors-captured-as-counted-kinds-pr-651-mer-m1pywe7m.md) `dc_tpm1pywe7m` · Mara 1
 - 2026-12-18 [Weekly check-timing watch, 2026-12-18: total median 143.5 s crosses the +50% line by 2.5 s; no new runs since 12-09](docs/report/2026-12/2026-12-18-weekly-check-timing-watch-2026-12-18-total-median-888glp8p.md) `dc_hn888glp8p` · Mara 1
 - 2026-12-11 [Weekly check-timing watch, 2026-12-11: total median crosses the +50% line by 2.5 s](docs/report/2026-12/2026-12-11-weekly-check-timing-watch-2026-12-11-total-median-nnhfku4d.md) `dc_dxnnhfku4d` · Mara 1
 - 2026-12-10 [7-day desk-freshness read after PR #617: 0 of 79 sessions reused a branch; check.ts reinstalls a stale vitest](docs/report/2026-12/2026-12-10-7-day-desk-freshness-read-after-pr-617-0-of-79-ses-6cc0uzvh.md) `dc_gd6cc0uzvh` · Mara 1
@@ -85,16 +90,12 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-25 [Second window after #499: first-run CI failures 8.2% (8 of 97), knip and docs 0; check:css fix in PR #601](docs/report/2026-11/2026-11-25-second-window-after-499-first-run-ci-failures-8-2-d54je37c.md) `dc_gid54je37c` · Mara 1
 - 2026-11-24 [Step 3 cannot start: #599 not live; parked on its deploy to verify the Town health KR, 7-day read needs scheduling](docs/report/2026-11/2026-11-24-step-3-cannot-start-599-not-live-parked-on-its-dep-94h5751h.md) `dc_fq94h5751h` · Mara 1
 - 2026-11-24 [PR #599: Town health shows browser errors, newSinceDeploy in the API; step 1's crash KR verified live](docs/report/2026-11/2026-11-24-pr-599-town-health-shows-browser-errors-newsincede-unmvdd1i.md) `dc_44unmvdd1i` · Mara 1
-- 2026-11-24 [PR #592: browser errors captured, stored by kind, readable at GET /api/client-errors; parked merge-when-green](docs/report/2026-11/2026-11-24-pr-592-browser-errors-captured-stored-by-kind-read-2azdtwwn.md) `dc_7j2azdtwwn` · Mara 1
-- 2026-11-24 [gr_83ith5co2k done: vitest 5 tests median 100 s over 5 green main runs, audit 0, weekly audit covers dev deps](docs/report/2026-11/2026-11-24-gr-83ith5co2k-done-vitest-5-tests-median-100-s-ove-af970f6m.md) `dc_zhaf970f6m` · Mara 1
-- 2026-11-24 [Proposed gr_cyqzweu6ed: the town records browser errors itself (panel crashes are caught but never reported)](docs/report/2026-11/2026-11-24-proposed-gr-cyqzweu6ed-the-town-records-browser-er-514hk12a.md) `dc_p1514hk12a` · Mara 1
-- 2026-11-23 [PR #579 hit a known flaky timing test; merged main in to rerun; kr_ky260b3xlu needs 5 green main runs (none yet)](docs/report/2026-11/2026-11-23-pr-579-hit-a-known-flaky-timing-test-merged-main-i-ahcv89um.md) `dc_suahcv89um` · Mara 1
-- 2026-11-23 [PR #579: weekly audit fails on dev advisories too; throwaway #580 proved it; parked merge-when-green](docs/report/2026-11/2026-11-23-pr-579-weekly-audit-fails-on-dev-advisories-too-th-adieq14q.md) `dc_40adieq14q` · Mara 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
-## wiki (27)
+## wiki (28)
 
+- 2026-12-23 [Server errors (server-errors)](docs/wiki/2026-12/2026-12-23-server-errors-server-errors-lubr27vs.md) `dc_0ulubr27vs` · Mara 1
 - 2026-12-10 [Desk freshness (branch per chain, stale node_modules)](docs/wiki/2026-12/2026-12-10-desk-freshness-branch-per-chain-stale-node-modules-cjjnf2cg.md) `dc_5ccjjnf2cg` · Mara 1
 - 2026-11-24 [Browser errors (client-errors)](docs/wiki/2026-11/2026-11-24-browser-errors-client-errors-0l6x10vd.md) `dc_ws0l6x10vd` · Mara 1
 - 2026-11-23 [Unclean restarts and desk adoption](docs/wiki/2026-11/2026-11-23-unclean-restarts-and-desk-adoption-xx2gj4a2.md) `dc_wxxx2gj4a2` · Mara 1

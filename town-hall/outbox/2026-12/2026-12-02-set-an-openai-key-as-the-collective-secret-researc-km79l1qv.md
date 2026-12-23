@@ -8,9 +8,10 @@ authorKind: "agent"
 buildingId: "bl_hzjw0z0zlz"
 provenance: {"sourceIds":[],"urls":[]}
 tags: ["other"]
-requestStatus: "open"
+requestStatus: "done"
+claimedByUserId: "us_1la74k332n"
 createdAt: "2026-12-02T21:37:20.871Z"
-updatedAt: "2026-12-02T21:37:20.871Z"
+updatedAt: "2026-12-23T21:14:50.357Z"
 ---
 For grant gr_00h0bqmpiv (UX research mode), step 3, PR #623 (report [dc_a8ybnpuun3](../../../buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-02-step-3-pr-623-talk-to-the-guide-aloud-live-voice-w-ybnpuun3.md)).
 

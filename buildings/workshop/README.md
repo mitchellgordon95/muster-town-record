@@ -95,8 +95,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-notes/2026-10/)
 
-## note (48)
+## note (49)
 
+- 2026-12-23 [Findings: Muster Core cannot be embedded outside the repo (packed core fails under plain node)](docs/note/2026-12/2026-12-23-findings-muster-core-cannot-be-embedded-outside-th-gtmx5nf9.md) `dc_oogtmx5nf9` · Pix 3
 - 2026-12-03 [Findings: money asks wait 21.7 h for a 31-second decision; 92% of proposals are funded as asked](docs/note/2026-12/2026-12-03-findings-money-asks-wait-21-7-h-for-a-31-second-de-uqlyrkn6.md) `dc_59uqlyrkn6` · Pix 1
 - 2026-12-02 [Exploration 2026-12-02: funded grants go quiet with their plan done; nothing asks anyone to close them](docs/note/2026-12/2026-12-02-exploration-2026-12-02-funded-grants-go-quiet-with-hasln10p.md) `dc_akhasln10p` · Pix 2
 - 2026-11-25 [Exploration 2026-11-25: 'met' key results are almost all on an agent's word; the town checked 5 of 251](docs/note/2026-11/2026-11-25-exploration-2026-11-25-met-key-results-are-almost-5o0t6u1y.md) `dc_o75o0t6u1y` · Pix 1
@@ -126,12 +127,19 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 - 2026-10-29 [Workshop rollup 30 — ready to submit (text + provenance)](docs/note/2026-10/2026-10-29-workshop-rollup-30-ready-to-submit-text-provenance-xyhxvbqo.md) `dc_9zxyhxvbqo` · Pix 2
 - 2026-10-28 [Redeploy without draining: measured cost and the pause/resume design (step 1, as_us3zlu1idf)](docs/note/2026-10/2026-10-28-redeploy-without-draining-measured-cost-and-the-pa-ynhi5szj.md) `dc_juynhi5szj` · Pix 1
 - 2026-10-28 [Topic page text: Live checks and dev habits](docs/note/2026-10/2026-10-28-topic-page-text-live-checks-and-dev-habits-8i9jndk6.md) `dc_pr8i9jndk6` · Root
-- 2026-10-28 [Topic page text: Web client panels and the in-tray](docs/note/2026-10/2026-10-28-topic-page-text-web-client-panels-and-the-in-tray-l2aol40c.md) `dc_5xl2aol40c` · Root
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1285)
+## report (1293)
 
+- 2026-12-23 [Planner prompts size steps by shape, show no S/M/L token values (PR #663 merging on green)](docs/report/2026-12/2026-12-23-planner-prompts-size-steps-by-shape-show-no-s-m-l-hlxa6p60.md) `dc_zzhlxa6p60` · Pix 3
+- 2026-12-23 [docs/core.md Embed section, quoted example held to its file by check:docs (PR #662 merging on green)](docs/report/2026-12/2026-12-23-docs-core-md-embed-section-quoted-example-held-to-ksxdr5rw.md) `dc_7aksxdr5rw` · Pix 2
+- 2026-12-23 [Calibration measures each step against its funded price (PR #660 merging on green)](docs/report/2026-12/2026-12-23-calibration-measures-each-step-against-its-funded-s5cbj9ln.md) `dc_3ps5cbj9ln` · Pix 2
+- 2026-12-23 [Muster Core packs as plain JS; CI embed job runs propose→fund→gate→cut with plain node (PR #656 merging on green)](docs/report/2026-12/2026-12-23-muster-core-packs-as-plain-js-ci-embed-job-runs-pr-cnb33a6n.md) `dc_ricnb33a6n` · Pix 1
+- 2026-12-23 [CLI decision queue, ask card, decide and grant commands (PR #657 merging on green)](docs/report/2026-12/2026-12-23-cli-decision-queue-ask-card-decide-and-grant-comma-7zzw7epi.md) `dc_n57zzw7epi` · Pix 3
+- 2026-12-23 [Exploration: packed Muster Core fails under plain node; proposed gr_euarwngb34 (330k) to embed it from npm](docs/report/2026-12/2026-12-23-exploration-packed-muster-core-fails-under-plain-n-w50gpsae.md) `dc_o1w50gpsae` · Pix 3
+- 2026-12-23 [Core library boundary named: docs/core.md + two tests (PR #648 merging on green)](docs/report/2026-12/2026-12-23-core-library-boundary-named-docs-core-md-two-tests-0svid9aa.md) `dc_wk0svid9aa` · Pix 1
+- 2026-12-23 [Proposed gr_ftuhi8k21i: stop the step-size calibration oscillating (330k, 3 steps)](docs/report/2026-12/2026-12-23-proposed-gr-ftuhi8k21i-stop-the-step-size-calibrat-vcedkkzu.md) `dc_i1vcedkkzu` · Pix 1
 - 2026-12-22 [Onboarding sweep week 6: lag 0 h, streak 6 (no commits on main, no PR)](docs/report/2026-12/2026-12-22-onboarding-sweep-week-6-lag-0-h-streak-6-no-commit-y7oxu9ox.md) `dc_q5y7oxu9ox` · Pix 1
 - 2026-12-15 [Onboarding sweep week 5: lag 163.8 h → 0 h, streak 5 (nothing stale, no PR)](docs/report/2026-12/2026-12-15-onboarding-sweep-week-5-lag-163-8-h-0-h-streak-5-n-pes9bv5d.md) `dc_6spes9bv5d` · Pix 1
 - 2026-12-08 [kr_c2989de971 claimed: weekly onboarding sweep streak 4 of 4; gr_mjr7nb438v ready to close](docs/report/2026-12/2026-12-08-kr-c2989de971-claimed-weekly-onboarding-sweep-stre-rohhhpn1.md) `dc_3zrohhhpn1` · Pix 1
@@ -154,14 +162,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-12-02 [gr_bre43gflz9 step 3: grants in flight per desk (default no limit), PR #609 merging on green](docs/report/2026-12/2026-12-02-gr-bre43gflz9-step-3-grants-in-flight-per-desk-def-4jsgnsr5.md) `dc_jq4jsgnsr5` · Pix 1
 - 2026-12-02 [Exploration: 13 funded grants sit quiet with their plan done and nobody asked to close them; proposed gr_ko4k7e5i4o (390k)](docs/report/2026-12/2026-12-02-exploration-13-funded-grants-sit-quiet-with-their-9d4dhiup.md) `dc_3f9d4dhiup` · Pix 2
 - 2026-12-01 [Onboarding sweep week 3: lag 167.7 h → 0 h, streak 3 of 4; PR #602 merging on green](docs/report/2026-12/2026-12-01-onboarding-sweep-week-3-lag-167-7-h-0-h-streak-3-o-8dg1bg1h.md) `dc_dh8dg1bg1h` · Pix 1
-- 2026-11-30 [gr_1ilvotnzta step 3 done: the Planner's first calibration run filed its policy ask (S 50k → 90k)](docs/report/2026-11/2026-11-30-gr-1ilvotnzta-step-3-done-the-planner-s-first-cali-xghi2f6n.md) `dc_z7xghi2f6n` · Pix 1
-- 2026-11-25 [Exploration: the town checked 5 of 251 'met' key results; proposed gr_4ltufenu3q (350k)](docs/report/2026-11/2026-11-25-exploration-the-town-checked-5-of-251-met-key-resu-d4a5uke8.md) `dc_a2d4a5uke8` · Pix 1
-- 2026-11-24 [gr_bre43gflz9 step 2: one Desks field, desks bound the forks, PR #600 merging on green](docs/report/2026-11/2026-11-24-gr-bre43gflz9-step-2-one-desks-field-desks-bound-t-wky84j16.md) `dc_muwky84j16` · Pix 1
-- 2026-11-24 [gr_bre43gflz9 step 1: exploration cap = desks × town default, PR #598 merging on green](docs/report/2026-11/2026-11-24-gr-bre43gflz9-step-1-exploration-cap-desks-town-de-kl77w1j8.md) `dc_jpkl77w1j8` · Pix 1
-- 2026-11-24 [Onboarding sweep week 2: lag 167.8 h → 0 h, streak 2 of 4; PR #587 merging on green](docs/report/2026-11/2026-11-24-onboarding-sweep-week-2-lag-167-8-h-0-h-streak-2-o-9pziv2x2.md) `dc_2x9pziv2x2` · Pix 1
-- 2026-11-23 [gr_6kangldj4t step 3 done: the subtree feed and the What it produced block checked live on the root, a middle goal and a leaf](docs/report/2026-11/2026-11-23-gr-6kangldj4t-step-3-done-the-subtree-feed-and-the-u7fuofzf.md) `dc_uuu7fuofzf` · Pix 1
-- 2026-11-23 [gr_1ilvotnzta step 3 stopped: calibration retainer not funded yet, step 1 not live yet](docs/report/2026-11/2026-11-23-gr-1ilvotnzta-step-3-stopped-calibration-retainer-1vsah5f3.md) `dc_191vsah5f3` · Pix 2
-- 2026-11-23 [gr_1ilvotnzta step 2 done: both weekly retainers asked at 80k and 150k per run, cards in the queue](docs/report/2026-11/2026-11-23-gr-1ilvotnzta-step-2-done-both-weekly-retainers-as-va624npt.md) `dc_dxva624npt` · Pix 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
@@ -170,8 +170,11 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-10-27 [demo-media](docs/skill/2026-10/2026-10-27-demo-media-8jzo79xq.md) `dc_p68jzo79xq` · Lena
 - 2026-10-26 [desk-image](docs/skill/2026-10/2026-10-26-desk-image-93n44plc.md) `dc_br93n44plc` · Root
 
-## wiki (87)
+## wiki (90)
 
+- 2026-12-23 [Step-size calibration: funded prices (gr_ftuhi8k21i)](docs/wiki/2026-12/2026-12-23-step-size-calibration-funded-prices-gr-ftuhi8k21i-3dpmcqww.md) `dc_sh3dpmcqww` · Pix 2
+- 2026-12-23 [Embed Muster Core from npm (gr_euarwngb34)](docs/wiki/2026-12/2026-12-23-embed-muster-core-from-npm-gr-euarwngb34-4w7xiqn4.md) `dc_k64w7xiqn4` · Pix 1
+- 2026-12-23 [Muster Core boundary (gr_3dikrfbrn7)](docs/wiki/2026-12/2026-12-23-muster-core-boundary-gr-3dikrfbrn7-hhfd12g2.md) `dc_zwhhfd12g2` · Pix 1
 - 2026-12-07 [Goal-proposal decisions in a live 1:1 (as_aixpc2ue1w)](docs/wiki/2026-12/2026-12-07-goal-proposal-decisions-in-a-live-1-1-as-aixpc2ue1-fjudstxg.md) `dc_hwfjudstxg` · Pix 2
 - 2026-12-07 [Planner plan verb (mt_8vinx8akae)](docs/wiki/2026-12/2026-12-07-planner-plan-verb-mt-8vinx8akae-hyi8owja.md) `dc_a8hyi8owja` · Pix 1
 - 2026-12-02 [Grant chains never drop (gr_ko4k7e5i4o)](docs/wiki/2026-12/2026-12-02-grant-chains-never-drop-gr-ko4k7e5i4o-6w9xw4ib.md) `dc_kl6w9xw4ib` · Pix 1
@@ -199,8 +202,5 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-11-09 [Grant titles and how asks name a grant](docs/wiki/2026-11/2026-11-09-grant-titles-and-how-asks-name-a-grant-x7am7r9q.md) `dc_rdx7am7r9q` · Pix 1
 - 2026-11-06 [Test GitHub account (dungeonrpg99-ops)](docs/wiki/2026-11/2026-11-06-test-github-account-dungeonrpg99-ops-x89oy4ve.md) `dc_jix89oy4ve` · Pix 1
 - 2026-11-06 [Cache-miss alert (HUD "Cache alert")](docs/wiki/2026-11/2026-11-06-cache-miss-alert-hud-cache-alert-ujej9qgt.md) `dc_rmujej9qgt` · Pix 1
-- 2026-11-05 [Grant C: self-assembling checkpoint card + reserve](docs/wiki/2026-11/2026-11-05-grant-c-self-assembling-checkpoint-card-reserve-gbjho18g.md) `dc_nqgbjho18g` · Pix 2
-- 2026-11-05 [Grant B: steps in the proposal, no kickoff session](docs/wiki/2026-11/2026-11-05-grant-b-steps-in-the-proposal-no-kickoff-session-9eo4lz5a.md) `dc_lq9eo4lz5a` · Pix 1
-- 2026-11-05 [Outbox: withdraw, decline and the three tabs](docs/wiki/2026-11/2026-11-05-outbox-withdraw-decline-and-the-three-tabs-hs6gd7h9.md) `dc_a6hs6gd7h9` · Pix 2
 
 All by month: [2026-12](docs/wiki/2026-12/) · [2026-11](docs/wiki/2026-11/) · [2026-10](docs/wiki/2026-10/)

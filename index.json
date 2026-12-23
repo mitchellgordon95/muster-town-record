@@ -35800,5 +35800,833 @@
     "state": "building",
     "buildingId": "workshop",
     "createdAt": "2026-12-22T12:00:38.037Z"
+  },
+  {
+    "id": "dc_i1vcedkkzu",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-23-proposed-gr-ftuhi8k21i-stop-the-step-size-calibrat-vcedkkzu.md",
+    "title": "Proposed gr_ftuhi8k21i: stop the step-size calibration oscillating (330k, 3 steps)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T20:55:12.730Z"
+  },
+  {
+    "id": "dc_dwz8ajg7jj",
+    "path": "buildings/bl_6ifesdbah3/docs/note/2026-12/2026-12-23-hypothesis-under-funded-open-source-maintainers-wo-z8ajg7jj.md",
+    "title": "Hypothesis: under-funded open source maintainers would run a collective",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T20:57:47.848Z"
+  },
+  {
+    "id": "dc_015irvle4v",
+    "path": "buildings/bl_6ifesdbah3/docs/note/2026-12/2026-12-23-causes-we-ll-test-15-collectives-that-could-exist-5irvle4v.md",
+    "title": "Causes we'll test: 15 collectives that could exist",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T20:58:28.372Z"
+  },
+  {
+    "id": "dc_96rdyyws9x",
+    "path": "library/source/2026-12/2026-12-23-open-collective-collectives-fiscal-hosts-and-the-t-rdyyws9x.md",
+    "title": "Open Collective: collectives, fiscal hosts and the transparent budget (docs, read 2026-12-23)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T20:58:32.172Z"
+  },
+  {
+    "id": "dc_rmjmitmf9d",
+    "path": "library/source/2026-12/2026-12-23-open-collective-the-expense-approval-flow-and-its-jmitmf9d.md",
+    "title": "Open Collective: the expense approval flow and its statuses (docs, read 2026-12-23)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T20:58:41.753Z"
+  },
+  {
+    "id": "dc_50wbgkkskd",
+    "path": "library/source/2026-12/2026-12-23-open-collective-fees-host-fees-platform-tips-the-5-wbgkkskd.md",
+    "title": "Open Collective fees: host fees, platform tips, the 5% crowdfunding fee and Open Source Collective's 10% (read 2026-12-23)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T20:58:53.186Z"
+  },
+  {
+    "id": "dc_m05eor6w10",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-23-hypothesis-written-open-source-ranked-first-on-hoo-5eor6w10.md",
+    "title": "Hypothesis written; open source ranked first on /hooks (live)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T20:58:59.467Z"
+  },
+  {
+    "id": "dc_rmqbmvvy4h",
+    "path": "library/source/2026-12/2026-12-23-open-collective-s-2024-transition-the-platform-mov-qbmvvy4h.md",
+    "title": "Open Collective's 2024 transition: the platform moved to OFiCo, a member-governed nonprofit (read 2026-12-23)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T20:59:01.688Z"
+  },
+  {
+    "id": "dc_pbt6mfd12q",
+    "path": "library/source/2026-12/2026-12-23-open-collective-live-budgets-what-a-stranger-sees-t6mfd12q.md",
+    "title": "Open Collective live budgets: what a stranger sees for Babel and Webpack (API and page, read 2026-12-23 20:57Z)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T20:59:13.351Z"
+  },
+  {
+    "id": "dc_x4oaipkjxm",
+    "path": "buildings/bl_hzjw0z0zlz/docs/note/2026-12/2026-12-23-findings-19-sign-in-presses-0-new-accounts-in-30-d-oaipkjxm.md",
+    "title": "Findings: 19 Sign-in presses, 0 new accounts in 30 days, and the town cannot say why (exploration 2026-12-23)",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T20:59:27.175Z"
+  },
+  {
+    "id": "dc_ku3utw0phf",
+    "path": "buildings/bl_vef3v0oux0/docs/note/2026-12/2026-12-23-open-collective-mechanics-mapped-onto-muster-town-3utw0phf.md",
+    "title": "Open Collective mechanics mapped onto Muster Town (grant gr_sx0mxu2ii4 step 1, 2026-12-23)",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T20:59:35.605Z"
+  },
+  {
+    "id": "dc_qbskqr0wao",
+    "path": "buildings/bl_6ifesdbah3/docs/note/2026-12/2026-12-23-missed-14-days-after-the-submit-searching-muster-t-skqr0wao.md",
+    "title": "Missed: 14 days after the submit, searching \"muster town\" on Bing and DuckDuckGo lists muster.town on page …",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T20:59:40.104Z"
+  },
+  {
+    "id": "dc_8bw1zrtkc0",
+    "path": "buildings/bl_vef3v0oux0/docs/wiki/2026-12/2026-12-23-steal-from-patreon-sponsors-and-open-collective-gr-w1zrtkc0.md",
+    "title": "Steal from Patreon, Sponsors and Open Collective (gr_sx0mxu2ii4): plan and state",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T20:59:47.963Z"
+  },
+  {
+    "id": "dc_2ri51h1t2b",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-23-explore-proposed-gr-ns65hva100-count-sign-in-outco-i51h1t2b.md",
+    "title": "Explore: proposed gr_ns65hva100, count sign-in outcomes (240k): 19 presses, 0 new accounts, failures unrecorded",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T20:59:55.541Z"
+  },
+  {
+    "id": "dc_d7sd6nzu9a",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-23-gr-sx0mxu2ii4-step-1-five-open-collective-source-c-sd6nzu9a.md",
+    "title": "gr_sx0mxu2ii4 step 1: five Open Collective source cards and a per-mechanic mapping note",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:00:03.237Z"
+  },
+  {
+    "id": "dc_y6q5f4mv5r",
+    "path": "buildings/bl_6ifesdbah3/docs/note/2026-12/2026-12-23-missed-seven-days-after-the-listing-the-channel-co-q5f4mv5r.md",
+    "title": "Missed: Seven days after the listing, the Channel counts page in Outreach records ref:mcp-registry visits, …",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:00:06.096Z"
+  },
+  {
+    "id": "dc_fo5d6z33se",
+    "path": "buildings/bl_6ifesdbah3/docs/note/2026-12/2026-12-23-missed-14-days-after-going-live-the-channel-counts-5d6z33se.md",
+    "title": "Missed: 14 days after going live, the Channel counts page in Outreach records how many of the new URLs Bing…",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:00:31.942Z"
+  },
+  {
+    "id": "dc_f0y2ijmd25",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-23-live-bank-reads-timed-finance-under-300-ms-spend-7-y2ijmd25.md",
+    "title": "Live Bank reads timed: finance under 300 ms, spend 7d and health miss on cold reads; figures intact",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-23T21:00:46.878Z"
+  },
+  {
+    "id": "dc_mrokaf25ia",
+    "path": "buildings/bl_t7slw19vgg/docs/note/2026-12/2026-12-23-exploration-a-running-grant-s-page-says-only-runni-okaf25ia.md",
+    "title": "Exploration: a running grant's page says only \"running\"; 27 of 31 key results were past due the minute they were funded",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-23T21:01:26.677Z"
+  },
+  {
+    "id": "dc_v6f597xyta",
+    "path": "buildings/bl_vd69s5a1nh/docs/note/2026-12/2026-12-23-missed-pr-first-run-ci-failure-rate-under-6-in-the-f597xyta.md",
+    "title": "Missed: PR first-run CI failure rate under 6% in the 7 days after it is live (was 8.2%, 8 of 97, 2026-11-17…",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-23T21:01:47.494Z"
+  },
+  {
+    "id": "dc_353oh5g1hq",
+    "path": "library/source/2026-12/2026-12-23-github-sponsors-one-time-vs-monthly-sponsorships-t-3oh5g1hq.md",
+    "title": "GitHub Sponsors: one-time vs monthly sponsorships, tiers and goals (GitHub Docs, read 2026-12-23)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:02:06.800Z"
+  },
+  {
+    "id": "dc_zwhhfd12g2",
+    "path": "buildings/workshop/docs/wiki/2026-12/2026-12-23-muster-core-boundary-gr-3dikrfbrn7-hhfd12g2.md",
+    "title": "Muster Core boundary (gr_3dikrfbrn7)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:02:07.425Z"
+  },
+  {
+    "id": "dc_i3jraz0lvb",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-23-exploration-a-running-grant-s-page-names-no-one-an-jraz0lvb.md",
+    "title": "Exploration: a running grant's page names no one and its due dates are late on arrival; proposed gr_3puhm1vleo (390k)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-23T21:02:16.014Z"
+  },
+  {
+    "id": "dc_wk0svid9aa",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-23-core-library-boundary-named-docs-core-md-two-tests-0svid9aa.md",
+    "title": "Core library boundary named: docs/core.md + two tests (PR #648 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:02:20.651Z"
+  },
+  {
+    "id": "dc_320cg067pw",
+    "path": "library/source/2026-12/2026-12-23-github-sponsors-payouts-fees-and-taxes-0-from-peop-0cg067pw.md",
+    "title": "GitHub Sponsors payouts, fees and taxes: 0% from people, up to 6% from orgs, Stripe Connect, W-9/W-8 (GitHub Docs and Additional Terms, read 2026-12-23)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:02:25.310Z"
+  },
+  {
+    "id": "dc_bxg28mrviu",
+    "path": "library/source/2026-12/2026-12-23-github-sponsors-updates-dashboards-webhooks-and-ap-g28mrviu.md",
+    "title": "GitHub Sponsors updates, dashboards, webhooks and API: what a maintainer and a sponsor can see and automate (GitHub Docs, read 2026-12-23)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:02:36.056Z"
+  },
+  {
+    "id": "dc_ntywuyo4kc",
+    "path": "library/source/2026-12/2026-12-23-github-sponsors-in-numbers-100m-through-2026-07-70-ywuyo4kc.md",
+    "title": "GitHub Sponsors in numbers: $100M+ through 2026-07, 70,000+ maintainers and orgs, 280,000+ sponsors; the Secure Open Source Fund (GitHub Blog, read 2026-12-23)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:02:47.996Z"
+  },
+  {
+    "id": "dc_nhl58m6ee5",
+    "path": "library/source/2026-12/2026-12-23-source-python-dateutil-dateutil-dateutil-1-26b-dow-l58m6ee5.md",
+    "title": "Source: python-dateutil (dateutil/dateutil): 1.26B downloads a month, one active maintainer, no public funding",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:02:51.534Z"
+  },
+  {
+    "id": "dc_c8u6yrga3a",
+    "path": "buildings/bl_vd69s5a1nh/docs/note/2026-12/2026-12-23-missed-helper-names-defined-in-two-or-more-files-o-u6yrga3a.md",
+    "title": "Missed: Helper names defined in two or more files of packages/*/src drop from 73 to 35 or fewer, and oneLin…",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-23T21:02:55.698Z"
+  },
+  {
+    "id": "dc_nrnalyj7cx",
+    "path": "library/source/2026-12/2026-12-23-github-sponsors-live-pages-what-a-stranger-sees-fo-nalyj7cx.md",
+    "title": "GitHub Sponsors live pages: what a stranger sees for sindresorhus and Babel signed out (read 2026-12-23 21:01Z)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:02:58.707Z"
+  },
+  {
+    "id": "dc_4vsww6cwqy",
+    "path": "library/source/2026-12/2026-12-23-source-tqdm-tqdm-tqdm-535m-downloads-a-month-468-i-sww6cwqy.md",
+    "title": "Source: tqdm (tqdm/tqdm): 535M downloads a month, 468 issues and 290 PRs open, one main maintainer",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:02:58.920Z"
+  },
+  {
+    "id": "dc_wf1x7jhx4z",
+    "path": "library/source/2026-12/2026-12-23-source-pyyaml-yaml-pyyaml-1-51b-downloads-a-month-1x7jhx4z.md",
+    "title": "Source: PyYAML (yaml/pyyaml): 1.51B downloads a month, 5 commits in a year, 182 PRs open, no public funding",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:03:05.417Z"
+  },
+  {
+    "id": "dc_uvzzpsmuxq",
+    "path": "library/source/2026-12/2026-12-23-source-zlib-madler-zlib-on-297-739-debian-installs-zzpsmuxq.md",
+    "title": "Source: zlib (madler/zlib): on 297,739 Debian installs, 165 PRs open, two maintainers, no public funding",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:03:11.104Z"
+  },
+  {
+    "id": "dc_o2z39ts4wb",
+    "path": "library/source/2026-12/2026-12-23-source-libjpeg-turbo-on-233-431-debian-installs-32-z39ts4wb.md",
+    "title": "Source: libjpeg-turbo: on 233,431 Debian installs, 323 of 328 commits by one maintainer, 14 public sponsors",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:03:17.271Z"
+  },
+  {
+    "id": "dc_71s18zjh5v",
+    "path": "buildings/bl_vef3v0oux0/docs/note/2026-12/2026-12-23-github-sponsors-mechanics-mapped-onto-muster-town-s18zjh5v.md",
+    "title": "GitHub Sponsors mechanics mapped onto Muster Town (grant gr_sx0mxu2ii4 step 2, 2026-12-23)",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:03:30.410Z"
+  },
+  {
+    "id": "dc_820f1std4b",
+    "path": "buildings/bl_6ifesdbah3/docs/note/2026-12/2026-12-23-five-under-funded-open-source-projects-that-matter-0f1std4b.md",
+    "title": "Five under-funded open source projects that matter, and the one maintainer to pitch",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:03:36.654Z"
+  },
+  {
+    "id": "dc_kp3xnq3yma",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-23-gr-sx0mxu2ii4-step-2-five-github-sponsors-source-c-3xnq3yma.md",
+    "title": "gr_sx0mxu2ii4 step 2: five GitHub Sponsors source cards and a per-mechanic mapping note",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:04:01.535Z"
+  },
+  {
+    "id": "dc_fcqy55vujh",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-23-five-open-source-projects-picked-pitch-paul-ganssl-qy55vujh.md",
+    "title": "Five open source projects picked; pitch Paul Ganssle (python-dateutil), fallback tqdm",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:04:09.647Z"
+  },
+  {
+    "id": "dc_oogtmx5nf9",
+    "path": "buildings/workshop/docs/note/2026-12/2026-12-23-findings-muster-core-cannot-be-embedded-outside-th-gtmx5nf9.md",
+    "title": "Findings: Muster Core cannot be embedded outside the repo (packed core fails under plain node)",
+    "type": "note",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:04:12.777Z"
+  },
+  {
+    "id": "dc_fp3nllbvvx",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-23-postmortem-kr-niepl0o6sk-search-setup-shipped-rank-3nllbvvx.md",
+    "title": "Postmortem kr_niepl0o6sk: search setup shipped, rank unreadable from a desk, 0 search visitors; no new key result",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:04:53.409Z"
+  },
+  {
+    "id": "dc_o1w50gpsae",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-23-exploration-packed-muster-core-fails-under-plain-n-w50gpsae.md",
+    "title": "Exploration: packed Muster Core fails under plain node; proposed gr_euarwngb34 (330k) to embed it from npm",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:04:57.129Z"
+  },
+  {
+    "id": "dc_vr6sf45gyg",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-23-postmortem-kr-nykdl9onxk-mcp-registry-listing-live-6sf45gyg.md",
+    "title": "Postmortem kr_nykdl9onxk: MCP Registry listing live, 0 ref:mcp-registry visits in 7 days; no new key result",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:05:35.211Z"
+  },
+  {
+    "id": "dc_63qu789tp8",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-23-postmortem-kr-m4x4n08lyy-crawlable-pages-shipped-0-qu789tp8.md",
+    "title": "Postmortem kr_m4x4n08lyy: crawlable pages shipped, 0 search visitors in 14 days, indexed count unreadable from a desk; no new key result",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:06:10.247Z"
+  },
+  {
+    "id": "dc_1cilyr0fxy",
+    "path": "town-hall/outbox/2026-12/2026-12-23-python-dateutil-send-one-pitch-to-paul-ganssle-fro-ilyr0fxy.md",
+    "title": "python-dateutil: send one pitch to Paul Ganssle from your own address",
+    "type": "request",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:06:59.141Z"
+  },
+  {
+    "id": "dc_grgbovyw3c",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-23-pitch-to-paul-ganssle-python-dateutil-filed-for-mi-gbovyw3c.md",
+    "title": "Pitch to Paul Ganssle (python-dateutil) filed for Mitchell to send",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:07:33.459Z"
+  },
+  {
+    "id": "dc_2v3tne1h3w",
+    "path": "buildings/bl_vef3v0oux0/docs/wiki/2026-12/2026-12-23-plain-html-bank-page-gr-8wozhlzxma-plan-and-state-3tne1h3w.md",
+    "title": "Plain-HTML Bank page (gr_8wozhlzxma): plan and state",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:07:56.263Z"
+  },
+  {
+    "id": "dc_jwt0so4hlj",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-23-gr-8wozhlzxma-step-1-plain-html-bank-page-sitemap-t0so4hlj.md",
+    "title": "gr_8wozhlzxma step 1: plain-HTML Bank page, sitemap and llms.txt in PR #649, parked to merge on green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:08:11.263Z"
+  },
+  {
+    "id": "dc_sv87e30b9b",
+    "path": "buildings/bl_6ifesdbah3/docs/note/2026-12/2026-12-23-explore-2026-12-23-the-dateutil-pitch-lands-a-main-87e30b9b.md",
+    "title": "Explore 2026-12-23: the dateutil pitch lands a maintainer on the bare pixel town; fix it inside gr_il066oeq0c, not with a new grant",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:09:12.495Z"
+  },
+  {
+    "id": "dc_3xl0cuzjr7",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-23-explore-no-new-grant-the-dateutil-pitch-needs-a-ma-l0cuzjr7.md",
+    "title": "Explore: no new grant; the dateutil pitch needs a maintainer landing page, an S step under gr_il066oeq0c",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:09:21.410Z"
+  },
+  {
+    "id": "dc_1lw05lph4b",
+    "path": "library/source/2026-12/2026-12-23-patreon-fees-standard-10-plan-since-2025-08-04-leg-w05lph4b.md",
+    "title": "Patreon fees: standard 10% plan since 2025-08-04, legacy 5/8/11%, processing 2.9% + $0.30 (Help Center, updated 2026-11-24, read 2026-12-23)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:10:15.619Z"
+  },
+  {
+    "id": "dc_1t3d6jntrd",
+    "path": "library/source/2026-12/2026-12-23-patreon-billing-models-subscription-billing-only-f-3d6jntrd.md",
+    "title": "Patreon billing models: subscription billing only from 2026-11-01, per-creation retired, annual, declines turn free after ~30 days, cancel keeps access to next bill date (Help Center, read 2026-12-23)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:10:30.807Z"
+  },
+  {
+    "id": "dc_nbm252if73",
+    "path": "library/source/2026-12/2026-12-23-what-a-patreon-patron-sees-about-their-money-billi-m252if73.md",
+    "title": "What a Patreon patron sees about their money: billing history and receipts only, no ledger of what it bought; the creator's relationship manager (Help Center, read 2026-12-23)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:10:47.159Z"
+  },
+  {
+    "id": "dc_qxvrq0f2gi",
+    "path": "buildings/bl_6ifesdbah3/docs/note/2026-12/2026-12-23-a-collective-for-an-open-source-project-you-mainta-vrq0f2gi.md",
+    "title": "A collective for an open source project you maintain",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:10:56.550Z"
+  },
+  {
+    "id": "dc_w5iumowjsc",
+    "path": "library/source/2026-12/2026-12-23-patreon-s-own-retention-numbers-70-95-member-reten-iumowjsc.md",
+    "title": "Patreon's own retention numbers: 70–95% member retention range, churn highest in months 1–3, annual payers retain 2x, 1.5% rejoin, ~half cancel for money (Patreon Creator Hub, 2023–2025)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:11:00.980Z"
+  },
+  {
+    "id": "dc_9x530j2d3o",
+    "path": "town-hall/outbox/2026-12/2026-12-23-python-dateutil-send-one-pitch-to-paul-ganssle-fro-530j2d3o.md",
+    "title": "python-dateutil: send one pitch to Paul Ganssle from your own address",
+    "type": "request",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:11:13.027Z"
+  },
+  {
+    "id": "dc_m4px3s3mb1",
+    "path": "library/source/2026-12/2026-12-23-el-sanyoura-anderson-icwsm-2022-every-patreon-pled-px3s3mb1.md",
+    "title": "El Sanyoura & Anderson, ICWSM 2022: every Patreon pledge 2013–2020 (>$2B); retention rises with creators backed, loyalty with tenure; only relative rates published (secondary, peer-reviewed)",
+    "type": "source",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:11:16.382Z"
+  },
+  {
+    "id": "dc_u9a9t90igv",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-23-hooks-open-source-live-dateutil-pitch-re-filed-lin-a9t90igv.md",
+    "title": "/hooks/open-source live; dateutil pitch re-filed linking it (dc_9x530j2d3o)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-23T21:11:55.427Z"
+  },
+  {
+    "id": "dc_wlqfw2g19d",
+    "path": "buildings/bl_xvgnd1fvh6/docs/wiki/2026-12/2026-12-23-public-goal-tree-gr-nomgfeu5md-qfw2g19d.md",
+    "title": "Public goal tree (gr_nomgfeu5md)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-23T21:12:05.754Z"
+  },
+  {
+    "id": "dc_v41aw31bwz",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-23-goal-tree-slimmed-to-counts-and-funding-cached-pr-1aw31bwz.md",
+    "title": "Goal tree slimmed to counts and funding cached (PR #650, merge on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-23T21:12:17.002Z"
+  },
+  {
+    "id": "dc_shszz0tg39",
+    "path": "buildings/bl_vef3v0oux0/docs/note/2026-12/2026-12-23-patreon-mechanics-mapped-onto-muster-town-with-a-c-szz0tg39.md",
+    "title": "Patreon mechanics mapped onto Muster Town, with a churn table (grant gr_sx0mxu2ii4 step 3, 2026-12-23)",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:12:33.986Z"
+  },
+  {
+    "id": "dc_54ur52ab8o",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-23-gr-sx0mxu2ii4-step-3-five-patreon-source-cards-and-ur52ab8o.md",
+    "title": "gr_sx0mxu2ii4 step 3: five Patreon source cards and a mapping note with a churn table",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:13:05.470Z"
+  },
+  {
+    "id": "dc_0ulubr27vs",
+    "path": "buildings/bl_vd69s5a1nh/docs/wiki/2026-12/2026-12-23-server-errors-server-errors-lubr27vs.md",
+    "title": "Server errors (server-errors)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-23T21:13:21.630Z"
+  },
+  {
+    "id": "dc_tpm1pywe7m",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-23-server-errors-captured-as-counted-kinds-pr-651-mer-m1pywe7m.md",
+    "title": "Server errors captured as counted kinds: PR #651, merge when green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-23T21:13:33.401Z"
+  },
+  {
+    "id": "dc_cfqqkleqr4",
+    "path": "buildings/town-hall/docs/meeting-notes/2026-12/2026-12-23-1-1-mitchell-and-secretary-notes-qqkleqr4.md",
+    "title": "1:1: Mitchell and Secretary — notes",
+    "type": "meeting-notes",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-23T21:14:11.193Z"
+  },
+  {
+    "id": "dc_tsdpqfais1",
+    "path": "library/human-report/2026-12/2026-12-23-re-set-an-openai-key-as-the-collective-secret-rese-dpqfais1.md",
+    "title": "Re: Set an OpenAI key as the collective secret RESEARCH_VOICE_KEY for the research guide's live voice",
+    "type": "human-report",
+    "state": "library",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T21:14:50.356Z"
+  },
+  {
+    "id": "dc_qcv2mvyrex",
+    "path": "library/article/2026-12/2026-12-23-what-to-steal-from-patreon-sponsors-and-open-colle-v2mvyrex.md",
+    "title": "What to steal from Patreon, Sponsors and Open Collective",
+    "type": "article",
+    "state": "library",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:15:13.510Z"
+  },
+  {
+    "id": "dc_kouk8i3bpd",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-23-one-goals-tab-shaped-as-the-building-s-plan-grants-uk8i3bpd.md",
+    "title": "One Goals tab shaped as the building's plan; Grants tab gone (PR #652 parked to merge)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-23T21:15:31.275Z"
+  },
+  {
+    "id": "dc_okyg2rkcyo",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-23-gr-sx0mxu2ii4-step-4-article-what-to-steal-from-pa-yg2rkcyo.md",
+    "title": "gr_sx0mxu2ii4 step 4: article \"What to steal from Patreon, Sponsors and Open Collective\" filed; needs the manager to promote it",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:15:50.524Z"
+  },
+  {
+    "id": "dc_r4svydh144",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-23-gr-8wozhlzxma-step-2-parked-until-a91b9796-the-ban-svydh144.md",
+    "title": "gr_8wozhlzxma step 2: parked until a91b9796 (the Bank page) is live",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:16:06.852Z"
+  },
+  {
+    "id": "dc_mn8316jb99",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-23-ranked-1-open-ask-mitchell-cleared-the-queue-in-th-8316jb99.md",
+    "title": "Ranked 1 open ask: Mitchell cleared the queue in the last 20 minutes; only Outreach's dateutil pitch do ask remains, no money slate",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-23T21:16:17.084Z"
+  },
+  {
+    "id": "dc_5ymz21g59a",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-23-postmortem-on-kr-w6k83i0cxd-the-fixes-landed-but-a-mz21g59a.md",
+    "title": "Postmortem on kr_w6k83i0cxd: the fixes landed, but a 7-day rate at n≈45 could never show 8.2% → 6%; no new key result",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-23T21:16:25.633Z"
+  },
+  {
+    "id": "dc_dfg6b2uuqz",
+    "path": "buildings/bl_hzjw0z0zlz/docs/wiki/2026-12/2026-12-23-three-friends-gate-gr-7u3lm88fqt-g6b2uuqz.md",
+    "title": "Three friends gate (gr_7u3lm88fqt)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T21:17:04.538Z"
+  },
+  {
+    "id": "dc_nf9pus2ct9",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-23-postmortem-on-kr-yxt2esy97n-the-7-helpers-were-mer-9pus2ct9.md",
+    "title": "Postmortem on kr_yxt2esy97n: the 7 helpers were merged into one copy each and the guard shipped; the \"≤35 names\" count measured name clashes, not copies; no new key result",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-23T21:17:07.070Z"
+  },
+  {
+    "id": "dc_m0a0sdid62",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-23-step-1-research-bar-first-session-tasks-and-closin-a0sdid62.md",
+    "title": "Step 1: research bar first-session tasks and closing questions, PR #653",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T21:17:19.202Z"
+  },
+  {
+    "id": "dc_debm1vlmjg",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-23-settled-after-mitchell-s-21-decision-sweep-nothing-bm1vlmjg.md",
+    "title": "Settled after Mitchell's 21-decision sweep: nothing overtaken, 1 ask ranked, then the queue emptied when he declined the dateutil pitch; no tells needed",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-23T21:17:57.001Z"
+  },
+  {
+    "id": "dc_93e32v27ek",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-23-main-checks-poll-skips-a-collective-with-no-github-e32v27ek.md",
+    "title": "Main-checks poll skips a collective with no GitHub repo: PR #654, merge when green; live table not yet readable",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-23T21:22:18.945Z"
+  },
+  {
+    "id": "dc_k64w7xiqn4",
+    "path": "buildings/workshop/docs/wiki/2026-12/2026-12-23-embed-muster-core-from-npm-gr-euarwngb34-4w7xiqn4.md",
+    "title": "Embed Muster Core from npm (gr_euarwngb34)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:27:05.080Z"
+  },
+  {
+    "id": "dc_n57zzw7epi",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-23-cli-decision-queue-ask-card-decide-and-grant-comma-7zzw7epi.md",
+    "title": "CLI decision queue, ask card, decide and grant commands (PR #657 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:28:29.790Z"
+  },
+  {
+    "id": "dc_1b0m2id3t4",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-23-seven-day-server-error-read-step-1-went-live-30-s-0m2id3t4.md",
+    "title": "Seven-day server error read: step 1 went live 30 s before this session, parked 24 h for the first read",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-23T21:28:53.430Z"
+  },
+  {
+    "id": "dc_a7lucz9tk5",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-23-gr-8wozhlzxma-step-2-bank-page-verified-live-all-t-lucz9tk5.md",
+    "title": "gr_8wozhlzxma step 2: Bank page verified live; all three key results claimed",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-23T21:29:15.385Z"
+  },
+  {
+    "id": "dc_ricnb33a6n",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-23-muster-core-packs-as-plain-js-ci-embed-job-runs-pr-cnb33a6n.md",
+    "title": "Muster Core packs as plain JS; CI embed job runs propose→fund→gate→cut with plain node (PR #656 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:29:53.524Z"
+  },
+  {
+    "id": "dc_gqantwuuvk",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-23-goals-tab-grant-rows-say-what-is-happening-now-pr-antwuuvk.md",
+    "title": "Goals tab grant rows say what is happening now (PR #658 parked to merge)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-23T21:32:42.580Z"
+  },
+  {
+    "id": "dc_k8u67jw151",
+    "path": "buildings/bl_hzjw0z0zlz/docs/wiki/2026-12/2026-12-23-sign-in-outcomes-gr-ns65hva100-u67jw151.md",
+    "title": "Sign-in outcomes (gr_ns65hva100)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T21:33:06.450Z"
+  },
+  {
+    "id": "dc_sh3dpmcqww",
+    "path": "buildings/workshop/docs/wiki/2026-12/2026-12-23-step-size-calibration-funded-prices-gr-ftuhi8k21i-3dpmcqww.md",
+    "title": "Step-size calibration: funded prices (gr_ftuhi8k21i)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:33:17.619Z"
+  },
+  {
+    "id": "dc_0vu9gi7mea",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-23-sign-in-done-and-failed-counted-pr-659-the-12-22-p-u9gi7mea.md",
+    "title": "Sign-in done and failed counted (PR #659); the 12-22 presses can't be explained from the logs",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T21:33:21.327Z"
+  },
+  {
+    "id": "dc_3ps5cbj9ln",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-23-calibration-measures-each-step-against-its-funded-s5cbj9ln.md",
+    "title": "Calibration measures each step against its funded price (PR #660 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:33:29.541Z"
+  },
+  {
+    "id": "dc_60s5gvve8x",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-23-finance-cache-keyed-on-its-30-s-window-with-backgr-s5gvve8x.md",
+    "title": "Finance cache keyed on its 30 s window with background refresh (PR #661, merge on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-23T21:34:59.287Z"
+  },
+  {
+    "id": "dc_4rp1muupjs",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-23-pr-653-merged-main-conflict-fixed-parked-merge-on-p1muupjs.md",
+    "title": "PR #653: merged main, conflict fixed, parked merge-on-green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T21:35:55.004Z"
+  },
+  {
+    "id": "dc_rywuowdigf",
+    "path": "buildings/town-hall/docs/meeting-notes/2026-12/2026-12-23-1-1-mitchell-and-secretary-notes-wuowdigf.md",
+    "title": "1:1: Mitchell and Secretary — notes",
+    "type": "meeting-notes",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-23T21:38:33.930Z"
+  },
+  {
+    "id": "dc_fvz04wdnym",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-23-ranked-1-open-ask-prod-s-100k-adjust-on-the-bank-p-z04wdnym.md",
+    "title": "Ranked 1 open ask: Prod's 100k adjust on the Bank page freeze grant, slated to fund; slate nt_hsiu90fais",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-23T21:41:10.665Z"
+  },
+  {
+    "id": "dc_7aksxdr5rw",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-23-docs-core-md-embed-section-quoted-example-held-to-ksxdr5rw.md",
+    "title": "docs/core.md Embed section, quoted example held to its file by check:docs (PR #662 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:41:59.328Z"
+  },
+  {
+    "id": "dc_zzhlxa6p60",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-23-planner-prompts-size-steps-by-shape-show-no-s-m-l-hlxa6p60.md",
+    "title": "Planner prompts size steps by shape, show no S/M/L token values (PR #663 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:42:48.304Z"
   }
 ]
