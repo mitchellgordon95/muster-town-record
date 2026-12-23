@@ -59,7 +59,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 35467
+    "familySpentToday": 0
   },
   {
     "id": "ag_oycvqt9sa6",
@@ -71471,7 +71471,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 35467,
+    "spentTokensToday": 0,
     "spentTokensTotal": 35467,
     "spentUsdTotal": 0.7093469,
     "currentAssignmentId": null,
