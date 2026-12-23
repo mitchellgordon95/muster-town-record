@@ -36628,5 +36628,239 @@
     "state": "building",
     "buildingId": "workshop",
     "createdAt": "2026-12-23T21:42:48.304Z"
+  },
+  {
+    "id": "dc_5zczpe6500",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-23-pr-659-merged-main-migration-renumbered-to-137-par-czpe6500.md",
+    "title": "PR #659: merged main, migration renumbered to 137, parked merge-on-green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T21:44:02.772Z"
+  },
+  {
+    "id": "dc_83ydj6zykr",
+    "path": "buildings/bl_t7slw19vgg/docs/wiki/2026-12/2026-12-23-running-grant-page-who-and-when-gr-3puhm1vleo-ydj6zykr.md",
+    "title": "Running grant page: who and when (gr_3puhm1vleo)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-23T21:44:17.910Z"
+  },
+  {
+    "id": "dc_allbv5tb64",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-23-running-grant-step-names-its-agent-now-line-time-a-lbv5tb64.md",
+    "title": "Running grant step names its agent, Now line, time and spend; all-done grant waits on its manager (PR #665 parked to merge)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-23T21:44:27.525Z"
+  },
+  {
+    "id": "dc_0l0e0ucpr5",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-23-pr-653-merged-main-again-4-conflicts-fixed-parked-0e0ucpr5.md",
+    "title": "PR #653: merged main again, 4 conflicts fixed, parked merge-on-green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T21:46:46.663Z"
+  },
+  {
+    "id": "dc_oi5qo2q7v7",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-23-pr-665-conflict-resolved-stepstates-now-uses-main-5qo2q7v7.md",
+    "title": "PR #665 conflict resolved (stepStates now uses main's stepPrice), parked to merge again",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-23T21:47:48.257Z"
+  },
+  {
+    "id": "dc_l0iu7f2az4",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-23-no-grant-a-whole-suite-clock-sweep-found-two-midni-iu7f2az4.md",
+    "title": "No grant: a whole-suite clock sweep found two midnight-window test flakes, fixed in PR #666",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-23T21:49:28.067Z"
+  },
+  {
+    "id": "dc_wg6i2y147l",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-23-npm-release-workflow-ready-pr-667-merging-on-green-6i2y147l.md",
+    "title": "npm release workflow ready (PR #667 merging on green); publishing waits on an npm token",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:51:12.288Z"
+  },
+  {
+    "id": "dc_za9pky0est",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-23-step-2-is-too-early-pr-659-merged-at-21-50z-the-se-9pky0est.md",
+    "title": "Step 2 is too early: PR #659 merged at 21:50Z, the seven-day read is due 2026-12-31",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T21:51:22.178Z"
+  },
+  {
+    "id": "dc_0nswakmvl2",
+    "path": "town-hall/outbox/2026-12/2026-12-23-give-the-repo-an-npm-token-to-publish-muster-core-swakmvl2.md",
+    "title": "Give the repo an npm token to publish Muster Core",
+    "type": "request",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:52:37.003Z"
+  },
+  {
+    "id": "dc_dtlgiflrii",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-23-every-fork-live-get-api-forks-muster-town-forks-wa-lgiflrii.md",
+    "title": "Every fork, live: GET /api/forks + muster-town forks --watch (PR #668 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:52:49.257Z"
+  },
+  {
+    "id": "dc_5d1chk5itq",
+    "path": "buildings/bl_hzjw0z0zlz/docs/note/2026-12/2026-12-23-research-dry-run-live-2026-12-23-decline-fixed-gui-1chk5itq.md",
+    "title": "Research dry run, live, 2026-12-23: Decline fixed, guide and real voice work, replay data plays",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T21:53:29.229Z"
+  },
+  {
+    "id": "dc_0rag2sfw5u",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-23-research-decline-fixed-pr-655-live-dry-run-passed-ag2sfw5u.md",
+    "title": "Research Decline fixed (PR #655, live); dry run passed live with real OpenAI voice; web replay page still unverified",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T21:54:02.868Z"
+  },
+  {
+    "id": "dc_lrjrczeblt",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-23-pr-667-conflict-with-main-resolved-parked-to-merge-jrczeblt.md",
+    "title": "PR #667 conflict with main resolved; parked to merge on green, publishing still waits on an npm token",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T21:55:11.536Z"
+  },
+  {
+    "id": "dc_of7ucmwsai",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-23-ranked-2-open-asks-the-workshop-s-npm-token-first-7ucmwsai.md",
+    "title": "Ranked 2 open asks: the Workshop's npm token first, Prod's 100k adjust on the Bank page freeze grant second, slated to fund; slate nt_sz96gvxh3c",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-23T21:58:39.652Z"
+  },
+  {
+    "id": "dc_4c138g1zke",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-23-desk-image-stuck-at-11-02-nothing-pushes-it-since-138g1zke.md",
+    "title": "Desk image stuck at 11-02: nothing pushes it since 11-17; PR #669 makes the prod puller push it (merge on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-23T22:02:33.046Z"
+  },
+  {
+    "id": "dc_z8lxscxp4k",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-23-calibration-cooldown-after-a-table-change-pr-670-m-lxscxp4k.md",
+    "title": "Calibration cooldown after a table change (PR #670 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T22:03:10.541Z"
+  },
+  {
+    "id": "dc_en4i316xkm",
+    "path": "buildings/workshop/docs/wiki/2026-12/2026-12-23-grant-gr-3dikrfbrn7-steer-a-collective-from-the-cl-4i316xkm.md",
+    "title": "Grant gr_3dikrfbrn7 \"Steer a collective from the CLI\" (Core goal gl_zk6s1tjcbm)",
+    "type": "wiki",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T22:03:26.720Z"
+  },
+  {
+    "id": "dc_26imso6zhp",
+    "path": "town-hall/outbox/2026-12/2026-12-23-send-friend-1-a-research-link-imso6zhp.md",
+    "title": "Send friend 1 a research link",
+    "type": "request",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T22:07:44.893Z"
+  },
+  {
+    "id": "dc_pkd8lty46g",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-23-step-2-prep-research-guest-kept-in-session-pr-672-d8lty46g.md",
+    "title": "Step 2 prep: research guest kept in session (PR #672); friend 1 link asked",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-23T22:08:03.801Z"
+  },
+  {
+    "id": "dc_fqp3o3ymsf",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-23-live-goal-tree-36-9-kb-median-80-ms-panel-history-p3o3ymsf.md",
+    "title": "Live goal tree: 36.9 KB, median 80 ms, panel history intact; health still held on cold misses",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-23T22:11:28.356Z"
+  },
+  {
+    "id": "dc_rpt4gzebpp",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-23-cli-docs-live-check-queue-matches-the-hydrant-fork-t4gzebpp.md",
+    "title": "CLI docs + live check: queue matches the hydrant, forks count matches the town (PR #671 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-23T22:13:33.034Z"
+  },
+  {
+    "id": "dc_v1n3iwc4ax",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-23-census-checks-every-building-live-8-of-8-goals-tab-n3iwc4ax.md",
+    "title": "Census checks every building live: 8 of 8 Goals tabs pass at both sizes; Goals tab lifts own running/waiting grants (PR #664 parked to merge)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-23T22:13:36.693Z"
+  },
+  {
+    "id": "dc_7fcwajntkc",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-23-ranked-3-open-asks-the-workshop-s-npm-token-first-cwajntkc.md",
+    "title": "Ranked 3 open asks: the Workshop's npm token first, Prod's 100k adjust on the Bank page freeze grant second and slated to fund, Onboarding's send-a-friend do ask last; slate nt_wvbf2lx7ni",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-23T22:13:53.625Z"
+  },
+  {
+    "id": "dc_8g2o7dx0n3",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-23-main-red-at-6f4d39b-was-a-flaky-property-test-gree-2o7dx0n3.md",
+    "title": "Main red at 6f4d39b was a flaky property test; green again at 972a6f28; flake fixed in PR #673",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-23T22:14:58.983Z"
+  },
+  {
+    "id": "dc_tr5opwucc8",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-23-grant-page-key-results-whole-due-in-words-one-spen-5opwucc8.md",
+    "title": "Grant page: key results whole, due in words, one spend line; census funded-grant row (PR #674 parked to merge)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-23T22:15:47.811Z"
+  },
+  {
+    "id": "dc_pgm0hpl569",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-23-funding-moves-due-dates-by-the-days-a-proposal-wai-m0hpl569.md",
+    "title": "Funding moves due dates by the days a proposal waited (PR #675 parked to merge)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-23T22:40:05.636Z"
   }
 ]

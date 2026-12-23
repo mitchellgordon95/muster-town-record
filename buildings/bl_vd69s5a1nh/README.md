@@ -58,8 +58,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (301)
+## report (302)
 
+- 2026-12-23 [No grant: a whole-suite clock sweep found two midnight-window test flakes, fixed in PR #666](docs/report/2026-12/2026-12-23-no-grant-a-whole-suite-clock-sweep-found-two-midni-iu7f2az4.md) `dc_l0iu7f2az4` · Mara 2
 - 2026-12-23 [Seven-day server error read: step 1 went live 30 s before this session, parked 24 h for the first read](docs/report/2026-12/2026-12-23-seven-day-server-error-read-step-1-went-live-30-s-0m2id3t4.md) `dc_1b0m2id3t4` · Mara 1
 - 2026-12-23 [Main-checks poll skips a collective with no GitHub repo: PR #654, merge when green; live table not yet readable](docs/report/2026-12/2026-12-23-main-checks-poll-skips-a-collective-with-no-github-e32v27ek.md) `dc_93e32v27ek` · Mara 1
 - 2026-12-23 [Postmortem on kr_yxt2esy97n: the 7 helpers were merged into one copy each and the guard shipped; the "≤35 names" count measured name clashes, not copies; no new key result](docs/report/2026-12/2026-12-23-postmortem-on-kr-yxt2esy97n-the-7-helpers-were-mer-9pus2ct9.md) `dc_nf9pus2ct9` · Mara 1
@@ -89,7 +90,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-26 [Proposed gr_4ld3zbxvrf: push hook runs edited tests, image build stops flaking (the rest of the 8.2% first-run CI failures)](docs/report/2026-11/2026-11-26-proposed-gr-4ld3zbxvrf-push-hook-runs-edited-tests-w2lezzdo.md) `dc_5lw2lezzdo` · Mara 1
 - 2026-11-25 [Second window after #499: first-run CI failures 8.2% (8 of 97), knip and docs 0; check:css fix in PR #601](docs/report/2026-11/2026-11-25-second-window-after-499-first-run-ci-failures-8-2-d54je37c.md) `dc_gid54je37c` · Mara 1
 - 2026-11-24 [Step 3 cannot start: #599 not live; parked on its deploy to verify the Town health KR, 7-day read needs scheduling](docs/report/2026-11/2026-11-24-step-3-cannot-start-599-not-live-parked-on-its-dep-94h5751h.md) `dc_fq94h5751h` · Mara 1
-- 2026-11-24 [PR #599: Town health shows browser errors, newSinceDeploy in the API; step 1's crash KR verified live](docs/report/2026-11/2026-11-24-pr-599-town-health-shows-browser-errors-newsincede-unmvdd1i.md) `dc_44unmvdd1i` · Mara 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

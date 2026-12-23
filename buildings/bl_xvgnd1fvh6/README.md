@@ -104,8 +104,11 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (414)
+## report (417)
 
+- 2026-12-23 [Main red at 6f4d39b was a flaky property test; green again at 972a6f28; flake fixed in PR #673](docs/report/2026-12/2026-12-23-main-red-at-6f4d39b-was-a-flaky-property-test-gree-2o7dx0n3.md) `dc_8g2o7dx0n3` · Cleo 1
+- 2026-12-23 [Live goal tree: 36.9 KB, median 80 ms, panel history intact; health still held on cold misses](docs/report/2026-12/2026-12-23-live-goal-tree-36-9-kb-median-80-ms-panel-history-p3o3ymsf.md) `dc_fqp3o3ymsf` · Cleo 1
+- 2026-12-23 [Desk image stuck at 11-02: nothing pushes it since 11-17; PR #669 makes the prod puller push it (merge on green)](docs/report/2026-12/2026-12-23-desk-image-stuck-at-11-02-nothing-pushes-it-since-138g1zke.md) `dc_4c138g1zke` · Cleo 1
 - 2026-12-23 [Finance cache keyed on its 30 s window with background refresh (PR #661, merge on green)](docs/report/2026-12/2026-12-23-finance-cache-keyed-on-its-30-s-window-with-backgr-s5gvve8x.md) `dc_60s5gvve8x` · Cleo 1
 - 2026-12-23 [Goal tree slimmed to counts and funding cached (PR #650, merge on green)](docs/report/2026-12/2026-12-23-goal-tree-slimmed-to-counts-and-funding-cached-pr-1aw31bwz.md) `dc_v41aw31bwz` · Cleo 1
 - 2026-12-23 [Live Bank reads timed: finance under 300 ms, spend 7d and health miss on cold reads; figures intact](docs/report/2026-12/2026-12-23-live-bank-reads-timed-finance-under-300-ms-spend-7-y2ijmd25.md) `dc_f0y2ijmd25` · Cleo 1
@@ -133,9 +136,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [Swap on the town Machine: PR #582 open; town too busy for the image deploy, parked until 17:35Z](docs/report/2026-11/2026-11-23-swap-on-the-town-machine-pr-582-open-town-too-busy-acvdyqnu.md) `dc_cracvdyqnu` · Cleo 1
 - 2026-11-23 [Redeploy waits for memory before build web, which runs under nice: PR #578 parked to merge when green](docs/report/2026-11/2026-11-23-redeploy-waits-for-memory-before-build-web-which-r-chb7xyqy.md) `dc_u3chb7xyqy` · Cleo 1
 - 2026-11-23 [FLY_LOGS_TOKEN works from a Prod desk (org read-only, granted town-wide); fly logs command on the topic pages; 11-22 18:29Z death was an OOM kill](docs/report/2026-11/2026-11-23-fly-logs-token-works-from-a-prod-desk-org-read-onl-q5ivkp73.md) `dc_rmq5ivkp73` · Cleo 1
-- 2026-11-23 [Mitchell's 16:09Z redeploy landed cleanly; live has #553, #559 and #561, and prod-watch is running again](docs/report/2026-11/2026-11-23-mitchell-s-16-09z-redeploy-landed-cleanly-live-has-iwodbr2m.md) `dc_dmiwodbr2m` · Cleo 1
-- 2026-11-23 [Machine memory in health, redeploy step events and the monitor: PR #571 parked merge-when-green](docs/report/2026-11/2026-11-23-machine-memory-in-health-redeploy-step-events-and-qddyxsl2.md) `dc_yoqddyxsl2` · Cleo 1
-- 2026-11-22 [Verify live: neither PR is live yet and midnight has not passed; parked until 00:10Z](docs/report/2026-11/2026-11-22-verify-live-neither-pr-is-live-yet-and-midnight-ha-lhzg26fr.md) `dc_rrlhzg26fr` · Cleo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

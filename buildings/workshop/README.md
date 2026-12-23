@@ -130,8 +130,13 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1293)
+## report (1298)
 
+- 2026-12-23 [CLI docs + live check: queue matches the hydrant, forks count matches the town (PR #671 merging on green)](docs/report/2026-12/2026-12-23-cli-docs-live-check-queue-matches-the-hydrant-fork-t4gzebpp.md) `dc_rpt4gzebpp` · Pix 1
+- 2026-12-23 [Calibration cooldown after a table change (PR #670 merging on green)](docs/report/2026-12/2026-12-23-calibration-cooldown-after-a-table-change-pr-670-m-lxscxp4k.md) `dc_z8lxscxp4k` · Pix 3
+- 2026-12-23 [PR #667 conflict with main resolved; parked to merge on green, publishing still waits on an npm token](docs/report/2026-12/2026-12-23-pr-667-conflict-with-main-resolved-parked-to-merge-jrczeblt.md) `dc_lrjrczeblt` · Pix 2
+- 2026-12-23 [Every fork, live: GET /api/forks + muster-town forks --watch (PR #668 merging on green)](docs/report/2026-12/2026-12-23-every-fork-live-get-api-forks-muster-town-forks-wa-lgiflrii.md) `dc_dtlgiflrii` · Pix 1
+- 2026-12-23 [npm release workflow ready (PR #667 merging on green); publishing waits on an npm token](docs/report/2026-12/2026-12-23-npm-release-workflow-ready-pr-667-merging-on-green-6i2y147l.md) `dc_wg6i2y147l` · Pix 2
 - 2026-12-23 [Planner prompts size steps by shape, show no S/M/L token values (PR #663 merging on green)](docs/report/2026-12/2026-12-23-planner-prompts-size-steps-by-shape-show-no-s-m-l-hlxa6p60.md) `dc_zzhlxa6p60` · Pix 3
 - 2026-12-23 [docs/core.md Embed section, quoted example held to its file by check:docs (PR #662 merging on green)](docs/report/2026-12/2026-12-23-docs-core-md-embed-section-quoted-example-held-to-ksxdr5rw.md) `dc_7aksxdr5rw` · Pix 2
 - 2026-12-23 [Calibration measures each step against its funded price (PR #660 merging on green)](docs/report/2026-12/2026-12-23-calibration-measures-each-step-against-its-funded-s5cbj9ln.md) `dc_3ps5cbj9ln` · Pix 2
@@ -157,11 +162,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-12-02 [gr_ko4k7e5i4o step 2: quiet-grant backstop and Town health line (PR #621 merging on green)](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-2-quiet-grant-backstop-and-town-q418oatd.md) `dc_bbq418oatd` · Pix 1
 - 2026-12-02 [gr_mcuj10tupi step 2: #611 live since 21:12Z, no ask filed after it yet; parked to check by hand](docs/report/2026-12/2026-12-02-gr-mcuj10tupi-step-2-611-live-since-21-12z-no-ask-p88equj8.md) `dc_efp88equj8` · Pix 2
 - 2026-12-02 [gr_ko4k7e5i4o step 1: grant chains never drop (PR #616 merging on green)](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-1-grant-chains-never-drop-pr-61-1d7fv04r.md) `dc_ak1d7fv04r` · Pix 1
-- 2026-12-02 [gr_mcuj10tupi step 2: PR #611 merged (4eabb5d1); parked on its deploy with the rank-run check](docs/report/2026-12/2026-12-02-gr-mcuj10tupi-step-2-pr-611-merged-4eabb5d1-parked-aq3eh4k1.md) `dc_s6aq3eh4k1` · Pix 1
-- 2026-12-02 [gr_mcuj10tupi step 2: new asks wake one ranking run within 15 min (PR #611); parked on its checks](docs/report/2026-12/2026-12-02-gr-mcuj10tupi-step-2-new-asks-wake-one-ranking-run-bbh4ep5x.md) `dc_8hbbh4ep5x` · Pix 2
-- 2026-12-02 [gr_bre43gflz9 step 3: grants in flight per desk (default no limit), PR #609 merging on green](docs/report/2026-12/2026-12-02-gr-bre43gflz9-step-3-grants-in-flight-per-desk-def-4jsgnsr5.md) `dc_jq4jsgnsr5` · Pix 1
-- 2026-12-02 [Exploration: 13 funded grants sit quiet with their plan done and nobody asked to close them; proposed gr_ko4k7e5i4o (390k)](docs/report/2026-12/2026-12-02-exploration-13-funded-grants-sit-quiet-with-their-9d4dhiup.md) `dc_3f9d4dhiup` · Pix 2
-- 2026-12-01 [Onboarding sweep week 3: lag 167.7 h → 0 h, streak 3 of 4; PR #602 merging on green](docs/report/2026-12/2026-12-01-onboarding-sweep-week-3-lag-167-7-h-0-h-streak-3-o-8dg1bg1h.md) `dc_dh8dg1bg1h` · Pix 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
@@ -170,8 +170,9 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-10-27 [demo-media](docs/skill/2026-10/2026-10-27-demo-media-8jzo79xq.md) `dc_p68jzo79xq` · Lena
 - 2026-10-26 [desk-image](docs/skill/2026-10/2026-10-26-desk-image-93n44plc.md) `dc_br93n44plc` · Root
 
-## wiki (90)
+## wiki (91)
 
+- 2026-12-23 [Grant gr_3dikrfbrn7 "Steer a collective from the CLI" (Core goal gl_zk6s1tjcbm)](docs/wiki/2026-12/2026-12-23-grant-gr-3dikrfbrn7-steer-a-collective-from-the-cl-4i316xkm.md) `dc_en4i316xkm` · Pix 1
 - 2026-12-23 [Step-size calibration: funded prices (gr_ftuhi8k21i)](docs/wiki/2026-12/2026-12-23-step-size-calibration-funded-prices-gr-ftuhi8k21i-3dpmcqww.md) `dc_sh3dpmcqww` · Pix 2
 - 2026-12-23 [Embed Muster Core from npm (gr_euarwngb34)](docs/wiki/2026-12/2026-12-23-embed-muster-core-from-npm-gr-euarwngb34-4w7xiqn4.md) `dc_k64w7xiqn4` · Pix 1
 - 2026-12-23 [Muster Core boundary (gr_3dikrfbrn7)](docs/wiki/2026-12/2026-12-23-muster-core-boundary-gr-3dikrfbrn7-hhfd12g2.md) `dc_zwhhfd12g2` · Pix 1
@@ -201,6 +202,5 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-11-10 [Ask card lint decision (style warns, structure refuses)](docs/wiki/2026-11/2026-11-10-ask-card-lint-decision-style-warns-structure-refus-musn05et.md) `dc_b4musn05et` · Pix 1
 - 2026-11-09 [Grant titles and how asks name a grant](docs/wiki/2026-11/2026-11-09-grant-titles-and-how-asks-name-a-grant-x7am7r9q.md) `dc_rdx7am7r9q` · Pix 1
 - 2026-11-06 [Test GitHub account (dungeonrpg99-ops)](docs/wiki/2026-11/2026-11-06-test-github-account-dungeonrpg99-ops-x89oy4ve.md) `dc_jix89oy4ve` · Pix 1
-- 2026-11-06 [Cache-miss alert (HUD "Cache alert")](docs/wiki/2026-11/2026-11-06-cache-miss-alert-hud-cache-alert-ujej9qgt.md) `dc_rmujej9qgt` · Pix 1
 
 All by month: [2026-12](docs/wiki/2026-12/) · [2026-11](docs/wiki/2026-11/) · [2026-10](docs/wiki/2026-10/)

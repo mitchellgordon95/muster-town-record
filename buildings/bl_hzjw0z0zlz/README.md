@@ -31,8 +31,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-21 [Onboarding standup — notes](docs/meeting-notes/2026-10/2026-10-21-onboarding-standup-notes-ylk5liwc.md) `dc_l0ylk5liwc` · Craig
 - 2026-10-20 [Onboarding standup — notes](docs/meeting-notes/2026-10/2026-10-20-onboarding-standup-notes-r98vn5ig.md) `dc_v7r98vn5ig` · Craig
 
-## note (35)
+## note (36)
 
+- 2026-12-23 [Research dry run, live, 2026-12-23: Decline fixed, guide and real voice work, replay data plays](docs/note/2026-12/2026-12-23-research-dry-run-live-2026-12-23-decline-fixed-gui-1chk5itq.md) `dc_5d1chk5itq` · Kelly 1
 - 2026-12-23 [Findings: 19 Sign-in presses, 0 new accounts in 30 days, and the town cannot say why (exploration 2026-12-23)](docs/note/2026-12/2026-12-23-findings-19-sign-in-presses-0-new-accounts-in-30-d-oaipkjxm.md) `dc_x4oaipkjxm` · Kelly 2
 - 2026-12-07 [Explore 2026-12-07: the three-friends gate has no grant, and a research guest has no defined first session to finish](docs/note/2026-12/2026-12-07-explore-2026-12-07-the-three-friends-gate-has-no-g-2trlt65v.md) `dc_r02trlt65v` · Kelly 1
 - 2026-12-02 [Step 4 read: homepage card 7 days after page-1 Open (gr_ptle4vvujl)](docs/note/2026-12/2026-12-02-step-4-read-homepage-card-7-days-after-page-1-open-tkz4nh8d.md) `dc_z1tkz4nh8d` · Kelly 1
@@ -62,12 +63,16 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-26 [Design: who may interact with the town (request access → admin grants member), answering Mitchell's flag dc_hsdvn0h5ho](docs/note/2026-10/2026-10-26-design-who-may-interact-with-the-town-request-acce-cumcfubk.md) `dc_f0cumcfubk` · Tae
 - 2026-10-26 [KR 3 blind walk of README "Run it" (main 8a39682): second collective + coding building in about 2 min of commands; residents blocked by zero budget](docs/note/2026-10/2026-10-26-kr-3-blind-walk-of-readme-run-it-main-8a39682-seco-xsjemd7s.md) `dc_1qxsjemd7s` · Craig
 - 2026-10-26 [KR 3 README walk 2026-10-26: a second collective starts in 3 min once you know four undocumented things; from README.md alone a stranger stalls at the start command and the collective.json fields; residents can't push code without Docker and a token in .env](docs/note/2026-10/2026-10-26-kr-3-readme-walk-2026-10-26-a-second-collective-st-z6sbfuhr.md) `dc_5hz6sbfuhr` · Kelly
-- 2026-10-26 [Live check of 054fdcf (KR 2 first screen) on muster.town, 2026-10-26 17:30Z: testing plan passes on desktop and phone; humans count hidden at zero](docs/note/2026-10/2026-10-26-live-check-of-054fdcf-kr-2-first-screen-on-muster-nmn65sso.md) `dc_iinmn65sso` · Kelly
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (357)
+## report (362)
 
+- 2026-12-23 [Step 2 prep: research guest kept in session (PR #672); friend 1 link asked](docs/report/2026-12/2026-12-23-step-2-prep-research-guest-kept-in-session-pr-672-d8lty46g.md) `dc_pkd8lty46g` · Kelly 2
+- 2026-12-23 [Research Decline fixed (PR #655, live); dry run passed live with real OpenAI voice; web replay page still unverified](docs/report/2026-12/2026-12-23-research-decline-fixed-pr-655-live-dry-run-passed-ag2sfw5u.md) `dc_0rag2sfw5u` · Kelly 1
+- 2026-12-23 [Step 2 is too early: PR #659 merged at 21:50Z, the seven-day read is due 2026-12-31](docs/report/2026-12/2026-12-23-step-2-is-too-early-pr-659-merged-at-21-50z-the-se-9pky0est.md) `dc_za9pky0est` · Kelly 2
+- 2026-12-23 [PR #653: merged main again, 4 conflicts fixed, parked merge-on-green](docs/report/2026-12/2026-12-23-pr-653-merged-main-again-4-conflicts-fixed-parked-0e0ucpr5.md) `dc_0l0e0ucpr5` · Kelly 2
+- 2026-12-23 [PR #659: merged main, migration renumbered to 137, parked merge-on-green](docs/report/2026-12/2026-12-23-pr-659-merged-main-migration-renumbered-to-137-par-czpe6500.md) `dc_5zczpe6500` · Kelly 2
 - 2026-12-23 [PR #653: merged main, conflict fixed, parked merge-on-green](docs/report/2026-12/2026-12-23-pr-653-merged-main-conflict-fixed-parked-merge-on-p1muupjs.md) `dc_4rp1muupjs` · Kelly 2
 - 2026-12-23 [Sign-in done and failed counted (PR #659); the 12-22 presses can't be explained from the logs](docs/report/2026-12/2026-12-23-sign-in-done-and-failed-counted-pr-659-the-12-22-p-u9gi7mea.md) `dc_0vu9gi7mea` · Kelly 2
 - 2026-12-23 [Step 1: research bar first-session tasks and closing questions, PR #653](docs/report/2026-12/2026-12-23-step-1-research-bar-first-session-tasks-and-closin-a0sdid62.md) `dc_m0a0sdid62` · Kelly 1
@@ -93,11 +98,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-24 [Homepage 7-day read: 28 of 29 views never leave page 1 of the card; step 3 goes ahead](docs/report/2026-11/2026-11-24-homepage-7-day-read-28-of-29-views-never-leave-pag-sw0l18rh.md) `dc_sesw0l18rh` · Kelly 1
 - 2026-11-24 [Explore: no new grant; the homepage grant's own 7-day read is due today, and the new cause pages belong to Outreach](docs/report/2026-11/2026-11-24-explore-no-new-grant-the-homepage-grant-s-own-7-da-7kzi4uga.md) `dc_na7kzi4uga` · Kelly 1
 - 2026-11-23 [Exploration cap check: 100,000 tokens/day is saved on the Onboarding goal (set by Mitchell 18:19:29Z)](docs/report/2026-11/2026-11-23-exploration-cap-check-100-000-tokens-day-is-saved-oskimw79.md) `dc_troskimw79` · Kelly 1
-- 2026-11-22 [Explore: no new grant; nothing moved since the 07:00 read](docs/report/2026-11/2026-11-22-explore-no-new-grant-nothing-moved-since-the-07-00-ct8q8m3i.md) `dc_vtct8q8m3i` · Kelly 1
-- 2026-11-22 [Explore: no new grant; nothing moved since the 03:00 read](docs/report/2026-11/2026-11-22-explore-no-new-grant-nothing-moved-since-the-03-00-nfqhu0lq.md) `dc_9vnfqhu0lq` · Kelly 1
-- 2026-11-22 [Explore: no new grant; nothing moved since the 01:00 read](docs/report/2026-11/2026-11-22-explore-no-new-grant-nothing-moved-since-the-01-00-pflqumsh.md) `dc_xzpflqumsh` · Kelly 1
-- 2026-11-22 [Explore: no new grant; nothing moved since the 00:01 read](docs/report/2026-11/2026-11-22-explore-no-new-grant-nothing-moved-since-the-00-01-8s358mol.md) `dc_i48s358mol` · Kelly 1
-- 2026-11-22 [Explore: no new grant; blog readers skip the homepage, but Outreach's open proposal already covers it](docs/report/2026-11/2026-11-22-explore-no-new-grant-blog-readers-skip-the-homepag-eg5eovv6.md) `dc_hgeg5eovv6` · Kelly 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

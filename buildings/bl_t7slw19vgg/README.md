@@ -52,8 +52,13 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-31 [Findings: the agents' activity bubbles on the map are cut off at the screen edge and show raw shell commands](docs/note/2026-10/2026-10-31-findings-the-agents-activity-bubbles-on-the-map-ar-vjogelnw.md) `dc_ycvjogelnw` · Teo 1
 - 2026-10-31 [Findings: 61% of recent town docs show ids nobody can click (as_, mt_, kr_, ag_…)](docs/note/2026-10/2026-10-31-findings-61-of-recent-town-docs-show-ids-nobody-ca-69jtwr1i.md) `dc_q669jtwr1i` · Teo 1
 
-## report (294)
+## report (299)
 
+- 2026-12-23 [Funding moves due dates by the days a proposal waited (PR #675 parked to merge)](docs/report/2026-12/2026-12-23-funding-moves-due-dates-by-the-days-a-proposal-wai-m0hpl569.md) `dc_pgm0hpl569` · Teo 1
+- 2026-12-23 [Grant page: key results whole, due in words, one spend line; census funded-grant row (PR #674 parked to merge)](docs/report/2026-12/2026-12-23-grant-page-key-results-whole-due-in-words-one-spen-5opwucc8.md) `dc_tr5opwucc8` · Teo 2
+- 2026-12-23 [Census checks every building live: 8 of 8 Goals tabs pass at both sizes; Goals tab lifts own running/waiting grants (PR #664 parked to merge)](docs/report/2026-12/2026-12-23-census-checks-every-building-live-8-of-8-goals-tab-n3iwc4ax.md) `dc_v1n3iwc4ax` · Teo 1
+- 2026-12-23 [PR #665 conflict resolved (stepStates now uses main's stepPrice), parked to merge again](docs/report/2026-12/2026-12-23-pr-665-conflict-resolved-stepstates-now-uses-main-5qo2q7v7.md) `dc_oi5qo2q7v7` · Teo 2
+- 2026-12-23 [Running grant step names its agent, Now line, time and spend; all-done grant waits on its manager (PR #665 parked to merge)](docs/report/2026-12/2026-12-23-running-grant-step-names-its-agent-now-line-time-a-lbv5tb64.md) `dc_allbv5tb64` · Teo 2
 - 2026-12-23 [Goals tab grant rows say what is happening now (PR #658 parked to merge)](docs/report/2026-12/2026-12-23-goals-tab-grant-rows-say-what-is-happening-now-pr-antwuuvk.md) `dc_gqantwuuvk` · Teo 1
 - 2026-12-23 [One Goals tab shaped as the building's plan; Grants tab gone (PR #652 parked to merge)](docs/report/2026-12/2026-12-23-one-goals-tab-shaped-as-the-building-s-plan-grants-uk8i3bpd.md) `dc_kouk8i3bpd` · Teo 1
 - 2026-12-23 [Exploration: a running grant's page names no one and its due dates are late on arrival; proposed gr_3puhm1vleo (390k)](docs/report/2026-12/2026-12-23-exploration-a-running-grant-s-page-names-no-one-an-jraz0lvb.md) `dc_i3jraz0lvb` · Teo 2
@@ -79,11 +84,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-12-02 [Key result ask: Missed opens a required note field; PR #604 parked to merge when green](docs/report/2026-12/2026-12-02-key-result-ask-missed-opens-a-required-note-field-v42sx91d.md) `dc_59v42sx91d` · Teo 1
 - 2026-11-24 [Duplicate PR #594 closed; hall help-card order ported in PR #597; live hall and square check clean](docs/report/2026-11/2026-11-24-duplicate-pr-594-closed-hall-help-card-order-porte-olk1idzm.md) `dc_l3olk1idzm` · Teo 1
 - 2026-11-24 [Thought census live: 0 of 44 thoughts show raw markdown, 0 cut mid-word; PR #596 parked to merge](docs/report/2026-11/2026-11-24-thought-census-live-0-of-44-thoughts-show-raw-mark-6eovzz4p.md) `dc_jt6eovzz4p` · Teo 2
-- 2026-11-24 [UX research mode recording and replay page scoped; proposal gr_oi1nj61b6t filed (350k, 3 steps)](docs/report/2026-11/2026-11-24-ux-research-mode-recording-and-replay-page-scoped-3addizd2.md) `dc_m43addizd2` · Teo 1
-- 2026-11-24 [Town Hall leads with hydrant, goal tree and meeting table; town map moves outside: PR #594, parked to merge](docs/report/2026-11/2026-11-24-town-hall-leads-with-hydrant-goal-tree-and-meeting-w68wkeo5.md) `dc_4tw68wkeo5` · Teo 2
-- 2026-11-24 [Town Hall reorganized: goal tree, hydrant and meeting table lead; town map board moved to the square. PR #593 merges when green](docs/report/2026-11/2026-11-24-town-hall-reorganized-goal-tree-hydrant-and-meetin-zfwcgn1e.md) `dc_2vzfwcgn1e` · Teo 1
-- 2026-11-24 [Thoughts clip at a word and render bold/code in Talk: PR #588, parked to merge when green](docs/report/2026-11/2026-11-24-thoughts-clip-at-a-word-and-render-bold-code-in-ta-lgl6g73l.md) `dc_tdlgl6g73l` · Teo 1
-- 2026-11-24 [Exploration: 31% of agent thought lines in Talk show raw markdown or cut mid-word; proposed gr_7h6r66d10i (200k)](docs/report/2026-11/2026-11-24-exploration-31-of-agent-thought-lines-in-talk-show-n8vw4u27.md) `dc_59n8vw4u27` · Teo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
@@ -96,8 +96,9 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-10-31 [delight-walk](docs/skill/2026-10/2026-10-31-delight-walk-la62qft8.md) `dc_14la62qft8` · Teo 2
 - 2026-10-31 [map-bubble-sampler](docs/skill/2026-10/2026-10-31-map-bubble-sampler-h9yywhfl.md) `dc_6ph9yywhfl` · Teo 1
 
-## wiki (34)
+## wiki (35)
 
+- 2026-12-23 [Running grant page: who and when (gr_3puhm1vleo)](docs/wiki/2026-12/2026-12-23-running-grant-page-who-and-when-gr-3puhm1vleo-ydj6zykr.md) `dc_83ydj6zykr` · Teo 2
 - 2026-12-07 [Goal canvas: fold and unfold keep the view (as_qmnt9znkxu)](docs/wiki/2026-12/2026-12-07-goal-canvas-fold-and-unfold-keep-the-view-as-qmnt9-vhfrq5yi.md) `dc_27vhfrq5yi` · Teo 1
 - 2026-12-06 [Goal proposals waiting: one entry point (as_c5go4lb1co)](docs/wiki/2026-12/2026-12-06-goal-proposals-waiting-one-entry-point-as-c5go4lb1-u7o2f4rj.md) `dc_18u7o2f4rj` · Teo 1
 - 2026-12-02 [Feed reads as news (gr_p875127exg)](docs/wiki/2026-12/2026-12-02-feed-reads-as-news-gr-p875127exg-hteozd78.md) `dc_qbhteozd78` · Teo 2
@@ -127,6 +128,5 @@ All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 - 2026-11-01 [Accessibility (keyboard and screen reader)](docs/wiki/2026-11/2026-11-01-accessibility-keyboard-and-screen-reader-6lrdycoo.md) `dc_lf6lrdycoo` · Teo 1
 - 2026-10-31 [Town layout: doors on any side, the planned "fountain" town](docs/wiki/2026-10/2026-10-31-town-layout-doors-on-any-side-the-planned-fountain-4hyy29z6.md) `dc_004hyy29z6` · Teo 2
 - 2026-10-31 [Readable bubbles (kr_aba1s2qx7p, grant gr_gilgf0m04y)](docs/wiki/2026-10/2026-10-31-readable-bubbles-kr-aba1s2qx7p-grant-gr-gilgf0m04y-7ojxgubm.md) `dc_fq7ojxgubm` · Teo 1
-- 2026-10-31 [No dead ids (kr_utx7pmv1yk, grant gr_seh9d840jo)](docs/wiki/2026-10/2026-10-31-no-dead-ids-kr-utx7pmv1yk-grant-gr-seh9d840jo-wuuwszp3.md) `dc_48wuuwszp3` · Teo 2
 
 All by month: [2026-12](docs/wiki/2026-12/) · [2026-11](docs/wiki/2026-11/) · [2026-10](docs/wiki/2026-10/)
