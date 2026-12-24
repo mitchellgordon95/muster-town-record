@@ -10,13 +10,13 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: []
 topicOf: "bl_vd69s5a1nh"
 createdAt: "2026-12-23T21:13:21.630Z"
-updatedAt: "2026-12-23T21:22:09.176Z"
+updatedAt: "2026-12-24T21:29:08.800Z"
 ---
-Grant gr_v3vnp2goqj. Step 1 (as_ioatdgw1wc): PR #651 merged 2026-12-23 21:18:49Z as 0b4f1ea9; at 21:2x live health was still 958733bf (not yet live). Step 2 (as_jff5vhom3d): PR #654 (head fc57de26), parked merge-when-green.
+Grant gr_v3vnp2goqj. Step 1 PR #651 (0b4f1ea9) live 2026-12-23 21:27:57Z. Step 2 PR #654 (fc0a5935) live 21:38:11Z. Step 3 (as_wlp5gh8d8q) read the table 2026-12-24 21:25Z; fix PR #676.
 
-- **Shape.** Same table as browser errors (`client_errors`), migration 136 adds `side` (browser | server) and `site` (exposed as `where`). Core `packages/core/src/client-errors.ts`: `reportServerError(where, err, {world?, tag?, stack?, level?})`. Cap 100 new kinds/UTC day per side. Event `server.error.new`.
-- **Sites wired.** app.ts 500 branch (`METHOD route pattern`), runtime `log(what)` + adopt funding, pr-checks.ts `deps.error` (`main checks`, `PR #<n> checks`), mcp.ts, ws.ts, meeting start, Emitter listener, live checks, claim checks, `uncaughtExceptionMonitor`.
-- **Read.** `GET /api/server-errors` (public, last 24 h, newSinceDeploy). Stats → Town health → Server errors.
-- **Main-checks kind.** Comes from a collective (world) whose workspace.repoUrl is not GitHub; the root town's repoUrl `git@github.com:mitchellgordon95/muster-town.git` parses fine. #654: pollNow skips main's read for such a world, one log line, no server error. PR waits there still fail loudly.
-- **Not done yet:** the live table has never been read (not live at step 2). Step 3 must read it first and tell owners of each kind (kr_fr3qgpv8g8), and confirm the main-checks kind stops growing after #654 (kr_763tu23nce).
+- **Shape.** Same table as browser errors (`client_errors`, migration 136 adds `side` and `site`=`where`). Core `packages/core/src/client-errors.ts` `reportServerError(where, err, …)`. Cap 100 new kinds/UTC day per side. Event `server.error.new`.
+- **Read.** `GET /api/server-errors` per world: fixed 24 h window (no hours param). **Each hosted collective has its own table at `/<slug>/api/server-errors`** (e.g. https://muster.town/trauma/api/server-errors); the root one does not include them. Stats → Town health → "Server errors, last 24 hours".
+- **Main-checks kind** lived in hosted town `trauma` (repoUrl not GitHub): count 3, 21:28:03Z → 21:38:04Z, all on 0b4f1ea9; stopped 7 s before #654 went live. Not seen since (read 2026-12-24 21:26Z).
+- **Root town, first 24 h:** one kind, `GET /workshop/doc/:id: ENOENT … packages/web/dist/index.html`, count 1, 2026-12-23 22:50:03Z (event 210103), 5 s before a redeploy restart: build web had emptied dist. Fix PR #676: share.ts `index()` serves its last read when the file is gone.
+- **Not checked:** the SPA fallback in app.ts (`reply.sendFile("index.html")`) during build web; PR #676 did not change it.
 - Invariants: docs/invariants/client-errors.md invariant 4.

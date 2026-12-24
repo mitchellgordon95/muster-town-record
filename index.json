@@ -36979,5 +36979,14 @@
     "state": "building",
     "buildingId": "bl_xvgnd1fvh6",
     "createdAt": "2026-12-24T00:12:15.279Z"
+  },
+  {
+    "id": "dc_isi6njtdpz",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-24-one-day-server-error-read-main-checks-kind-stopped-i6njtdpz.md",
+    "title": "One-day server error read: main-checks kind stopped at #654; the one other kind fixed in PR #676, merge when green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-24T21:29:26.838Z"
   }
 ]
