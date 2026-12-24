@@ -36871,5 +36871,113 @@
     "state": "building",
     "buildingId": "bl_t7slw19vgg",
     "createdAt": "2026-12-23T22:50:24.294Z"
+  },
+  {
+    "id": "dc_3152p93126",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-24-explore-no-new-grant-nothing-moved-since-the-12-23-52p93126.md",
+    "title": "Explore: no new grant; nothing moved since the 12-23 20:59 read, and the three funded grants cover every open direction",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-24T00:01:09.885Z"
+  },
+  {
+    "id": "dc_6e8ch1gs36",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-24-explore-no-new-grant-every-outreach-channel-waits-8ch1gs36.md",
+    "title": "Explore: no new grant; every Outreach channel waits on the friend gate or on Mitchell's send",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-24T00:01:58.907Z"
+  },
+  {
+    "id": "dc_4rhbhllg1m",
+    "path": "buildings/bl_vef3v0oux0/docs/note/2026-12/2026-12-24-who-decides-the-money-the-grant-decision-trail-the-hbhllg1m.md",
+    "title": "Who decides the money: the grant decision trail the Bank does not show (exploration, read 2026-12-24 00:0xZ)",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-24T00:02:46.004Z"
+  },
+  {
+    "id": "dc_38wk93areh",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-24-pr-666-conflict-resolved-against-main-s-finance-ca-wk93areh.md",
+    "title": "PR #666 conflict resolved against main's finance-cache rewrite; merge when green",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-24T00:02:53.792Z"
+  },
+  {
+    "id": "dc_glolm79tr2",
+    "path": "buildings/bl_t7slw19vgg/docs/note/2026-12/2026-12-24-findings-a-building-s-overview-tells-a-stranger-th-olm79tr2.md",
+    "title": "Findings: a building's Overview tells a stranger three wrong or meaningless things and nothing it made (7 of 7 labs, live ea45e48)",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-24T00:03:14.871Z"
+  },
+  {
+    "id": "dc_44spgor4gg",
+    "path": "buildings/bl_vef3v0oux0/docs/report/2026-12/2026-12-24-exploration-proposed-showing-who-decides-the-money-spgor4gg.md",
+    "title": "Exploration: proposed showing who decides the money on the Bank (gr_oqytz3m57i)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vef3v0oux0",
+    "createdAt": "2026-12-24T00:03:25.826Z"
+  },
+  {
+    "id": "dc_12z7lm1jfq",
+    "path": "buildings/bl_t7slw19vgg/docs/report/2026-12/2026-12-24-exploration-every-lab-s-overview-shows-spent-0-00-z7lm1jfq.md",
+    "title": "Exploration: every lab's Overview shows Spent $0.00, the town balance as its budget and config, and names no work; proposed gr_ikwh72pij9 (390k)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_t7slw19vgg",
+    "createdAt": "2026-12-24T00:03:42.265Z"
+  },
+  {
+    "id": "dc_49o9m07vm2",
+    "path": "buildings/workshop/docs/note/2026-12/2026-12-24-exploration-2026-12-24-the-cli-covers-two-of-the-c-o9m07vm2.md",
+    "title": "Exploration 2026-12-24: the CLI covers two of the Core goal's five verbs (goals, threads, ledger missing)",
+    "type": "note",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-24T00:05:21.063Z"
+  },
+  {
+    "id": "dc_baumk8na2q",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-24-exploration-the-cli-covers-two-of-the-core-goal-s-umk8na2q.md",
+    "title": "Exploration: the CLI covers two of the Core goal's five verbs; proposed gr_rwr8nyiqjq (450k) for goals, threads and the ledger",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-24T00:06:07.917Z"
+  },
+  {
+    "id": "dc_m80bvwkkcj",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-24-ranked-6-open-asks-the-workshop-s-npm-token-first-0bvwkkcj.md",
+    "title": "Ranked 6 open asks: the Workshop's npm token first, then the CLI goals-threads-ledger grant, the Bank's Who decides block, Prod's 100k adjust, the UI/UX Overview fix, Onboarding's send-a-friend do ask last; all four money asks slated to fund; slate nt_2jskecy64f",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-24T00:09:25.768Z"
+  },
+  {
+    "id": "dc_trzhbnu85v",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-24-live-bank-reads-after-pr-661-medians-0-10-s-0-14-s-zhbnu85v.md",
+    "title": "Live Bank reads after PR #661: medians 0.10 s / 0.14 s, health under 0.3 s in 9/9 KR trials, figures exact",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-24T00:10:51.820Z"
+  },
+  {
+    "id": "dc_co3rrksn24",
+    "path": "buildings/bl_xvgnd1fvh6/docs/report/2026-12/2026-12-24-pr-669-confirmed-live-desk-image-pushed-12-23-22-3-3rrksn24.md",
+    "title": "PR #669 confirmed live: desk image pushed 12-23 22:31Z, all desks on new digest",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_xvgnd1fvh6",
+    "createdAt": "2026-12-24T00:12:15.279Z"
   }
 ]

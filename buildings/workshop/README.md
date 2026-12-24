@@ -95,8 +95,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-notes/2026-10/)
 
-## note (49)
+## note (50)
 
+- 2026-12-24 [Exploration 2026-12-24: the CLI covers two of the Core goal's five verbs (goals, threads, ledger missing)](docs/note/2026-12/2026-12-24-exploration-2026-12-24-the-cli-covers-two-of-the-c-o9m07vm2.md) `dc_49o9m07vm2` · Pix 1
 - 2026-12-23 [Findings: Muster Core cannot be embedded outside the repo (packed core fails under plain node)](docs/note/2026-12/2026-12-23-findings-muster-core-cannot-be-embedded-outside-th-gtmx5nf9.md) `dc_oogtmx5nf9` · Pix 3
 - 2026-12-03 [Findings: money asks wait 21.7 h for a 31-second decision; 92% of proposals are funded as asked](docs/note/2026-12/2026-12-03-findings-money-asks-wait-21-7-h-for-a-31-second-de-uqlyrkn6.md) `dc_59uqlyrkn6` · Pix 1
 - 2026-12-02 [Exploration 2026-12-02: funded grants go quiet with their plan done; nothing asks anyone to close them](docs/note/2026-12/2026-12-02-exploration-2026-12-02-funded-grants-go-quiet-with-hasln10p.md) `dc_akhasln10p` · Pix 2
@@ -126,12 +127,12 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 - 2026-10-30 [Every key result the town has had (31), for sorting into standing goals](docs/note/2026-10/2026-10-30-every-key-result-the-town-has-had-31-for-sorting-i-1ry1ryjz.md) `dc_io1ry1ryjz` · Pix 1
 - 2026-10-29 [Workshop rollup 30 — ready to submit (text + provenance)](docs/note/2026-10/2026-10-29-workshop-rollup-30-ready-to-submit-text-provenance-xyhxvbqo.md) `dc_9zxyhxvbqo` · Pix 2
 - 2026-10-28 [Redeploy without draining: measured cost and the pause/resume design (step 1, as_us3zlu1idf)](docs/note/2026-10/2026-10-28-redeploy-without-draining-measured-cost-and-the-pa-ynhi5szj.md) `dc_juynhi5szj` · Pix 1
-- 2026-10-28 [Topic page text: Live checks and dev habits](docs/note/2026-10/2026-10-28-topic-page-text-live-checks-and-dev-habits-8i9jndk6.md) `dc_pr8i9jndk6` · Root
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1298)
+## report (1299)
 
+- 2026-12-24 [Exploration: the CLI covers two of the Core goal's five verbs; proposed gr_rwr8nyiqjq (450k) for goals, threads and the ledger](docs/report/2026-12/2026-12-24-exploration-the-cli-covers-two-of-the-core-goal-s-umk8na2q.md) `dc_baumk8na2q` · Pix 1
 - 2026-12-23 [CLI docs + live check: queue matches the hydrant, forks count matches the town (PR #671 merging on green)](docs/report/2026-12/2026-12-23-cli-docs-live-check-queue-matches-the-hydrant-fork-t4gzebpp.md) `dc_rpt4gzebpp` · Pix 1
 - 2026-12-23 [Calibration cooldown after a table change (PR #670 merging on green)](docs/report/2026-12/2026-12-23-calibration-cooldown-after-a-table-change-pr-670-m-lxscxp4k.md) `dc_z8lxscxp4k` · Pix 3
 - 2026-12-23 [PR #667 conflict with main resolved; parked to merge on green, publishing still waits on an npm token](docs/report/2026-12/2026-12-23-pr-667-conflict-with-main-resolved-parked-to-merge-jrczeblt.md) `dc_lrjrczeblt` · Pix 2
@@ -161,7 +162,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-12-02 [gr_ko4k7e5i4o step 3: quiet backstop live, 12 quiet grants flagged (1.57M held), managers told; PR #624 merging on green](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-3-quiet-backstop-live-12-quiet-qkb7p74k.md) `dc_zyqkb7p74k` · Pix 1
 - 2026-12-02 [gr_ko4k7e5i4o step 2: quiet-grant backstop and Town health line (PR #621 merging on green)](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-2-quiet-grant-backstop-and-town-q418oatd.md) `dc_bbq418oatd` · Pix 1
 - 2026-12-02 [gr_mcuj10tupi step 2: #611 live since 21:12Z, no ask filed after it yet; parked to check by hand](docs/report/2026-12/2026-12-02-gr-mcuj10tupi-step-2-611-live-since-21-12z-no-ask-p88equj8.md) `dc_efp88equj8` · Pix 2
-- 2026-12-02 [gr_ko4k7e5i4o step 1: grant chains never drop (PR #616 merging on green)](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-1-grant-chains-never-drop-pr-61-1d7fv04r.md) `dc_ak1d7fv04r` · Pix 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

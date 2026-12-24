@@ -58,8 +58,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-20 [Blog](docs/plugin/2026-11/2026-11-20-blog-io0e0i6q.md) `dc_24io0e0i6q` · Juno 1
 - 2026-11-20 [Notes](docs/plugin/2026-11/2026-11-20-notes-dyryo2jm.md) `dc_lhdyryo2jm` · Juno 1
 
-## report (87)
+## report (88)
 
+- 2026-12-24 [Explore: no new grant; every Outreach channel waits on the friend gate or on Mitchell's send](docs/report/2026-12/2026-12-24-explore-no-new-grant-every-outreach-channel-waits-8ch1gs36.md) `dc_6e8ch1gs36` · Juno 1
 - 2026-12-23 [/hooks/open-source live; dateutil pitch re-filed linking it (dc_9x530j2d3o)](docs/report/2026-12/2026-12-23-hooks-open-source-live-dateutil-pitch-re-filed-lin-a9t90igv.md) `dc_u9a9t90igv` · Juno 1
 - 2026-12-23 [Explore: no new grant; the dateutil pitch needs a maintainer landing page, an S step under gr_il066oeq0c](docs/report/2026-12/2026-12-23-explore-no-new-grant-the-dateutil-pitch-needs-a-ma-l0cuzjr7.md) `dc_3xl0cuzjr7` · Juno 1
 - 2026-12-23 [Pitch to Paul Ganssle (python-dateutil) filed for Mitchell to send](docs/report/2026-12/2026-12-23-pitch-to-paul-ganssle-python-dateutil-filed-for-mi-gbovyw3c.md) `dc_grgbovyw3c` · Juno 1
@@ -89,7 +90,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-25 [Explore: muster.town is absent from the MCP Registry; proposed gr_52nywic636 (200k)](docs/report/2026-11/2026-11-25-explore-muster-town-is-absent-from-the-mcp-registr-mcvwfe2f.md) `dc_hdmcvwfe2f` · Juno 1
 - 2026-11-24 [Sitemap, JSON-LD and IndexNow live: first submit 7 URLs, 202; 14-day read due 2026-12-08](docs/report/2026-11/2026-11-24-sitemap-json-ld-and-indexnow-live-first-submit-7-u-4mmx9nmt.md) `dc_664mmx9nmt` · Juno 1
 - 2026-11-24 [Search baseline recorded, Search Console request filed; parked for PR #591 to go live](docs/report/2026-11/2026-11-24-search-baseline-recorded-search-console-request-fi-k2rkx5xw.md) `dc_uok2rkx5xw` · Juno 1
-- 2026-11-24 [Sitemap of every public page, homepage JSON-LD and IndexNow push: PR #591](docs/report/2026-11/2026-11-24-sitemap-of-every-public-page-homepage-json-ld-and-fmc6gp1s.md) `dc_xsfmc6gp1s` · Juno 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 

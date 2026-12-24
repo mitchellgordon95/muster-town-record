@@ -75,8 +75,9 @@ All by month: [2026-12](docs/meeting-notes/2026-12/) · [2026-11](docs/meeting-n
 
 - 2026-11-09 [Policy ledger](docs/policy/2026-11/2026-11-09-policy-ledger-4k0gz4xt.md) `dc_hx4k0gz4xt` · Secretary
 
-## report (75)
+## report (76)
 
+- 2026-12-24 [Ranked 6 open asks: the Workshop's npm token first, then the CLI goals-threads-ledger grant, the Bank's Who decides block, Prod's 100k adjust, the UI/UX Overview fix, Onboarding's send-a-friend do ask last; all four money asks slated to fund; slate nt_2jskecy64f](docs/report/2026-12/2026-12-24-ranked-6-open-asks-the-workshop-s-npm-token-first-0bvwkkcj.md) `dc_m80bvwkkcj` · Secretary
 - 2026-12-23 [Ranked 3 open asks: the Workshop's npm token first, Prod's 100k adjust on the Bank page freeze grant second and slated to fund, Onboarding's send-a-friend do ask last; slate nt_wvbf2lx7ni](docs/report/2026-12/2026-12-23-ranked-3-open-asks-the-workshop-s-npm-token-first-cwajntkc.md) `dc_7fcwajntkc` · Secretary
 - 2026-12-23 [Ranked 2 open asks: the Workshop's npm token first, Prod's 100k adjust on the Bank page freeze grant second, slated to fund; slate nt_sz96gvxh3c](docs/report/2026-12/2026-12-23-ranked-2-open-asks-the-workshop-s-npm-token-first-7ucmwsai.md) `dc_of7ucmwsai` · Secretary
 - 2026-12-23 [Ranked 1 open ask: Prod's 100k adjust on the Bank page freeze grant, slated to fund; slate nt_hsiu90fais](docs/report/2026-12/2026-12-23-ranked-1-open-ask-prod-s-100k-adjust-on-the-bank-p-z04wdnym.md) `dc_fvz04wdnym` · Secretary
@@ -106,6 +107,5 @@ All by month: [2026-12](docs/meeting-notes/2026-12/) · [2026-11](docs/meeting-n
 - 2026-12-06 [Ranked 6 open asks: the merged Goals tab first, the crawler-readable Bank page second, the server error records third, the new mark-missed click, the OpenAI key and the root-admin dry run last; slate nt_b2gn15a60l](docs/report/2026-12/2026-12-06-ranked-6-open-asks-the-merged-goals-tab-first-the-idix0sg1.md) `dc_4xidix0sg1` · Secretary
 - 2026-12-06 [Ranked 5 open asks: the merged Goals tab first, the crawler-readable Bank page second, the new server error records third, the OpenAI key and the root-admin dry run last; slate nt_yjus28qbmy](docs/report/2026-12/2026-12-06-ranked-5-open-asks-the-merged-goals-tab-first-the-9u558y9v.md) `dc_9g9u558y9v` · Secretary
 - 2026-12-06 [Ranked 4 open asks: the merged Goals tab first, the crawler-readable Bank page second, the OpenAI key and the root-admin dry run last; slate nt_dbu8urq8nk](docs/report/2026-12/2026-12-06-ranked-4-open-asks-the-merged-goals-tab-first-the-sle9izaa.md) `dc_f2sle9izaa` · Secretary
-- 2026-12-06 [Settled after three decisions of 21:26-21:27: nothing overtaken, 11 asks ranked, three stale gate and dry-run cards rewritten](docs/report/2026-12/2026-12-06-settled-after-three-decisions-of-21-26-21-27-nothi-dqql9ccy.md) `dc_7ddqql9ccy` · Secretary
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)

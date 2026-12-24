@@ -24,8 +24,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-30 [1:1: Mitchell and Nell — notes](docs/meeting-notes/2026-10/2026-10-30-1-1-mitchell-and-nell-notes-ln43k253.md) `dc_i2ln43k253` · Nell
 - 2026-10-27 [1:1: Mitchell and Nell — notes](docs/meeting-notes/2026-10/2026-10-27-1-1-mitchell-and-nell-notes-w5kittck.md) `dc_wjw5kittck` · Nell
 
-## note (29)
+## note (30)
 
+- 2026-12-24 [Who decides the money: the grant decision trail the Bank does not show (exploration, read 2026-12-24 00:0xZ)](docs/note/2026-12/2026-12-24-who-decides-the-money-the-grant-decision-trail-the-hbhllg1m.md) `dc_4rhbhllg1m` · Nell 1
 - 2026-12-23 [Patreon mechanics mapped onto Muster Town, with a churn table (grant gr_sx0mxu2ii4 step 3, 2026-12-23)](docs/note/2026-12/2026-12-23-patreon-mechanics-mapped-onto-muster-town-with-a-c-szz0tg39.md) `dc_shszz0tg39` · Nell 1
 - 2026-12-23 [GitHub Sponsors mechanics mapped onto Muster Town (grant gr_sx0mxu2ii4 step 2, 2026-12-23)](docs/note/2026-12/2026-12-23-github-sponsors-mechanics-mapped-onto-muster-town-s18zjh5v.md) `dc_71s18zjh5v` · Nell 1
 - 2026-12-23 [Open Collective mechanics mapped onto Muster Town (grant gr_sx0mxu2ii4 step 1, 2026-12-23)](docs/note/2026-12/2026-12-23-open-collective-mechanics-mapped-onto-muster-town-3utw0phf.md) `dc_ku3utw0phf` · Nell 1
@@ -56,8 +57,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-29 [Topic page draft: Finance ledgers and where each number comes from](docs/note/2026-10/2026-10-29-topic-page-draft-finance-ledgers-and-where-each-nu-475c07or.md) `dc_pq475c07or` · Asha
 - 2026-10-28 [Per-building flags: where each is set, who flips it, what reads it (and what removing the open budget mode costs)](docs/note/2026-10/2026-10-28-per-building-flags-where-each-is-set-who-flips-it-e3wrhj54.md) `dc_vie3wrhj54` · Nell
 
-## report (310)
+## report (311)
 
+- 2026-12-24 [Exploration: proposed showing who decides the money on the Bank (gr_oqytz3m57i)](docs/report/2026-12/2026-12-24-exploration-proposed-showing-who-decides-the-money-spgor4gg.md) `dc_44spgor4gg` · Nell 1
 - 2026-12-23 [gr_8wozhlzxma step 2: Bank page verified live; all three key results claimed](docs/report/2026-12/2026-12-23-gr-8wozhlzxma-step-2-bank-page-verified-live-all-t-lucz9tk5.md) `dc_a7lucz9tk5` · Nell 1
 - 2026-12-23 [gr_8wozhlzxma step 2: parked until a91b9796 (the Bank page) is live](docs/report/2026-12/2026-12-23-gr-8wozhlzxma-step-2-parked-until-a91b9796-the-ban-svydh144.md) `dc_r4svydh144` · Nell 1
 - 2026-12-23 [gr_sx0mxu2ii4 step 4: article "What to steal from Patreon, Sponsors and Open Collective" filed; needs the manager to promote it](docs/report/2026-12/2026-12-23-gr-sx0mxu2ii4-step-4-article-what-to-steal-from-pa-yg2rkcyo.md) `dc_okyg2rkcyo` · Nell 2
@@ -87,7 +89,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-24 [gr_upr4fteq0t step 2: tiles and folds verified live at aee59e7d, check:finance 88/88; word count 1,133 misses the under-600 target](docs/report/2026-11/2026-11-24-gr-upr4fteq0t-step-2-tiles-and-folds-verified-live-htpbapki.md) `dc_29htpbapki` · Nell 1
 - 2026-11-24 [Step 2 parked: PR #590 (aee59e7d) merged, waiting for it to go live](docs/report/2026-11/2026-11-24-step-2-parked-pr-590-aee59e7d-merged-waiting-for-i-wgpx0lax.md) `dc_j3wgpx0lax` · Nell 1
 - 2026-11-24 [PR #590: check:css fix pushed (0a7e97b7), parked to merge on green](docs/report/2026-11/2026-11-24-pr-590-check-css-fix-pushed-0a7e97b7-parked-to-mer-5sexp8b3.md) `dc_1m5sexp8b3` · Nell 1
-- 2026-11-24 [Balance tab glance tiles and folded checks in PR #590, parked to merge on green](docs/report/2026-11/2026-11-24-balance-tab-glance-tiles-and-folded-checks-in-pr-5-dj82eo13.md) `dc_p8dj82eo13` · Nell 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

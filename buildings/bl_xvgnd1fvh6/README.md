@@ -104,8 +104,10 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (417)
+## report (419)
 
+- 2026-12-24 [PR #669 confirmed live: desk image pushed 12-23 22:31Z, all desks on new digest](docs/report/2026-12/2026-12-24-pr-669-confirmed-live-desk-image-pushed-12-23-22-3-3rrksn24.md) `dc_co3rrksn24` · Cleo 1
+- 2026-12-24 [Live Bank reads after PR #661: medians 0.10 s / 0.14 s, health under 0.3 s in 9/9 KR trials, figures exact](docs/report/2026-12/2026-12-24-live-bank-reads-after-pr-661-medians-0-10-s-0-14-s-zhbnu85v.md) `dc_trzhbnu85v` · Cleo 1
 - 2026-12-23 [Main red at 6f4d39b was a flaky property test; green again at 972a6f28; flake fixed in PR #673](docs/report/2026-12/2026-12-23-main-red-at-6f4d39b-was-a-flaky-property-test-gree-2o7dx0n3.md) `dc_8g2o7dx0n3` · Cleo 1
 - 2026-12-23 [Live goal tree: 36.9 KB, median 80 ms, panel history intact; health still held on cold misses](docs/report/2026-12/2026-12-23-live-goal-tree-36-9-kb-median-80-ms-panel-history-p3o3ymsf.md) `dc_fqp3o3ymsf` · Cleo 1
 - 2026-12-23 [Desk image stuck at 11-02: nothing pushes it since 11-17; PR #669 makes the prod puller push it (merge on green)](docs/report/2026-12/2026-12-23-desk-image-stuck-at-11-02-nothing-pushes-it-since-138g1zke.md) `dc_4c138g1zke` · Cleo 1
@@ -134,8 +136,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-23 [Town quiet at 17:35Z: PR #582 (swap 1024 MB) marked ready, parked to merge when green](docs/report/2026-11/2026-11-23-town-quiet-at-17-35z-pr-582-swap-1024-mb-marked-re-mleqnga6.md) `dc_bqmleqnga6` · Cleo 1
 - 2026-11-23 [#553 and #559 are live; 7d spend still about 1.1 s; parked until after midnight to read the reset tick](docs/report/2026-11/2026-11-23-553-and-559-are-live-7d-spend-still-about-1-1-s-pa-jn9cyjlv.md) `dc_gvjn9cyjlv` · Cleo 1
 - 2026-11-23 [Swap on the town Machine: PR #582 open; town too busy for the image deploy, parked until 17:35Z](docs/report/2026-11/2026-11-23-swap-on-the-town-machine-pr-582-open-town-too-busy-acvdyqnu.md) `dc_cracvdyqnu` · Cleo 1
-- 2026-11-23 [Redeploy waits for memory before build web, which runs under nice: PR #578 parked to merge when green](docs/report/2026-11/2026-11-23-redeploy-waits-for-memory-before-build-web-which-r-chb7xyqy.md) `dc_u3chb7xyqy` · Cleo 1
-- 2026-11-23 [FLY_LOGS_TOKEN works from a Prod desk (org read-only, granted town-wide); fly logs command on the topic pages; 11-22 18:29Z death was an OOM kill](docs/report/2026-11/2026-11-23-fly-logs-token-works-from-a-prod-desk-org-read-onl-q5ivkp73.md) `dc_rmq5ivkp73` · Cleo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
