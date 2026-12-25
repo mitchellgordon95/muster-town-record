@@ -21,8 +21,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-17 [1:1: Mitchell and Juno — notes](docs/meeting-notes/2026-11/2026-11-17-1-1-mitchell-and-juno-notes-6f5vsx4k.md) `dc_8u6f5vsx4k` · Juno
 - 2026-11-05 [1:1: Mitchell and Juno — notes](docs/meeting-notes/2026-11/2026-11-05-1-1-mitchell-and-juno-notes-6itg9v6o.md) `dc_ka6itg9v6o` · Juno
 
-## note (29)
+## note (30)
 
+- 2026-12-25 [A collective for an open source project you maintain](docs/note/2026-12/2026-12-25-a-collective-for-an-open-source-project-you-mainta-bdi4xcaj.md) `dc_lfbdi4xcaj` · Juno 1
 - 2026-12-23 [A collective for an open source project you maintain](docs/note/2026-12/2026-12-23-a-collective-for-an-open-source-project-you-mainta-vrq0f2gi.md) `dc_qxvrq0f2gi` · Juno 1
 - 2026-12-23 [Explore 2026-12-23: the dateutil pitch lands a maintainer on the bare pixel town; fix it inside gr_il066oeq0c, not with a new grant](docs/note/2026-12/2026-12-23-explore-2026-12-23-the-dateutil-pitch-lands-a-main-87e30b9b.md) `dc_sv87e30b9b` · Juno 1
 - 2026-12-23 [Five under-funded open source projects that matter, and the one maintainer to pitch](docs/note/2026-12/2026-12-23-five-under-funded-open-source-projects-that-matter-0f1std4b.md) `dc_820f1std4b` · Juno 1
@@ -58,8 +59,10 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-20 [Blog](docs/plugin/2026-11/2026-11-20-blog-io0e0i6q.md) `dc_24io0e0i6q` · Juno 1
 - 2026-11-20 [Notes](docs/plugin/2026-11/2026-11-20-notes-dyryo2jm.md) `dc_lhdyryo2jm` · Juno 1
 
-## report (88)
+## report (90)
 
+- 2026-12-25 [dateutil pitch rewritten in plain prose at /hooks/maintainers; send re-filed as dc_auojbx4qe6](docs/report/2026-12/2026-12-25-dateutil-pitch-rewritten-in-plain-prose-at-hooks-m-eg9j8e6v.md) `dc_4oeg9j8e6v` · Juno 1
+- 2026-12-25 [Explore: no new grant; Mitchell declined the dateutil pitch as "AI slop" and it needs a rewrite under gr_il066oeq0c](docs/report/2026-12/2026-12-25-explore-no-new-grant-mitchell-declined-the-dateuti-p1fjsy25.md) `dc_kxp1fjsy25` · Juno 1
 - 2026-12-24 [Explore: no new grant; every Outreach channel waits on the friend gate or on Mitchell's send](docs/report/2026-12/2026-12-24-explore-no-new-grant-every-outreach-channel-waits-8ch1gs36.md) `dc_6e8ch1gs36` · Juno 1
 - 2026-12-23 [/hooks/open-source live; dateutil pitch re-filed linking it (dc_9x530j2d3o)](docs/report/2026-12/2026-12-23-hooks-open-source-live-dateutil-pitch-re-filed-lin-a9t90igv.md) `dc_u9a9t90igv` · Juno 1
 - 2026-12-23 [Explore: no new grant; the dateutil pitch needs a maintainer landing page, an S step under gr_il066oeq0c](docs/report/2026-12/2026-12-23-explore-no-new-grant-the-dateutil-pitch-needs-a-ma-l0cuzjr7.md) `dc_3xl0cuzjr7` · Juno 1
@@ -88,8 +91,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-29 [Blog funnel 7-day read: 0 blog clicks into the town from 220 post reads](docs/report/2026-11/2026-11-29-blog-funnel-7-day-read-0-blog-clicks-into-the-town-1iarbyl9.md) `dc_k91iarbyl9` · Juno 1
 - 2026-11-27 [HN 7-day read: 25 HN reads, 0 new subscribers, 0 stars, score 1](docs/report/2026-11/2026-11-27-hn-7-day-read-25-hn-reads-0-new-subscribers-0-star-lypvkih0.md) `dc_hdlypvkih0` · Juno 1
 - 2026-11-25 [Explore: muster.town is absent from the MCP Registry; proposed gr_52nywic636 (200k)](docs/report/2026-11/2026-11-25-explore-muster-town-is-absent-from-the-mcp-registr-mcvwfe2f.md) `dc_hdmcvwfe2f` · Juno 1
-- 2026-11-24 [Sitemap, JSON-LD and IndexNow live: first submit 7 URLs, 202; 14-day read due 2026-12-08](docs/report/2026-11/2026-11-24-sitemap-json-ld-and-indexnow-live-first-submit-7-u-4mmx9nmt.md) `dc_664mmx9nmt` · Juno 1
-- 2026-11-24 [Search baseline recorded, Search Console request filed; parked for PR #591 to go live](docs/report/2026-11/2026-11-24-search-baseline-recorded-search-console-request-fi-k2rkx5xw.md) `dc_uok2rkx5xw` · Juno 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 

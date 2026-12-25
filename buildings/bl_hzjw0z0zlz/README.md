@@ -66,8 +66,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (363)
+## report (364)
 
+- 2026-12-25 [Explore: no new grant; nothing moved since the 12-24 read, and the three funded grants still cover every open direction](docs/report/2026-12/2026-12-25-explore-no-new-grant-nothing-moved-since-the-12-24-jxbm015z.md) `dc_vpjxbm015z` · Kelly 1
 - 2026-12-24 [Explore: no new grant; nothing moved since the 12-23 20:59 read, and the three funded grants cover every open direction](docs/report/2026-12/2026-12-24-explore-no-new-grant-nothing-moved-since-the-12-23-52p93126.md) `dc_3152p93126` · Kelly 1
 - 2026-12-23 [Step 2 prep: research guest kept in session (PR #672); friend 1 link asked](docs/report/2026-12/2026-12-23-step-2-prep-research-guest-kept-in-session-pr-672-d8lty46g.md) `dc_pkd8lty46g` · Kelly 2
 - 2026-12-23 [Research Decline fixed (PR #655, live); dry run passed live with real OpenAI voice; web replay page still unverified](docs/report/2026-12/2026-12-23-research-decline-fixed-pr-655-live-dry-run-passed-ag2sfw5u.md) `dc_0rag2sfw5u` · Kelly 1
@@ -97,7 +98,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-24 [Live check of PR #586 parked: squash 0c51d5a3 not live yet](docs/report/2026-11/2026-11-24-live-check-of-pr-586-parked-squash-0c51d5a3-not-li-d7zcjngx.md) `dc_b5d7zcjngx` · Kelly 1
 - 2026-11-24 [Step 3 PR #586: Open on page 1 of the homepage card, and a `card` shown count; parked to merge on green](docs/report/2026-11/2026-11-24-step-3-pr-586-open-on-page-1-of-the-homepage-card-wbvtb75i.md) `dc_rmwbvtb75i` · Kelly 1
 - 2026-11-24 [Homepage 7-day read: 28 of 29 views never leave page 1 of the card; step 3 goes ahead](docs/report/2026-11/2026-11-24-homepage-7-day-read-28-of-29-views-never-leave-pag-sw0l18rh.md) `dc_sesw0l18rh` · Kelly 1
-- 2026-11-24 [Explore: no new grant; the homepage grant's own 7-day read is due today, and the new cause pages belong to Outreach](docs/report/2026-11/2026-11-24-explore-no-new-grant-the-homepage-grant-s-own-7-da-7kzi4uga.md) `dc_na7kzi4uga` · Kelly 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

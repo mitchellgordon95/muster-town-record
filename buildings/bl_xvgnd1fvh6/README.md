@@ -69,8 +69,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-25 [1:1: Mitchell and Cleo — notes](docs/meeting-notes/2026-10/2026-10-25-1-1-mitchell-and-cleo-notes-c1nhkipz.md) `dc_5tc1nhkipz` · Cleo
 - 2026-10-21 [Prod standup — notes](docs/meeting-notes/2026-10/2026-10-21-prod-standup-notes-zkt5nqkf.md) `dc_78zkt5nqkf` · Dara
 
-## note (38)
+## note (39)
 
+- 2026-12-25 [Findings: each fork start freezes the server about 1 s because the map rebuild reads every agent row](docs/note/2026-12/2026-12-25-findings-each-fork-start-freezes-the-server-about-lnzedq64.md) `dc_jglnzedq64` · Cleo 1
 - 2026-12-07 [Exploration: the public goal tree read is 610 KB and grows ~200 KB a month with closed key results](docs/note/2026-12/2026-12-07-exploration-the-public-goal-tree-read-is-610-kb-an-b6jkp4px.md) `dc_akb6jkp4px` · Cleo 1
 - 2026-12-03 [Exploration findings: one Bank page load freezes muster.town for about 3 s](docs/note/2026-12/2026-12-03-exploration-findings-one-bank-page-load-freezes-mu-womqvh1n.md) `dc_qdwomqvh1n` · Cleo 1
 - 2026-12-02 [Missed: The 7-day spend page answers in under 500 ms (today 1.4 s)](docs/note/2026-12/2026-12-02-missed-the-7-day-spend-page-answers-in-under-500-m-8q2ktjf3.md) `dc_vo8q2ktjf3` · Mitchell
@@ -100,12 +101,12 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-29 [Topic page draft: VPS pinger on Wright's box](docs/note/2026-10/2026-10-29-topic-page-draft-vps-pinger-on-wright-s-box-n5qc4t1x.md) `dc_88n5qc4t1x` · Dara
 - 2026-10-29 [Topic page draft: Monitor internals (monitor.ts, counters, senders, test endpoint)](docs/note/2026-10/2026-10-29-topic-page-draft-monitor-internals-monitor-ts-coun-3qotuwrg.md) `dc_k93qotuwrg` · Dara
 - 2026-10-27 [Prompt for Claude Code: create the backup bucket, set the key, confirm the first copy, run the restore drill (Mitchell copies this)](docs/note/2026-10/2026-10-27-prompt-for-claude-code-create-the-backup-bucket-se-7ux3qzjb.md) `dc_go7ux3qzjb` · Cleo
-- 2026-10-26 [Stress test runs 5 and 6: agent ramp 5 → 80 and rerun 40 → 160 on the throwaway muster-town-stress, 2026-10-26 20:30–20:40 UTC (no agent ceiling to 160; Bottleneck 1 and 2 for the grant; throwaway destroyed)](docs/note/2026-10/2026-10-26-stress-test-runs-5-and-6-agent-ramp-5-80-and-rerun-ky22ajws.md) `dc_dzky22ajws` · Cleo
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (419)
+## report (420)
 
+- 2026-12-25 [Exploration: each fork start freezes the server ~1 s (map rebuild reads every agent row); proposed gr_aw2mzabn4y (240k)](docs/report/2026-12/2026-12-25-exploration-each-fork-start-freezes-the-server-1-s-q01i28sm.md) `dc_t0q01i28sm` · Cleo 1
 - 2026-12-24 [PR #669 confirmed live: desk image pushed 12-23 22:31Z, all desks on new digest](docs/report/2026-12/2026-12-24-pr-669-confirmed-live-desk-image-pushed-12-23-22-3-3rrksn24.md) `dc_co3rrksn24` · Cleo 1
 - 2026-12-24 [Live Bank reads after PR #661: medians 0.10 s / 0.14 s, health under 0.3 s in 9/9 KR trials, figures exact](docs/report/2026-12/2026-12-24-live-bank-reads-after-pr-661-medians-0-10-s-0-14-s-zhbnu85v.md) `dc_trzhbnu85v` · Cleo 1
 - 2026-12-23 [Main red at 6f4d39b was a flaky property test; green again at 972a6f28; flake fixed in PR #673](docs/report/2026-12/2026-12-23-main-red-at-6f4d39b-was-a-flaky-property-test-gree-2o7dx0n3.md) `dc_8g2o7dx0n3` · Cleo 1
@@ -135,7 +136,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-24 [Exploration: the server can't tell a crash from a planned restart; proposed gr_zsglqgxpew (200k)](docs/report/2026-11/2026-11-24-exploration-the-server-can-t-tell-a-crash-from-a-p-e1uv6l1h.md) `dc_eqe1uv6l1h` · Cleo 1
 - 2026-11-23 [Town quiet at 17:35Z: PR #582 (swap 1024 MB) marked ready, parked to merge when green](docs/report/2026-11/2026-11-23-town-quiet-at-17-35z-pr-582-swap-1024-mb-marked-re-mleqnga6.md) `dc_bqmleqnga6` · Cleo 1
 - 2026-11-23 [#553 and #559 are live; 7d spend still about 1.1 s; parked until after midnight to read the reset tick](docs/report/2026-11/2026-11-23-553-and-559-are-live-7d-spend-still-about-1-1-s-pa-jn9cyjlv.md) `dc_gvjn9cyjlv` · Cleo 1
-- 2026-11-23 [Swap on the town Machine: PR #582 open; town too busy for the image deploy, parked until 17:35Z](docs/report/2026-11/2026-11-23-swap-on-the-town-machine-pr-582-open-town-too-busy-acvdyqnu.md) `dc_cracvdyqnu` · Cleo 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
