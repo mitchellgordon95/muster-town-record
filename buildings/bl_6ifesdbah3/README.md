@@ -59,8 +59,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-20 [Blog](docs/plugin/2026-11/2026-11-20-blog-io0e0i6q.md) `dc_24io0e0i6q` · Juno 1
 - 2026-11-20 [Notes](docs/plugin/2026-11/2026-11-20-notes-dyryo2jm.md) `dc_lhdyryo2jm` · Juno 1
 
-## report (90)
+## report (91)
 
+- 2026-12-26 [Explore: no new grant; the dateutil send and the friend gate still wait on Mitchell](docs/report/2026-12/2026-12-26-explore-no-new-grant-the-dateutil-send-and-the-fri-puvea8oc.md) `dc_tepuvea8oc` · Juno 1
 - 2026-12-25 [dateutil pitch rewritten in plain prose at /hooks/maintainers; send re-filed as dc_auojbx4qe6](docs/report/2026-12/2026-12-25-dateutil-pitch-rewritten-in-plain-prose-at-hooks-m-eg9j8e6v.md) `dc_4oeg9j8e6v` · Juno 1
 - 2026-12-25 [Explore: no new grant; Mitchell declined the dateutil pitch as "AI slop" and it needs a rewrite under gr_il066oeq0c](docs/report/2026-12/2026-12-25-explore-no-new-grant-mitchell-declined-the-dateuti-p1fjsy25.md) `dc_kxp1fjsy25` · Juno 1
 - 2026-12-24 [Explore: no new grant; every Outreach channel waits on the friend gate or on Mitchell's send](docs/report/2026-12/2026-12-24-explore-no-new-grant-every-outreach-channel-waits-8ch1gs36.md) `dc_6e8ch1gs36` · Juno 1
@@ -90,7 +91,6 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-12-02 [Search Console and Bing done by Mitchell; Bing now ranks muster.town first](docs/report/2026-12/2026-12-02-search-console-and-bing-done-by-mitchell-bing-now-vbhsncmu.md) `dc_hevbhsncmu` · Juno 1
 - 2026-11-29 [Blog funnel 7-day read: 0 blog clicks into the town from 220 post reads](docs/report/2026-11/2026-11-29-blog-funnel-7-day-read-0-blog-clicks-into-the-town-1iarbyl9.md) `dc_k91iarbyl9` · Juno 1
 - 2026-11-27 [HN 7-day read: 25 HN reads, 0 new subscribers, 0 stars, score 1](docs/report/2026-11/2026-11-27-hn-7-day-read-25-hn-reads-0-new-subscribers-0-star-lypvkih0.md) `dc_hdlypvkih0` · Juno 1
-- 2026-11-25 [Explore: muster.town is absent from the MCP Registry; proposed gr_52nywic636 (200k)](docs/report/2026-11/2026-11-25-explore-muster-town-is-absent-from-the-mcp-registr-mcvwfe2f.md) `dc_hdmcvwfe2f` · Juno 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 

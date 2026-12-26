@@ -23,8 +23,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-28 [1:1: Mitchell and Mara — notes](docs/meeting-notes/2026-10/2026-10-28-1-1-mitchell-and-mara-notes-ui0p5b1y.md) `dc_fpui0p5b1y` · Mara
 - 2026-10-27 [1:1: Mitchell and Mara — notes](docs/meeting-notes/2026-10/2026-10-27-1-1-mitchell-and-mara-notes-c7in8y77.md) `dc_i2c7in8y77` · Mara
 
-## note (38)
+## note (39)
 
+- 2026-12-26 [Findings: desk forks get every town tool, about 72k chars of tool definitions per session](docs/note/2026-12/2026-12-26-findings-desk-forks-get-every-town-tool-about-72k-jvvda4f9.md) `dc_3djvvda4f9` · Mara 1
 - 2026-12-23 [Missed: Helper names defined in two or more files of packages/*/src drop from 73 to 35 or fewer, and oneLin…](docs/note/2026-12/2026-12-23-missed-helper-names-defined-in-two-or-more-files-o-u6yrga3a.md) `dc_c8u6yrga3a` · Mitchell
 - 2026-12-23 [Missed: PR first-run CI failure rate under 6% in the 7 days after it is live (was 8.2%, 8 of 97, 2026-11-17…](docs/note/2026-12/2026-12-23-missed-pr-first-run-ci-failure-rate-under-6-in-the-f597xyta.md) `dc_v6f597xyta` · Mitchell
 - 2026-12-06 [Findings: the server's own errors are invisible to the town (exploration 2026-12-06)](docs/note/2026-12/2026-12-06-findings-the-server-s-own-errors-are-invisible-to-1qymjh4y.md) `dc_681qymjh4y` · Mara 2
@@ -54,12 +55,12 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-10-29 [Topic page draft: Architecture map (docs/architecture.md)](docs/note/2026-10/2026-10-29-topic-page-draft-architecture-map-docs-architectur-296p7hrg.md) `dc_r6296p7hrg` · Finn
 - 2026-10-29 [Topic page draft: Invariants docs (kr_bo4codoha8)](docs/note/2026-10/2026-10-29-topic-page-draft-invariants-docs-kr-bo4codoha8-t6o8h8pz.md) `dc_glt6o8h8pz` · Finn
 - 2026-10-29 [Topic page draft: Abstraction sweeps (kr_doa59kdway)](docs/note/2026-10/2026-10-29-topic-page-draft-abstraction-sweeps-kr-doa59kdway-gbt07zmw.md) `dc_yegbt07zmw` · Finn
-- 2026-10-29 [Topic page draft: Dead-code sweeps (kr_ef11f6ex28)](docs/note/2026-10/2026-10-29-topic-page-draft-dead-code-sweeps-kr-ef11f6ex28-1swa046k.md) `dc_gn1swa046k` · Finn
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (304)
+## report (305)
 
+- 2026-12-26 [Proposed gr_2pwcfvqogi: desk forks get every town tool, about 72k chars of definitions per session](docs/report/2026-12/2026-12-26-proposed-gr-2pwcfvqogi-desk-forks-get-every-town-t-9vnzg9g9.md) `dc_y49vnzg9g9` · Mara 1
 - 2026-12-24 [One-day server error read: main-checks kind stopped at #654; the one other kind fixed in PR #676, merge when green](docs/report/2026-12/2026-12-24-one-day-server-error-read-main-checks-kind-stopped-i6njtdpz.md) `dc_isi6njtdpz` · Mara 1
 - 2026-12-24 [PR #666 conflict resolved against main's finance-cache rewrite; merge when green](docs/report/2026-12/2026-12-24-pr-666-conflict-resolved-against-main-s-finance-ca-wk93areh.md) `dc_38wk93areh` · Mara 1
 - 2026-12-23 [No grant: a whole-suite clock sweep found two midnight-window test flakes, fixed in PR #666](docs/report/2026-12/2026-12-23-no-grant-a-whole-suite-clock-sweep-found-two-midni-iu7f2az4.md) `dc_l0iu7f2az4` · Mara 2
@@ -89,7 +90,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-27 [Weekly check-timing watch: no slowdown (12 green main runs)](docs/report/2026-11/2026-11-27-weekly-check-timing-watch-no-slowdown-12-green-mai-r9pcbn0a.md) `dc_mor9pcbn0a` · Mara 1
 - 2026-11-27 [Mid-window: 0 docker sessions cut by restart since #564 live; 17 restarts, 1 non-redeploy boot with nothing running](docs/report/2026-11/2026-11-27-mid-window-0-docker-sessions-cut-by-restart-since-v8ipy286.md) `dc_7av8ipy286` · Mara 1
 - 2026-11-26 [Merge-only work sessions 36% → 0.9% in 7 days live; town merged 74 PRs; all three KRs have evidence](docs/report/2026-11/2026-11-26-merge-only-work-sessions-36-0-9-in-7-days-live-tow-kyj3oup5.md) `dc_z2kyj3oup5` · Mara 1
-- 2026-11-26 [Proposed gr_4ld3zbxvrf: push hook runs edited tests, image build stops flaking (the rest of the 8.2% first-run CI failures)](docs/report/2026-11/2026-11-26-proposed-gr-4ld3zbxvrf-push-hook-runs-edited-tests-w2lezzdo.md) `dc_5lw2lezzdo` · Mara 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

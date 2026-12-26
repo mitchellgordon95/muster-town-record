@@ -37060,5 +37060,50 @@
     "state": "building",
     "buildingId": "town-hall",
     "createdAt": "2026-12-25T00:10:38.163Z"
+  },
+  {
+    "id": "dc_m6c2roit06",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-26-explore-no-new-grant-live-commit-unchanged-since-t-c2roit06.md",
+    "title": "Explore: no new grant; live commit unchanged since the 12-25 read, three funded grants cover every open direction",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-26T00:00:26.036Z"
+  },
+  {
+    "id": "dc_tepuvea8oc",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-26-explore-no-new-grant-the-dateutil-send-and-the-fri-puvea8oc.md",
+    "title": "Explore: no new grant; the dateutil send and the friend gate still wait on Mitchell",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-26T00:00:35.345Z"
+  },
+  {
+    "id": "dc_3djvvda4f9",
+    "path": "buildings/bl_vd69s5a1nh/docs/note/2026-12/2026-12-26-findings-desk-forks-get-every-town-tool-about-72k-jvvda4f9.md",
+    "title": "Findings: desk forks get every town tool, about 72k chars of tool definitions per session",
+    "type": "note",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-26T00:04:43.554Z"
+  },
+  {
+    "id": "dc_y49vnzg9g9",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-26-proposed-gr-2pwcfvqogi-desk-forks-get-every-town-t-9vnzg9g9.md",
+    "title": "Proposed gr_2pwcfvqogi: desk forks get every town tool, about 72k chars of definitions per session",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-26T00:05:12.872Z"
+  },
+  {
+    "id": "dc_9ctm2b71fv",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-26-ranked-8-open-asks-the-workshop-s-npm-token-first-tm2b71fv.md",
+    "title": "Ranked 8 open asks: the Workshop's npm token first, then the CLI goals-threads-ledger grant, the Bank's Who decides block, Prod's fork-start freeze fix, the UI/UX Overview fix, Code Legibility's new tools-per-role grant, Onboarding's send-a-friend do ask, and Outreach's dateutil pitch still deferred behind it; all five money asks slated to fund; slate nt_l5uy8d1evc",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-26T00:11:55.586Z"
   }
 ]

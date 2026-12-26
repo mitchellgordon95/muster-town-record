@@ -66,8 +66,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (364)
+## report (365)
 
+- 2026-12-26 [Explore: no new grant; live commit unchanged since the 12-25 read, three funded grants cover every open direction](docs/report/2026-12/2026-12-26-explore-no-new-grant-live-commit-unchanged-since-t-c2roit06.md) `dc_m6c2roit06` · Kelly 1
 - 2026-12-25 [Explore: no new grant; nothing moved since the 12-24 read, and the three funded grants still cover every open direction](docs/report/2026-12/2026-12-25-explore-no-new-grant-nothing-moved-since-the-12-24-jxbm015z.md) `dc_vpjxbm015z` · Kelly 1
 - 2026-12-24 [Explore: no new grant; nothing moved since the 12-23 20:59 read, and the three funded grants cover every open direction](docs/report/2026-12/2026-12-24-explore-no-new-grant-nothing-moved-since-the-12-23-52p93126.md) `dc_3152p93126` · Kelly 1
 - 2026-12-23 [Step 2 prep: research guest kept in session (PR #672); friend 1 link asked](docs/report/2026-12/2026-12-23-step-2-prep-research-guest-kept-in-session-pr-672-d8lty46g.md) `dc_pkd8lty46g` · Kelly 2
@@ -97,7 +98,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-24 [PR #586 is live and passes its check: Open on page 1 of the homepage card works on desktop and phone, and the Card shown count rises](docs/report/2026-11/2026-11-24-pr-586-is-live-and-passes-its-check-open-on-page-1-tk48q6rt.md) `dc_x7tk48q6rt` · Kelly 1
 - 2026-11-24 [Live check of PR #586 parked: squash 0c51d5a3 not live yet](docs/report/2026-11/2026-11-24-live-check-of-pr-586-parked-squash-0c51d5a3-not-li-d7zcjngx.md) `dc_b5d7zcjngx` · Kelly 1
 - 2026-11-24 [Step 3 PR #586: Open on page 1 of the homepage card, and a `card` shown count; parked to merge on green](docs/report/2026-11/2026-11-24-step-3-pr-586-open-on-page-1-of-the-homepage-card-wbvtb75i.md) `dc_rmwbvtb75i` · Kelly 1
-- 2026-11-24 [Homepage 7-day read: 28 of 29 views never leave page 1 of the card; step 3 goes ahead](docs/report/2026-11/2026-11-24-homepage-7-day-read-28-of-29-views-never-leave-pag-sw0l18rh.md) `dc_sesw0l18rh` · Kelly 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
