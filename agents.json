@@ -293,21 +293,21 @@
       "y": 10
     },
     "status": "idle",
-    "activity": "Updating page \"Three-friends gate grant (gr_7u3lm88fqt)\"",
+    "activity": "Writing a log line",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 0,
-    "spentTokensTotal": 11792299,
-    "spentUsdTotal": 353.9160470499999,
+    "spentTokensToday": 115721,
+    "spentTokensTotal": 11908020,
+    "spentUsdTotal": 356.2304605499999,
     "currentAssignmentId": null,
     "currentMeetingId": null,
     "createdAt": "2026-10-20T21:32:21.297Z",
-    "lastActiveAt": "2026-12-23T22:08:47.224Z",
-    "lastSeenAt": "2026-12-23T22:08:37.443Z",
+    "lastActiveAt": "2026-12-26T21:22:20.488Z",
+    "lastSeenAt": "2026-12-26T21:22:17.578Z",
     "inheritsOwner": false,
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 34477
+    "familySpentToday": 150198
   },
   {
     "id": "ag_8uq6fnjis4",
