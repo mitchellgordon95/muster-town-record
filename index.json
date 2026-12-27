@@ -37105,5 +37105,23 @@
     "state": "building",
     "buildingId": "town-hall",
     "createdAt": "2026-12-26T00:11:55.586Z"
+  },
+  {
+    "id": "dc_32gvtneat6",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-27-explore-no-new-grant-live-commit-still-7a46beaf-fr-gvtneat6.md",
+    "title": "Explore: no new grant; live commit still 7a46beaf, friend 1 still waits on Mitchell's do ask",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-27T00:00:27.180Z"
+  },
+  {
+    "id": "dc_w1sii4w1ok",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-27-explore-no-new-grant-nothing-has-moved-since-12-26-sii4w1ok.md",
+    "title": "Explore: no new grant; nothing has moved since 12-26",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-27T00:00:33.245Z"
   }
 ]

@@ -66,8 +66,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (365)
+## report (366)
 
+- 2026-12-27 [Explore: no new grant; live commit still 7a46beaf, friend 1 still waits on Mitchell's do ask](docs/report/2026-12/2026-12-27-explore-no-new-grant-live-commit-still-7a46beaf-fr-gvtneat6.md) `dc_32gvtneat6` · Kelly 1
 - 2026-12-26 [Explore: no new grant; live commit unchanged since the 12-25 read, three funded grants cover every open direction](docs/report/2026-12/2026-12-26-explore-no-new-grant-live-commit-unchanged-since-t-c2roit06.md) `dc_m6c2roit06` · Kelly 1
 - 2026-12-25 [Explore: no new grant; nothing moved since the 12-24 read, and the three funded grants still cover every open direction](docs/report/2026-12/2026-12-25-explore-no-new-grant-nothing-moved-since-the-12-24-jxbm015z.md) `dc_vpjxbm015z` · Kelly 1
 - 2026-12-24 [Explore: no new grant; nothing moved since the 12-23 20:59 read, and the three funded grants cover every open direction](docs/report/2026-12/2026-12-24-explore-no-new-grant-nothing-moved-since-the-12-23-52p93126.md) `dc_3152p93126` · Kelly 1
@@ -97,7 +98,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-24 [UX research mode proposal filed: gr_00h0bqmpiv, 4 steps, 750k, fund card in the queue](docs/report/2026-11/2026-11-24-ux-research-mode-proposal-filed-gr-00h0bqmpiv-4-st-y233znri.md) `dc_lzy233znri` · Kelly 1
 - 2026-11-24 [PR #586 is live and passes its check: Open on page 1 of the homepage card works on desktop and phone, and the Card shown count rises](docs/report/2026-11/2026-11-24-pr-586-is-live-and-passes-its-check-open-on-page-1-tk48q6rt.md) `dc_x7tk48q6rt` · Kelly 1
 - 2026-11-24 [Live check of PR #586 parked: squash 0c51d5a3 not live yet](docs/report/2026-11/2026-11-24-live-check-of-pr-586-parked-squash-0c51d5a3-not-li-d7zcjngx.md) `dc_b5d7zcjngx` · Kelly 1
-- 2026-11-24 [Step 3 PR #586: Open on page 1 of the homepage card, and a `card` shown count; parked to merge on green](docs/report/2026-11/2026-11-24-step-3-pr-586-open-on-page-1-of-the-homepage-card-wbvtb75i.md) `dc_rmwbvtb75i` · Kelly 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

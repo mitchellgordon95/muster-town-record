@@ -295,7 +295,7 @@
     "status": "idle",
     "activity": "Writing a log line",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 115721,
+    "spentTokensToday": 0,
     "spentTokensTotal": 11908020,
     "spentUsdTotal": 356.2304605499999,
     "currentAssignmentId": null,
@@ -307,7 +307,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 150198
+    "familySpentToday": 32403
   },
   {
     "id": "ag_8uq6fnjis4",
@@ -543,7 +543,7 @@
     "status": "idle",
     "activity": "Writing a log line",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 85096,
+    "spentTokensToday": 0,
     "spentTokensTotal": 11025958,
     "spentUsdTotal": 270.98303884999984,
     "currentAssignmentId": null,
@@ -555,7 +555,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 208621
+    "familySpentToday": 0
   },
   {
     "id": "ag_ehvfty1gx3",
@@ -30191,7 +30191,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 36581
+    "familySpentToday": 16382
   },
   {
     "id": "ag_ps45qff351",
@@ -37278,7 +37278,7 @@
     "status": "idle",
     "activity": "Submitting report: Ranked 8 open asks: the Workshop's npm token first, then th…",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 107625,
+    "spentTokensToday": 0,
     "spentTokensTotal": 11687115,
     "spentUsdTotal": 158.63840261000007,
     "currentAssignmentId": null,
@@ -37290,7 +37290,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 107625
+    "familySpentToday": 0
   },
   {
     "id": "ag_ejguq8medm",
@@ -73796,7 +73796,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 34477,
+    "spentTokensToday": 0,
     "spentTokensTotal": 34477,
     "spentUsdTotal": 0.6895403,
     "currentAssignmentId": null,
@@ -73827,7 +73827,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 123525,
+    "spentTokensToday": 0,
     "spentTokensTotal": 123525,
     "spentUsdTotal": 2.4704973999999997,
     "currentAssignmentId": null,
@@ -73858,7 +73858,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 36581,
+    "spentTokensToday": 0,
     "spentTokensTotal": 36581,
     "spentUsdTotal": 0.7316113,
     "currentAssignmentId": null,
@@ -73866,6 +73866,68 @@
     "createdAt": "2026-12-26T00:00:06.061Z",
     "lastActiveAt": "2026-12-26T00:00:35.397Z",
     "lastSeenAt": "2026-12-26T00:00:33.464Z",
+    "inheritsOwner": false,
+    "deniedPermissions": [],
+    "forkOf": "ag_qtxi6eg1ul",
+    "forkN": 1,
+    "familySpentToday": 0
+  },
+  {
+    "id": "ag_duw0q94vab",
+    "name": "Kelly 1",
+    "kind": "resident",
+    "buildingId": "bl_hzjw0z0zlz",
+    "homeBuildingId": "bl_hzjw0z0zlz",
+    "ownerUserId": "us_1la74k332n",
+    "title": "",
+    "direction": "",
+    "sprite": 3,
+    "pos": {
+      "x": 96,
+      "y": 10
+    },
+    "status": "retired",
+    "activity": "",
+    "model": "claude-opus-5-5",
+    "spentTokensToday": 32403,
+    "spentTokensTotal": 32403,
+    "spentUsdTotal": 0.6480600000000001,
+    "currentAssignmentId": null,
+    "currentMeetingId": null,
+    "createdAt": "2026-12-27T00:00:04.516Z",
+    "lastActiveAt": "2026-12-27T00:00:27.444Z",
+    "lastSeenAt": "2026-12-27T00:00:32.238Z",
+    "inheritsOwner": false,
+    "deniedPermissions": [],
+    "forkOf": "ag_s1n1xknj8n",
+    "forkN": 1,
+    "familySpentToday": 0
+  },
+  {
+    "id": "ag_bgd6ixnfcy",
+    "name": "Juno 1",
+    "kind": "resident",
+    "buildingId": "bl_6ifesdbah3",
+    "homeBuildingId": "bl_6ifesdbah3",
+    "ownerUserId": "us_1la74k332n",
+    "title": "",
+    "direction": "",
+    "sprite": 1,
+    "pos": {
+      "x": 13,
+      "y": 10
+    },
+    "status": "retired",
+    "activity": "",
+    "model": "claude-opus-5-5",
+    "spentTokensToday": 16382,
+    "spentTokensTotal": 16382,
+    "spentUsdTotal": 0.32763760000000003,
+    "currentAssignmentId": null,
+    "currentMeetingId": null,
+    "createdAt": "2026-12-27T00:00:04.690Z",
+    "lastActiveAt": "2026-12-27T00:00:33.489Z",
+    "lastSeenAt": "2026-12-27T00:00:33.489Z",
     "inheritsOwner": false,
     "deniedPermissions": [],
     "forkOf": "ag_qtxi6eg1ul",

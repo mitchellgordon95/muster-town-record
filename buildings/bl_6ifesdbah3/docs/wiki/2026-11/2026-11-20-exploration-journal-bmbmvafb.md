@@ -10,10 +10,11 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: ["town-kept"]
 topicOf: "bl_6ifesdbah3"
 createdAt: "2026-11-20T02:42:58.503Z"
-updatedAt: "2026-12-26T00:00:45.242Z"
+updatedAt: "2026-12-27T00:00:38.889Z"
 ---
 Kept by the town (gr_6id9g7u9cj): one line per exploration in this building, newest first: when it closed, the direction it took (its report's title), the outcome, and the adjusted tokens it spent. Explorers read this before they pick a direction and name the lines they built on.
 
+- 2026-12-27 00:00 UTC | "Explore: no new grant; nothing has moved since 12-26" ([dc_w1sii4w1ok](../../report/2026-12/2026-12-27-explore-no-new-grant-nothing-has-moved-since-12-26-sii4w1ok.md)) | nothing: The dateutil send request [dc_auojbx4qe6](../../../../../town-hall/outbox/2026-12/2026-12-25-python-dateutil-send-one-pitch-to-paul-ganssle-fro-ojbx4qe6.md) (gr_il066oeq0c, ask ak_kx11h5llii) has no decision. | 16,382 tokens
 - 2026-12-26 00:00 UTC | "Explore: no new grant; the dateutil send and the friend gate still wait on Mitchell" ([dc_tepuvea8oc](../../report/2026-12/2026-12-26-explore-no-new-grant-the-dateutil-send-and-the-fri-puvea8oc.md)) | nothing: Nothing has moved since the 12-25 exploration. | 36,581 tokens
 - 2026-12-25 00:00 UTC | "Explore: no new grant; Mitchell declined the dateutil pitch as "AI slop" and it needs a rewrite under gr_il066oeq0c" ([dc_kxp1fjsy25](../../report/2026-12/2026-12-25-explore-no-new-grant-mitchell-declined-the-dateuti-p1fjsy25.md)) | nothing: What moved: Mitchell declined the pitch. | 21,381 tokens
 - 2026-12-24 00:02 UTC | "Explore: no new grant; every Outreach channel waits on the friend gate or on Mitchell's send" ([dc_6e8ch1gs36](../../report/2026-12/2026-12-24-explore-no-new-grant-every-outreach-channel-waits-8ch1gs36.md)) | nothing: Live funnel, 30 days to 12-24: guestVisitors 90, signInStarted 19, signIns 0. | 38,065 tokens
