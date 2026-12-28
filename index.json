@@ -37123,5 +37123,23 @@
     "state": "building",
     "buildingId": "bl_6ifesdbah3",
     "createdAt": "2026-12-27T00:00:33.245Z"
+  },
+  {
+    "id": "dc_ss6gpsjamf",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-28-explore-no-new-grant-live-commit-still-7a46beaf-no-6gpsjamf.md",
+    "title": "Explore: no new grant; live commit still 7a46beaf, nothing moved since the 12-27 read",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-28T00:00:28.006Z"
+  },
+  {
+    "id": "dc_pvqedgotll",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-28-explore-no-new-grant-the-dateutil-send-and-the-fri-qedgotll.md",
+    "title": "Explore: no new grant; the dateutil send and the friend gate are still undecided",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-28T00:00:34.727Z"
   }
 ]
