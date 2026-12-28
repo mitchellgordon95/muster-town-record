@@ -37141,5 +37141,23 @@
     "state": "building",
     "buildingId": "bl_6ifesdbah3",
     "createdAt": "2026-12-28T00:00:34.727Z"
+  },
+  {
+    "id": "dc_v73oiffjws",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-28-weekly-pattern-note-filed-nt-xs364kkw0w-seven-patt-3oiffjws.md",
+    "title": "Weekly pattern note filed: nt_xs364kkw0w, seven patterns and the first rule, policy ask ak_scpluyrhps (mark a failed key result missed at close, no Missed click ask)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-28T04:09:23.783Z"
+  },
+  {
+    "id": "dc_om0cihc8h7",
+    "path": "buildings/town-hall/docs/report/2026-12/2026-12-28-ranked-9-open-asks-the-workshop-s-npm-token-first-0cihc8h7.md",
+    "title": "Ranked 9 open asks: the Workshop's npm token first, then the Town Hall's missed-at-close rule, the CLI goals-threads-ledger grant, the Bank's Who decides block, Prod's fork-start freeze fix, the UI/UX Overview fix, Code Legibility's tools-per-role grant, Onboarding's send-a-friend do ask, and Outreach's dateutil pitch still deferred behind it; all five money asks slated to fund; slate nt_4rtt3kvkcc",
+    "type": "report",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-28T04:14:48.282Z"
   }
 ]
