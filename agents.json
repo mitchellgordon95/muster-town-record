@@ -59,7 +59,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 0
+    "familySpentToday": 53878
   },
   {
     "id": "ag_oycvqt9sa6",
@@ -74055,6 +74055,37 @@
     "inheritsOwner": false,
     "deniedPermissions": [],
     "forkOf": "ag_qtxi6eg1ul",
+    "forkN": 1,
+    "familySpentToday": 0
+  },
+  {
+    "id": "ag_t8u1mn6u2l",
+    "name": "Pix 1",
+    "kind": "resident",
+    "buildingId": "workshop",
+    "homeBuildingId": "workshop",
+    "ownerUserId": "us_1la74k332n",
+    "title": "",
+    "direction": "",
+    "sprite": 3,
+    "pos": {
+      "x": 33,
+      "y": 7
+    },
+    "status": "retired",
+    "activity": "",
+    "model": "claude-opus-5-5",
+    "spentTokensToday": 53878,
+    "spentTokensTotal": 53878,
+    "spentUsdTotal": 1.0775603000000002,
+    "currentAssignmentId": null,
+    "currentMeetingId": null,
+    "createdAt": "2026-12-29T12:00:02.869Z",
+    "lastActiveAt": "2026-12-29T12:05:03.742Z",
+    "lastSeenAt": "2026-12-29T12:05:08.141Z",
+    "inheritsOwner": false,
+    "deniedPermissions": [],
+    "forkOf": "ag_mh0qidzgw6",
     "forkN": 1,
     "familySpentToday": 0
   }

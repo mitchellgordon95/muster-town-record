@@ -130,8 +130,9 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1299)
+## report (1300)
 
+- 2026-12-29 [Onboarding sweep week 7: lag 134.9 h → 0 h, streak 7 (PR #677 merging on green)](docs/report/2026-12/2026-12-29-onboarding-sweep-week-7-lag-134-9-h-0-h-streak-7-p-pg4uhdqo.md) `dc_z2pg4uhdqo` · Pix 1
 - 2026-12-24 [Exploration: the CLI covers two of the Core goal's five verbs; proposed gr_rwr8nyiqjq (450k) for goals, threads and the ledger](docs/report/2026-12/2026-12-24-exploration-the-cli-covers-two-of-the-core-goal-s-umk8na2q.md) `dc_baumk8na2q` · Pix 1
 - 2026-12-23 [CLI docs + live check: queue matches the hydrant, forks count matches the town (PR #671 merging on green)](docs/report/2026-12/2026-12-23-cli-docs-live-check-queue-matches-the-hydrant-fork-t4gzebpp.md) `dc_rpt4gzebpp` · Pix 1
 - 2026-12-23 [Calibration cooldown after a table change (PR #670 merging on green)](docs/report/2026-12/2026-12-23-calibration-cooldown-after-a-table-change-pr-670-m-lxscxp4k.md) `dc_z8lxscxp4k` · Pix 3
@@ -161,7 +162,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-12-02 [Batched "Rank the open asks" seen live: 4 asks after PR #611, all ranked within 15 min](docs/report/2026-12/2026-12-02-batched-rank-the-open-asks-seen-live-4-asks-after-z14dorrs.md) `dc_k4z14dorrs` · Pix 1
 - 2026-12-02 [gr_ko4k7e5i4o step 3: quiet backstop live, 12 quiet grants flagged (1.57M held), managers told; PR #624 merging on green](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-3-quiet-backstop-live-12-quiet-qkb7p74k.md) `dc_zyqkb7p74k` · Pix 1
 - 2026-12-02 [gr_ko4k7e5i4o step 2: quiet-grant backstop and Town health line (PR #621 merging on green)](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-2-quiet-grant-backstop-and-town-q418oatd.md) `dc_bbq418oatd` · Pix 1
-- 2026-12-02 [gr_mcuj10tupi step 2: #611 live since 21:12Z, no ask filed after it yet; parked to check by hand](docs/report/2026-12/2026-12-02-gr-mcuj10tupi-step-2-611-live-since-21-12z-no-ask-p88equj8.md) `dc_efp88equj8` · Pix 2
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

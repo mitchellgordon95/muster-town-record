@@ -37186,5 +37186,14 @@
     "state": "building",
     "buildingId": "town-hall",
     "createdAt": "2026-12-29T02:55:05.159Z"
+  },
+  {
+    "id": "dc_z2pg4uhdqo",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-29-onboarding-sweep-week-7-lag-134-9-h-0-h-streak-7-p-pg4uhdqo.md",
+    "title": "Onboarding sweep week 7: lag 134.9 h → 0 h, streak 7 (PR #677 merging on green)",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-29T12:05:03.495Z"
   }
 ]
