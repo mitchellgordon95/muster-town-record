@@ -37159,5 +37159,23 @@
     "state": "building",
     "buildingId": "town-hall",
     "createdAt": "2026-12-28T04:14:48.282Z"
+  },
+  {
+    "id": "dc_vq3th132xi",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-29-explore-no-new-grant-nothing-has-moved-since-12-25-3th132xi.md",
+    "title": "Explore: no new grant; nothing has moved since 12-25",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-29T00:00:27.127Z"
+  },
+  {
+    "id": "dc_rj18x6to13",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-29-explore-no-new-grant-live-commit-still-7a46beaf-no-18x6to13.md",
+    "title": "Explore: no new grant; live commit still 7a46beaf, nothing moved since the 12-28 read",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-29T00:00:27.196Z"
   }
 ]
