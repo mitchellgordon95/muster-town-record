@@ -37275,12 +37275,12 @@
       "x": 74,
       "y": 6
     },
-    "status": "working",
+    "status": "idle",
     "activity": "In the meeting: Hi Mitchell. Nine asks are open: the npm token first, then the missed-at-close …",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 0,
-    "spentTokensTotal": 11913220,
-    "spentUsdTotal": 163.16049271000009,
+    "spentTokensToday": 52994,
+    "spentTokensTotal": 11966214,
+    "spentUsdTotal": 164.22037661000007,
     "currentAssignmentId": null,
     "currentMeetingId": null,
     "createdAt": "2026-11-04T17:01:17.053Z",
@@ -37290,7 +37290,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 0
+    "familySpentToday": 52994
   },
   {
     "id": "ag_ejguq8medm",

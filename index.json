@@ -37177,5 +37177,14 @@
     "state": "building",
     "buildingId": "bl_hzjw0z0zlz",
     "createdAt": "2026-12-29T00:00:27.196Z"
+  },
+  {
+    "id": "dc_ivfptyk7pj",
+    "path": "buildings/town-hall/docs/meeting-notes/2026-12/2026-12-29-1-1-mitchell-and-secretary-notes-fptyk7pj.md",
+    "title": "1:1: Mitchell and Secretary — notes",
+    "type": "meeting-notes",
+    "state": "building",
+    "buildingId": "town-hall",
+    "createdAt": "2026-12-29T02:55:05.159Z"
   }
 ]
