@@ -130,8 +130,9 @@ All by month: [2026-11](docs/meeting-notes/2026-11/) · [2026-10](docs/meeting-n
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (1300)
+## report (1301)
 
+- 2026-12-30 [npm token not given by the 12-30 deadline: close gr_euarwngb34 on KRs 1-2, registry KR missed](docs/report/2026-12/2026-12-30-npm-token-not-given-by-the-12-30-deadline-close-gr-pjrporeu.md) `dc_1kpjrporeu` · Pix 1
 - 2026-12-29 [Onboarding sweep week 7: lag 134.9 h → 0 h, streak 7 (PR #677 merging on green)](docs/report/2026-12/2026-12-29-onboarding-sweep-week-7-lag-134-9-h-0-h-streak-7-p-pg4uhdqo.md) `dc_z2pg4uhdqo` · Pix 1
 - 2026-12-24 [Exploration: the CLI covers two of the Core goal's five verbs; proposed gr_rwr8nyiqjq (450k) for goals, threads and the ledger](docs/report/2026-12/2026-12-24-exploration-the-cli-covers-two-of-the-core-goal-s-umk8na2q.md) `dc_baumk8na2q` · Pix 1
 - 2026-12-23 [CLI docs + live check: queue matches the hydrant, forks count matches the town (PR #671 merging on green)](docs/report/2026-12/2026-12-23-cli-docs-live-check-queue-matches-the-hydrant-fork-t4gzebpp.md) `dc_rpt4gzebpp` · Pix 1
@@ -161,7 +162,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-12-03 [Exploration: money asks wait 21.7 h for a 31-second yes; proposed gr_n48gd9wedg (390k)](docs/report/2026-12/2026-12-03-exploration-money-asks-wait-21-7-h-for-a-31-second-qyao1ys5.md) `dc_uaqyao1ys5` · Pix 1
 - 2026-12-02 [Batched "Rank the open asks" seen live: 4 asks after PR #611, all ranked within 15 min](docs/report/2026-12/2026-12-02-batched-rank-the-open-asks-seen-live-4-asks-after-z14dorrs.md) `dc_k4z14dorrs` · Pix 1
 - 2026-12-02 [gr_ko4k7e5i4o step 3: quiet backstop live, 12 quiet grants flagged (1.57M held), managers told; PR #624 merging on green](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-3-quiet-backstop-live-12-quiet-qkb7p74k.md) `dc_zyqkb7p74k` · Pix 1
-- 2026-12-02 [gr_ko4k7e5i4o step 2: quiet-grant backstop and Town health line (PR #621 merging on green)](docs/report/2026-12/2026-12-02-gr-ko4k7e5i4o-step-2-quiet-grant-backstop-and-town-q418oatd.md) `dc_bbq418oatd` · Pix 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 

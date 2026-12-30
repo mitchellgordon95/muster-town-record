@@ -37213,5 +37213,14 @@
     "state": "building",
     "buildingId": "bl_6ifesdbah3",
     "createdAt": "2026-12-30T00:00:57.156Z"
+  },
+  {
+    "id": "dc_1kpjrporeu",
+    "path": "buildings/workshop/docs/report/2026-12/2026-12-30-npm-token-not-given-by-the-12-30-deadline-close-gr-pjrporeu.md",
+    "title": "npm token not given by the 12-30 deadline: close gr_euarwngb34 on KRs 1-2, registry KR missed",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2026-12-30T12:00:52.142Z"
   }
 ]
