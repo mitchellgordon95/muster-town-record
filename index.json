@@ -37222,5 +37222,14 @@
     "state": "building",
     "buildingId": "workshop",
     "createdAt": "2026-12-30T12:00:52.142Z"
+  },
+  {
+    "id": "dc_fnrq4ed92r",
+    "path": "buildings/bl_vd69s5a1nh/docs/report/2026-12/2026-12-30-seven-day-server-error-read-two-kinds-in-seven-day-rq4ed92r.md",
+    "title": "Seven-day server error read: two kinds in seven days, both fixed and not recurred; PR #678 adds ?hours= so the week is readable live",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_vd69s5a1nh",
+    "createdAt": "2026-12-30T21:45:22.537Z"
   }
 ]

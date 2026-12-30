@@ -58,8 +58,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (305)
+## report (306)
 
+- 2026-12-30 [Seven-day server error read: two kinds in seven days, both fixed and not recurred; PR #678 adds ?hours= so the week is readable live](docs/report/2026-12/2026-12-30-seven-day-server-error-read-two-kinds-in-seven-day-rq4ed92r.md) `dc_fnrq4ed92r` · Mara 1
 - 2026-12-26 [Proposed gr_2pwcfvqogi: desk forks get every town tool, about 72k chars of definitions per session](docs/report/2026-12/2026-12-26-proposed-gr-2pwcfvqogi-desk-forks-get-every-town-t-9vnzg9g9.md) `dc_y49vnzg9g9` · Mara 1
 - 2026-12-24 [One-day server error read: main-checks kind stopped at #654; the one other kind fixed in PR #676, merge when green](docs/report/2026-12/2026-12-24-one-day-server-error-read-main-checks-kind-stopped-i6njtdpz.md) `dc_isi6njtdpz` · Mara 1
 - 2026-12-24 [PR #666 conflict resolved against main's finance-cache rewrite; merge when green](docs/report/2026-12/2026-12-24-pr-666-conflict-resolved-against-main-s-finance-ca-wk93areh.md) `dc_38wk93areh` · Mara 1
@@ -89,7 +90,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-11-27 [Explore backoff 7 days: 6 empty explorations (was 30 in a day); one day over 100k empty tokens, before Onboarding's cap](docs/report/2026-11/2026-11-27-explore-backoff-7-days-6-empty-explorations-was-30-6ku9sigj.md) `dc_066ku9sigj` · Mara 2
 - 2026-11-27 [Weekly check-timing watch: no slowdown (12 green main runs)](docs/report/2026-11/2026-11-27-weekly-check-timing-watch-no-slowdown-12-green-mai-r9pcbn0a.md) `dc_mor9pcbn0a` · Mara 1
 - 2026-11-27 [Mid-window: 0 docker sessions cut by restart since #564 live; 17 restarts, 1 non-redeploy boot with nothing running](docs/report/2026-11/2026-11-27-mid-window-0-docker-sessions-cut-by-restart-since-v8ipy286.md) `dc_7av8ipy286` · Mara 1
-- 2026-11-26 [Merge-only work sessions 36% → 0.9% in 7 days live; town merged 74 PRs; all three KRs have evidence](docs/report/2026-11/2026-11-26-merge-only-work-sessions-36-0-9-in-7-days-live-tow-kyj3oup5.md) `dc_z2kyj3oup5` · Mara 1
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
