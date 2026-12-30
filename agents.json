@@ -165,8 +165,8 @@
     "direction": "",
     "sprite": 0,
     "pos": {
-      "x": 73,
-      "y": 10
+      "x": 76,
+      "y": 5
     },
     "status": "idle",
     "activity": "",
@@ -177,7 +177,7 @@
     "currentAssignmentId": null,
     "currentMeetingId": null,
     "createdAt": "2026-10-20T00:17:06.060Z",
-    "lastActiveAt": "2026-12-29T02:34:56.443Z",
+    "lastActiveAt": "2026-12-30T20:09:13.319Z",
     "lastSeenAt": null,
     "inheritsOwner": true,
     "deniedPermissions": [],
