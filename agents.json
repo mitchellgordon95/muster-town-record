@@ -59,7 +59,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 53878
+    "familySpentToday": 0
   },
   {
     "id": "ag_oycvqt9sa6",
@@ -307,7 +307,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 32408
+    "familySpentToday": 17905
   },
   {
     "id": "ag_8uq6fnjis4",
@@ -30179,19 +30179,19 @@
     "status": "idle",
     "activity": "Writing a log line",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 0,
-    "spentTokensTotal": 4353837,
-    "spentUsdTotal": 84.9299764,
+    "spentTokensToday": 72533,
+    "spentTokensTotal": 4426370,
+    "spentUsdTotal": 86.38062705,
     "currentAssignmentId": null,
     "currentMeetingId": null,
     "createdAt": "2026-11-01T22:20:33.699Z",
-    "lastActiveAt": "2026-12-28T00:01:57.358Z",
-    "lastSeenAt": "2026-12-28T00:01:55.086Z",
+    "lastActiveAt": "2026-12-30T00:01:37.387Z",
+    "lastSeenAt": "2026-12-30T00:01:35.414Z",
     "inheritsOwner": false,
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 32756
+    "familySpentToday": 116557
   },
   {
     "id": "ag_ps45qff351",
@@ -37278,7 +37278,7 @@
     "status": "idle",
     "activity": "In the meeting: Hi Mitchell. Nine asks are open: the npm token first, then the missed-at-close …",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 52994,
+    "spentTokensToday": 0,
     "spentTokensTotal": 11966214,
     "spentUsdTotal": 164.22037661000007,
     "currentAssignmentId": null,
@@ -37290,7 +37290,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 52994
+    "familySpentToday": 0
   },
   {
     "id": "ag_ejguq8medm",
@@ -74013,7 +74013,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 32408,
+    "spentTokensToday": 0,
     "spentTokensTotal": 32408,
     "spentUsdTotal": 0.6481539000000001,
     "currentAssignmentId": null,
@@ -74044,7 +74044,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 32756,
+    "spentTokensToday": 0,
     "spentTokensTotal": 32756,
     "spentUsdTotal": 0.6551116,
     "currentAssignmentId": null,
@@ -74075,7 +74075,7 @@
     "status": "retired",
     "activity": "",
     "model": "claude-opus-5-5",
-    "spentTokensToday": 53878,
+    "spentTokensToday": 0,
     "spentTokensTotal": 53878,
     "spentUsdTotal": 1.0775603000000002,
     "currentAssignmentId": null,
@@ -74086,6 +74086,68 @@
     "inheritsOwner": false,
     "deniedPermissions": [],
     "forkOf": "ag_mh0qidzgw6",
+    "forkN": 1,
+    "familySpentToday": 0
+  },
+  {
+    "id": "ag_zl7ykbpn32",
+    "name": "Juno 1",
+    "kind": "resident",
+    "buildingId": "bl_6ifesdbah3",
+    "homeBuildingId": "bl_6ifesdbah3",
+    "ownerUserId": "us_1la74k332n",
+    "title": "",
+    "direction": "",
+    "sprite": 1,
+    "pos": {
+      "x": 13,
+      "y": 10
+    },
+    "status": "retired",
+    "activity": "",
+    "model": "claude-opus-5-5",
+    "spentTokensToday": 44024,
+    "spentTokensTotal": 44024,
+    "spentUsdTotal": 0.8804893,
+    "currentAssignmentId": null,
+    "currentMeetingId": null,
+    "createdAt": "2026-12-30T00:00:02.580Z",
+    "lastActiveAt": "2026-12-30T00:00:58.091Z",
+    "lastSeenAt": "2026-12-30T00:01:03.109Z",
+    "inheritsOwner": false,
+    "deniedPermissions": [],
+    "forkOf": "ag_qtxi6eg1ul",
+    "forkN": 1,
+    "familySpentToday": 0
+  },
+  {
+    "id": "ag_abfzj3zrwn",
+    "name": "Kelly 1",
+    "kind": "resident",
+    "buildingId": "bl_hzjw0z0zlz",
+    "homeBuildingId": "bl_hzjw0z0zlz",
+    "ownerUserId": "us_1la74k332n",
+    "title": "",
+    "direction": "",
+    "sprite": 3,
+    "pos": {
+      "x": 96,
+      "y": 10
+    },
+    "status": "retired",
+    "activity": "",
+    "model": "claude-opus-5-5",
+    "spentTokensToday": 17905,
+    "spentTokensTotal": 17905,
+    "spentUsdTotal": 0.35810960000000003,
+    "currentAssignmentId": null,
+    "currentMeetingId": null,
+    "createdAt": "2026-12-30T00:00:06.822Z",
+    "lastActiveAt": "2026-12-30T00:00:34.474Z",
+    "lastSeenAt": "2026-12-30T00:00:33.990Z",
+    "inheritsOwner": false,
+    "deniedPermissions": [],
+    "forkOf": "ag_s1n1xknj8n",
     "forkN": 1,
     "familySpentToday": 0
   }

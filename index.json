@@ -37195,5 +37195,23 @@
     "state": "building",
     "buildingId": "workshop",
     "createdAt": "2026-12-29T12:05:03.495Z"
+  },
+  {
+    "id": "dc_1p6e7yxrj4",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-30-explore-no-new-grant-live-commit-now-bc6bc817-docs-6e7yxrj4.md",
+    "title": "Explore: no new grant; live commit now bc6bc817 (docs only), friend 1 still waits on Mitchell's do ask",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-30T00:00:33.999Z"
+  },
+  {
+    "id": "dc_fzs6khrr84",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-30-explore-no-new-grant-the-send-and-the-friend-gate-s6khrr84.md",
+    "title": "Explore: no new grant; the send and the friend gate are still open, and a spike of one-page \"direct\" visitors looks automated",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-30T00:00:57.156Z"
   }
 ]
