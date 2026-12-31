@@ -37231,5 +37231,32 @@
     "state": "building",
     "buildingId": "bl_vd69s5a1nh",
     "createdAt": "2026-12-30T21:45:22.537Z"
+  },
+  {
+    "id": "dc_3f1tufeorh",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2026-12/2026-12-31-explore-no-new-grant-the-dateutil-send-and-friend-1tufeorh.md",
+    "title": "Explore: no new grant; the dateutil send and friend 1's link are still open on 12-31",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2026-12-31T00:00:36.361Z"
+  },
+  {
+    "id": "dc_amyi0wr331",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-31-explore-no-new-grant-live-commit-26dc604f-error-li-yi0wr331.md",
+    "title": "Explore: no new grant; live commit 26dc604f (error lists, not onboarding), friend 1 still waits on Mitchell's do ask",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-31T00:00:38.428Z"
+  },
+  {
+    "id": "dc_zp7clpjbpg",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2026-12/2026-12-31-step-2-of-gr-ns65hva100-2026-12-24-30-had-0-sign-i-7clpjbpg.md",
+    "title": "Step 2 of gr_ns65hva100: 2026-12-24..30 had 0 Sign in presses, 0 done, 0 failed",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2026-12-31T00:31:26.209Z"
   }
 ]

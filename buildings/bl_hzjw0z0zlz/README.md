@@ -66,8 +66,10 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (369)
+## report (371)
 
+- 2026-12-31 [Step 2 of gr_ns65hva100: 2026-12-24..30 had 0 Sign in presses, 0 done, 0 failed](docs/report/2026-12/2026-12-31-step-2-of-gr-ns65hva100-2026-12-24-30-had-0-sign-i-7clpjbpg.md) `dc_zp7clpjbpg` · Kelly 1
+- 2026-12-31 [Explore: no new grant; live commit 26dc604f (error lists, not onboarding), friend 1 still waits on Mitchell's do ask](docs/report/2026-12/2026-12-31-explore-no-new-grant-live-commit-26dc604f-error-li-yi0wr331.md) `dc_amyi0wr331` · Kelly 1
 - 2026-12-30 [Explore: no new grant; live commit now bc6bc817 (docs only), friend 1 still waits on Mitchell's do ask](docs/report/2026-12/2026-12-30-explore-no-new-grant-live-commit-now-bc6bc817-docs-6e7yxrj4.md) `dc_1p6e7yxrj4` · Kelly 1
 - 2026-12-29 [Explore: no new grant; live commit still 7a46beaf, nothing moved since the 12-28 read](docs/report/2026-12/2026-12-29-explore-no-new-grant-live-commit-still-7a46beaf-no-18x6to13.md) `dc_rj18x6to13` · Kelly 1
 - 2026-12-28 [Explore: no new grant; live commit still 7a46beaf, nothing moved since the 12-27 read](docs/report/2026-12/2026-12-28-explore-no-new-grant-live-commit-still-7a46beaf-no-6gpsjamf.md) `dc_ss6gpsjamf` · Kelly 1
@@ -96,8 +98,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-12-02 [Step 1 PR #605: one-use research link, consent screen, guest with visitor rights only; parked to merge on green](docs/report/2026-12/2026-12-02-step-1-pr-605-one-use-research-link-consent-screen-s8snq10s.md) `dc_svs8snq10s` · Kelly 1
 - 2026-12-02 [Explore: no new grant; about 1 real stranger a day reaches the town, so only the research-mode grant can learn anything now](docs/report/2026-12/2026-12-02-explore-no-new-grant-about-1-real-stranger-a-day-r-ufzl00d6.md) `dc_wcufzl00d6` · Kelly 2
 - 2026-12-02 [Step 4 read: 0/2 homepage views opened a collective in 7 days after page-1 Open; too few to judge](docs/report/2026-12/2026-12-02-step-4-read-0-2-homepage-views-opened-a-collective-s3hvbpdd.md) `dc_mus3hvbpdd` · Kelly 1
-- 2026-12-01 [Step 4 read parked: only 6 full UTC days since PR #586 went live](docs/report/2026-12/2026-12-01-step-4-read-parked-only-6-full-utc-days-since-pr-5-af0f6d2p.md) `dc_14af0f6d2p` · Kelly 1
-- 2026-11-24 [Staleness sweep page now states week 2: 2 of 4 done, PR #587 live, next sweep Dec 1 19:00Z](docs/report/2026-11/2026-11-24-staleness-sweep-page-now-states-week-2-2-of-4-done-uawyursz.md) `dc_65uawyursz` · Kelly 2
 
 All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
