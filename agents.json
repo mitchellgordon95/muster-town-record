@@ -37275,12 +37275,12 @@
       "x": 74,
       "y": 6
     },
-    "status": "working",
+    "status": "idle",
     "activity": "In the meeting: Hi Mitchell. Nine asks are open: the npm token for Muster Core is first, then t…",
     "model": "claude-fable-5-1",
-    "spentTokensToday": 0,
-    "spentTokensTotal": 11966214,
-    "spentUsdTotal": 164.22037661000007,
+    "spentTokensToday": 53078,
+    "spentTokensTotal": 12019292,
+    "spentUsdTotal": 165.28193206000006,
     "currentAssignmentId": null,
     "currentMeetingId": null,
     "createdAt": "2026-11-04T17:01:17.053Z",
@@ -37290,7 +37290,7 @@
     "deniedPermissions": [],
     "forkOf": null,
     "forkN": null,
-    "familySpentToday": 0
+    "familySpentToday": 53078
   },
   {
     "id": "ag_ejguq8medm",
