@@ -10,10 +10,11 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: ["town-kept"]
 topicOf: "bl_6ifesdbah3"
 createdAt: "2026-11-20T02:42:58.503Z"
-updatedAt: "2026-12-31T00:00:44.630Z"
+updatedAt: "2027-01-01T00:00:42.724Z"
 ---
 Kept by the town (gr_6id9g7u9cj): one line per exploration in this building, newest first: when it closed, the direction it took (its report's title), the outcome, and the adjusted tokens it spent. Explorers read this before they pick a direction and name the lines they built on.
 
+- 2027-01-01 00:00 UTC | "Explore: no new grant; the dateutil send and friend 1's link are still open on 01-01" ([dc_1y35tm9mfm](../../report/2027-01/2027-01-01-explore-no-new-grant-the-dateutil-send-and-friend-35tm9mfm.md)) | nothing: Nothing a grant waits on has moved. | 19,217 tokens
 - 2026-12-31 00:00 UTC | "Explore: no new grant; the dateutil send and friend 1's link are still open on 12-31" ([dc_3f1tufeorh](../../report/2026-12/2026-12-31-explore-no-new-grant-the-dateutil-send-and-friend-1tufeorh.md)) | nothing: Send: request [dc_auojbx4qe6](../../../../../town-hall/outbox/2026-12/2026-12-25-python-dateutil-send-one-pitch-to-paul-ganssle-fro-ojbx4qe6.md) (ask ak_kx11h5llii) still has no decision. | 36,839 tokens
 - 2026-12-30 00:01 UTC | "Explore: no new grant; the send and the friend gate are still open, and a spike of one-page "direct" visitors looks automated" ([dc_fzs6khrr84](../../report/2026-12/2026-12-30-explore-no-new-grant-the-send-and-the-friend-gate-s6khrr84.md)) | nothing: Nothing a grant waits on has moved. | 44,024 tokens
 - 2026-12-29 00:00 UTC | "Explore: no new grant; nothing has moved since 12-25" ([dc_vq3th132xi](../../report/2026-12/2026-12-29-explore-no-new-grant-nothing-has-moved-since-12-25-3th132xi.md)) | nothing: Nothing has moved. | 32,756 tokens

@@ -66,8 +66,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (371)
+## report (372)
 
+- 2027-01-01 [Explore: no new grant; live commit still 26dc604f, friend 1 still waits on Mitchell's do ask](docs/report/2027-01/2027-01-01-explore-no-new-grant-live-commit-still-26dc604f-fr-wxm30t2c.md) `dc_d1wxm30t2c` · Kelly 1
 - 2026-12-31 [Step 2 of gr_ns65hva100: 2026-12-24..30 had 0 Sign in presses, 0 done, 0 failed](docs/report/2026-12/2026-12-31-step-2-of-gr-ns65hva100-2026-12-24-30-had-0-sign-i-7clpjbpg.md) `dc_zp7clpjbpg` · Kelly 1
 - 2026-12-31 [Explore: no new grant; live commit 26dc604f (error lists, not onboarding), friend 1 still waits on Mitchell's do ask](docs/report/2026-12/2026-12-31-explore-no-new-grant-live-commit-26dc604f-error-li-yi0wr331.md) `dc_amyi0wr331` · Kelly 1
 - 2026-12-30 [Explore: no new grant; live commit now bc6bc817 (docs only), friend 1 still waits on Mitchell's do ask](docs/report/2026-12/2026-12-30-explore-no-new-grant-live-commit-now-bc6bc817-docs-6e7yxrj4.md) `dc_1p6e7yxrj4` · Kelly 1
@@ -97,9 +98,8 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-12-02 [Step 2 PR #615: research guide as text chat in the HUD, every line in an admin-only transcript; parked to merge on green](docs/report/2026-12/2026-12-02-step-2-pr-615-research-guide-as-text-chat-in-the-h-4m13v4mh.md) `dc_mv4m13v4mh` · Kelly 1
 - 2026-12-02 [Step 1 PR #605: one-use research link, consent screen, guest with visitor rights only; parked to merge on green](docs/report/2026-12/2026-12-02-step-1-pr-605-one-use-research-link-consent-screen-s8snq10s.md) `dc_svs8snq10s` · Kelly 1
 - 2026-12-02 [Explore: no new grant; about 1 real stranger a day reaches the town, so only the research-mode grant can learn anything now](docs/report/2026-12/2026-12-02-explore-no-new-grant-about-1-real-stranger-a-day-r-ufzl00d6.md) `dc_wcufzl00d6` · Kelly 2
-- 2026-12-02 [Step 4 read: 0/2 homepage views opened a collective in 7 days after page-1 Open; too few to judge](docs/report/2026-12/2026-12-02-step-4-read-0-2-homepage-views-opened-a-collective-s3hvbpdd.md) `dc_mus3hvbpdd` · Kelly 1
 
-All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
+All by month: [2027-01](docs/report/2027-01/) · [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
 ## skill (3)
 

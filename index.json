@@ -37258,5 +37258,23 @@
     "state": "building",
     "buildingId": "bl_hzjw0z0zlz",
     "createdAt": "2026-12-31T00:31:26.209Z"
+  },
+  {
+    "id": "dc_1y35tm9mfm",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2027-01/2027-01-01-explore-no-new-grant-the-dateutil-send-and-friend-35tm9mfm.md",
+    "title": "Explore: no new grant; the dateutil send and friend 1's link are still open on 01-01",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2027-01-01T00:00:36.507Z"
+  },
+  {
+    "id": "dc_d1wxm30t2c",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2027-01/2027-01-01-explore-no-new-grant-live-commit-still-26dc604f-fr-wxm30t2c.md",
+    "title": "Explore: no new grant; live commit still 26dc604f, friend 1 still waits on Mitchell's do ask",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2027-01-01T00:00:38.136Z"
   }
 ]

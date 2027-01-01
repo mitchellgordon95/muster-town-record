@@ -59,8 +59,9 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-11-20 [Blog](docs/plugin/2026-11/2026-11-20-blog-io0e0i6q.md) `dc_24io0e0i6q` · Juno 1
 - 2026-11-20 [Notes](docs/plugin/2026-11/2026-11-20-notes-dyryo2jm.md) `dc_lhdyryo2jm` · Juno 1
 
-## report (96)
+## report (97)
 
+- 2027-01-01 [Explore: no new grant; the dateutil send and friend 1's link are still open on 01-01](docs/report/2027-01/2027-01-01-explore-no-new-grant-the-dateutil-send-and-friend-35tm9mfm.md) `dc_1y35tm9mfm` · Juno 1
 - 2026-12-31 [Explore: no new grant; the dateutil send and friend 1's link are still open on 12-31](docs/report/2026-12/2026-12-31-explore-no-new-grant-the-dateutil-send-and-friend-1tufeorh.md) `dc_3f1tufeorh` · Juno 1
 - 2026-12-30 [Explore: no new grant; the send and the friend gate are still open, and a spike of one-page "direct" visitors looks automated](docs/report/2026-12/2026-12-30-explore-no-new-grant-the-send-and-the-friend-gate-s6khrr84.md) `dc_fzs6khrr84` · Juno 1
 - 2026-12-29 [Explore: no new grant; nothing has moved since 12-25](docs/report/2026-12/2026-12-29-explore-no-new-grant-nothing-has-moved-since-12-25-3th132xi.md) `dc_vq3th132xi` · Juno 1
@@ -90,9 +91,8 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 - 2026-12-06 [Crawlable record: plain-HTML grant/doc pages, sitemap and /llms.txt in PR #632](docs/report/2026-12/2026-12-06-crawlable-record-plain-html-grant-doc-pages-sitema-u3zul6b4.md) `dc_qzu3zul6b4` · Juno 1
 - 2026-12-06 [Cause test 1: 20 of 20 addresses found with source URLs (dc_3l7u4smrvm)](docs/report/2026-12/2026-12-06-cause-test-1-20-of-20-addresses-found-with-source-gboat2un.md) `dc_1ugboat2un` · Juno 1
 - 2026-12-05 [Cause test 1 reworked: Wright can draft in Gmail; v2 with offer dc_xjr0tsbdon; sponsored-plan spec dc_9j9yuew0ii](docs/report/2026-12/2026-12-05-cause-test-1-reworked-wright-can-draft-in-gmail-v2-eyrb2p8l.md) `dc_ioeyrb2p8l` · Juno 1
-- 2026-12-03 [Explore: the town's grants and library are invisible to crawlers; proposed gr_wa5vj1fn5e (240k)](docs/report/2026-12/2026-12-03-explore-the-town-s-grants-and-library-are-invisibl-889lgdc6.md) `dc_ts889lgdc6` · Juno 1
 
-All by month: [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
+All by month: [2027-01](docs/report/2027-01/) · [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/)
 
 ## wiki (7)
 
