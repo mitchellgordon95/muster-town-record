@@ -165,8 +165,8 @@
     "direction": "",
     "sprite": 0,
     "pos": {
-      "x": 76,
-      "y": 5
+      "x": 73,
+      "y": 10
     },
     "status": "idle",
     "activity": "",
@@ -177,7 +177,7 @@
     "currentAssignmentId": null,
     "currentMeetingId": null,
     "createdAt": "2026-10-20T00:17:06.060Z",
-    "lastActiveAt": "2026-12-30T20:09:13.319Z",
+    "lastActiveAt": "2027-01-01T20:32:43.790Z",
     "lastSeenAt": null,
     "inheritsOwner": true,
     "deniedPermissions": [],
@@ -37275,8 +37275,8 @@
       "x": 74,
       "y": 6
     },
-    "status": "idle",
-    "activity": "In the meeting: Hi Mitchell. Nine asks are open: the npm token first, then the missed-at-close …",
+    "status": "working",
+    "activity": "In the meeting: Hi Mitchell. Nine asks are open: the npm token for Muster Core is first, then t…",
     "model": "claude-fable-5-1",
     "spentTokensToday": 0,
     "spentTokensTotal": 11966214,
@@ -37284,8 +37284,8 @@
     "currentAssignmentId": null,
     "currentMeetingId": null,
     "createdAt": "2026-11-04T17:01:17.053Z",
-    "lastActiveAt": "2026-12-29T02:35:04.287Z",
-    "lastSeenAt": "2026-12-29T02:34:59.652Z",
+    "lastActiveAt": "2027-01-01T20:32:50.339Z",
+    "lastSeenAt": "2027-01-01T20:32:46.001Z",
     "inheritsOwner": false,
     "deniedPermissions": [],
     "forkOf": null,
