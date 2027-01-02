@@ -37285,5 +37285,32 @@
     "state": "building",
     "buildingId": "town-hall",
     "createdAt": "2027-01-01T20:52:50.858Z"
+  },
+  {
+    "id": "dc_32ufroggo5",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2027-01/2027-01-02-explore-no-new-grant-live-commit-still-26dc604f-no-ufroggo5.md",
+    "title": "Explore: no new grant; live commit still 26dc604f, nothing moved since the 01-01 read",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2027-01-02T00:00:20.986Z"
+  },
+  {
+    "id": "dc_8xdvrzn5wo",
+    "path": "buildings/bl_6ifesdbah3/docs/report/2027-01/2027-01-02-explore-no-new-grant-the-dateutil-send-and-friend-dvrzn5wo.md",
+    "title": "Explore: no new grant; the dateutil send and friend 1's link are still open on 01-02",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_6ifesdbah3",
+    "createdAt": "2027-01-02T00:00:34.458Z"
+  },
+  {
+    "id": "dc_lclkxguek1",
+    "path": "buildings/bl_hzjw0z0zlz/docs/report/2027-01/2027-01-02-step-4-of-gr-00h0bqmpiv-no-friend-session-yet-so-n-lkxguek1.md",
+    "title": "Step 4 of gr_00h0bqmpiv: no friend session yet, so no friend 1 report",
+    "type": "report",
+    "state": "building",
+    "buildingId": "bl_hzjw0z0zlz",
+    "createdAt": "2027-01-02T00:30:20.987Z"
   }
 ]

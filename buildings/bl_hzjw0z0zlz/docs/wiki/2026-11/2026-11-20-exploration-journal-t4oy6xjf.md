@@ -10,10 +10,11 @@ provenance: {"sourceIds":[],"urls":[]}
 tags: ["town-kept"]
 topicOf: "bl_hzjw0z0zlz"
 createdAt: "2026-11-20T02:42:58.452Z"
-updatedAt: "2027-01-01T00:00:47.664Z"
+updatedAt: "2027-01-02T00:00:26.556Z"
 ---
 Kept by the town (gr_6id9g7u9cj): one line per exploration in this building, newest first: when it closed, the direction it took (its report's title), the outcome, and the adjusted tokens it spent. Explorers read this before they pick a direction and name the lines they built on.
 
+- 2027-01-02 00:00 UTC | "Explore: no new grant; live commit still 26dc604f, nothing moved since the 01-01 read" ([dc_32ufroggo5](../../report/2027-01/2027-01-02-explore-no-new-grant-live-commit-still-26dc604f-no-ufroggo5.md)) | nothing: Live: /api/health shows commit 26dc604f, started 2026-12-30T21:49:43Z, read at 2027-01-02T00:00:14Z. | 32,005 tokens
 - 2027-01-01 00:00 UTC | "Explore: no new grant; live commit still 26dc604f, friend 1 still waits on Mitchell's do ask" ([dc_d1wxm30t2c](../../report/2027-01/2027-01-01-explore-no-new-grant-live-commit-still-26dc604f-fr-wxm30t2c.md)) | nothing: Nothing moved since the 12-31 read: same live commit, same main tip, no new entry on jb_gr_7u3lm88fqt after the PR #672 merge (seq 16). | 39,484 tokens
 - 2026-12-31 00:00 UTC | "Explore: no new grant; live commit 26dc604f (error lists, not onboarding), friend 1 still waits on Mitchell's do ask" ([dc_amyi0wr331](../../report/2026-12/2026-12-31-explore-no-new-grant-live-commit-26dc604f-error-li-yi0wr331.md)) | nothing: Live state: /api/health shows commit 26dc604f, started 2026-12-30T21:49:43Z, read at 2026-12-31T00:00:20Z. | 18,292 tokens
 - 2026-12-30 00:00 UTC | "Explore: no new grant; live commit now bc6bc817 (docs only), friend 1 still waits on Mitchell's do ask" ([dc_1p6e7yxrj4](../../report/2026-12/2026-12-30-explore-no-new-grant-live-commit-now-bc6bc817-docs-6e7yxrj4.md)) | nothing: Live commit: /api/health shows bc6bc817, started 2026-12-29T12:14:22Z, read at 2026-12-30T00:00:18Z. | 17,905 tokens

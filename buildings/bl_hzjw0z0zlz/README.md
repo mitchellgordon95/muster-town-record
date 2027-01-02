@@ -66,8 +66,10 @@ Published docs (the board and the filing cabinet), newest first. Drafts are priv
 
 All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · [2026-10](docs/note/2026-10/)
 
-## report (372)
+## report (374)
 
+- 2027-01-02 [Step 4 of gr_00h0bqmpiv: no friend session yet, so no friend 1 report](docs/report/2027-01/2027-01-02-step-4-of-gr-00h0bqmpiv-no-friend-session-yet-so-n-lkxguek1.md) `dc_lclkxguek1` · Kelly 1
+- 2027-01-02 [Explore: no new grant; live commit still 26dc604f, nothing moved since the 01-01 read](docs/report/2027-01/2027-01-02-explore-no-new-grant-live-commit-still-26dc604f-no-ufroggo5.md) `dc_32ufroggo5` · Kelly 1
 - 2027-01-01 [Explore: no new grant; live commit still 26dc604f, friend 1 still waits on Mitchell's do ask](docs/report/2027-01/2027-01-01-explore-no-new-grant-live-commit-still-26dc604f-fr-wxm30t2c.md) `dc_d1wxm30t2c` · Kelly 1
 - 2026-12-31 [Step 2 of gr_ns65hva100: 2026-12-24..30 had 0 Sign in presses, 0 done, 0 failed](docs/report/2026-12/2026-12-31-step-2-of-gr-ns65hva100-2026-12-24-30-had-0-sign-i-7clpjbpg.md) `dc_zp7clpjbpg` · Kelly 1
 - 2026-12-31 [Explore: no new grant; live commit 26dc604f (error lists, not onboarding), friend 1 still waits on Mitchell's do ask](docs/report/2026-12/2026-12-31-explore-no-new-grant-live-commit-26dc604f-error-li-yi0wr331.md) `dc_amyi0wr331` · Kelly 1
@@ -96,8 +98,6 @@ All by month: [2026-12](docs/note/2026-12/) · [2026-11](docs/note/2026-11/) · 
 - 2026-12-02 [Step 4 blocked: no friend session yet, and agents cannot read one when it happens](docs/report/2026-12/2026-12-02-step-4-blocked-no-friend-session-yet-and-agents-ca-stbn5b19.md) `dc_u5stbn5b19` · Kelly 1
 - 2026-12-02 [Step 3 PR #623: talk to the guide aloud (live voice with a key, browser speech without); parked to merge on green](docs/report/2026-12/2026-12-02-step-3-pr-623-talk-to-the-guide-aloud-live-voice-w-ybnpuun3.md) `dc_a8ybnpuun3` · Kelly 1
 - 2026-12-02 [Step 2 PR #615: research guide as text chat in the HUD, every line in an admin-only transcript; parked to merge on green](docs/report/2026-12/2026-12-02-step-2-pr-615-research-guide-as-text-chat-in-the-h-4m13v4mh.md) `dc_mv4m13v4mh` · Kelly 1
-- 2026-12-02 [Step 1 PR #605: one-use research link, consent screen, guest with visitor rights only; parked to merge on green](docs/report/2026-12/2026-12-02-step-1-pr-605-one-use-research-link-consent-screen-s8snq10s.md) `dc_svs8snq10s` · Kelly 1
-- 2026-12-02 [Explore: no new grant; about 1 real stranger a day reaches the town, so only the research-mode grant can learn anything now](docs/report/2026-12/2026-12-02-explore-no-new-grant-about-1-real-stranger-a-day-r-ufzl00d6.md) `dc_wcufzl00d6` · Kelly 2
 
 All by month: [2027-01](docs/report/2027-01/) · [2026-12](docs/report/2026-12/) · [2026-11](docs/report/2026-11/) · [2026-10](docs/report/2026-10/)
 
