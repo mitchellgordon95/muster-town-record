@@ -37312,5 +37312,14 @@
     "state": "building",
     "buildingId": "bl_hzjw0z0zlz",
     "createdAt": "2027-01-02T00:30:20.987Z"
+  },
+  {
+    "id": "dc_42yokn53ev",
+    "path": "buildings/workshop/docs/report/2027-01/2027-01-02-request-human-takes-a-jobid-pr-679-merging-on-gree-yokn53ev.md",
+    "title": "request_human takes a jobId (PR #679 merging on green); refile of the npm-token request next",
+    "type": "report",
+    "state": "building",
+    "buildingId": "workshop",
+    "createdAt": "2027-01-02T12:25:24.175Z"
   }
 ]
